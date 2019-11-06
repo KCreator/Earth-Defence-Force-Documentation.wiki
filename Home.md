@@ -10,3 +10,21 @@ To anyone contributing: feel free to create pages and add information in your na
 [Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
 [BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
 [SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format)
+
+# 日本語
+
+## ウェブページ
+[Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
+[EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
+[Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
+[BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
+[SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format)
+
+# 中文
+
+## 网页
+[Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
+[EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
+[Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
+[BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
+[SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format)
