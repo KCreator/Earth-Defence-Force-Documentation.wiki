@@ -1,4 +1,4 @@
-2D
+2C Commands:
 
 2C
 void loc_140114F59(int);
@@ -8,16 +8,13 @@ void loc_140114F6C(<any>);
 Note: This function simply pops a value off the BVM stack.
 
 AC 01 XX (XX != 0)
-int loc_140114F7A(wchar_t*, wchar_t*);
-Note: CreateEventObject(waypoint, sgo_filename);
+int CreateEventObject( wchar_t* waypoint, wchar_t* sgo_filename);
 
 6C 02
-void loc_140114F9C(wchar_t*, float, bool);
-Note: registerevent(function_name, ?, multiple_functions_per_event(?));
+void registerevent(wchar_t* function_name, float unknown, bool multiple_functions_per_event(?));
 
 AC 02 XX (XX != 0)
-int loc_140114F7A(wchar_t*, wchar_t*);
-Note: CreateEventObject2(waypoint, sgo_filename);
+int CreateEventObject2(wchar_t* waypoint, wchar_t* sgo_filename);
 
 6C 03
 void loc_140114FCF(int);
@@ -36,8 +33,7 @@ void loc_14011500D(int, bool);
 void loc_14011507E(void);
 
 AC 05 XX (0 < XX <= 4)
-int loc_14011509C(wchar_t*, wchar_t*, float);
-Note: CreateVehicle(waypoint, sgo_filename, health_scale(?));
+int CreateVehicle(wchar_t* waypoint, wchar_t* sgo_filename, float health_scale(?));
 
 AC 05 XX (XX > 4)
 void loc_1401150B5(void);
@@ -868,3 +864,5 @@ Note: CreateTransporter(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float)
 6C FF
 int loc_140117645(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float);
 Note: CreateTransporter2(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float);
+
+2D Commands:
