@@ -121,3 +121,38 @@
 |No. 109|/|M083|
 |No. 110|No. 109|M098|
 |No. 111|No. 110|M099|
+
+|Mission Pack|01|
+|--|--|
+|No. 1|DLC/DM011|
+|No. 2|DLC/DM013|
+|No. 3|DLC/DM005|
+|No. 4|DLC/DM018|
+|No. 5|DLC/DM019|
+|No. 6|DLC/DM020|
+|No. 7|DLC/DM008|
+|No. 8|DLC/DM003|
+|No. 9|DLC/DM014|
+|No. 10|DLC/DM003_2|
+|No. 11|DLC/DM001|
+|No. 12|DLC/DM007|
+|No. 13|DLC/DM003_3|
+|No. 14|DLC/DM013_2|
+|No. 15|DLC/DM015|
+
+|Mission Pack|02|
+|--|--|
+|No. 1|DLC/DM005_2|
+|No. 2|DLC/DM002|
+|No. 3|DLC/DM021|
+|No. 4|DLC/DM006_2|
+|No. 5|DLC/DM009|
+|No. 6|DLC/DM007_2|
+|No. 7|DLC/DM010|
+|No. 8|DLC/DM014_2|
+|No. 9|DLC/DM012|
+|No. 10|DLC/DM022|
+|No. 11|DLC/DM023|
+|No. 12|DLC/DM024|
+|No. 13|DLC/DM017|
+|No. 14|DLC/DM016|
