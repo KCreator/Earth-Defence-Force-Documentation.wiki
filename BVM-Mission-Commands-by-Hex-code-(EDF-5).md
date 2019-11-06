@@ -359,514 +359,515 @@ void loc_140115B12(wchar_t*, float, float);
 ### 6C 30
 void loc_140115B2D(wchar_t*, float, float);
 
-6C 32
+### 6C 32
 void loc_140115B48(int, int, float);
 
-6C 33
+### 6C 33
 void loc_140115B7F(int);
 
-6C 34
+### 6C 34
 void loc_140115BB4(bool);
 
-AC 34 XX (XX != 0)
+### AC 34 XX (XX != 0)
 void loc_140115BCF(int, int, wchar_t*, int, float, float, float, bool);
 
-6C 35
+### 6C 35
 void loc_140115C1E(int, int, wchar_t*, int, float, float, bool);
 
-6C 42
+### 6C 42
 void loc_140115C62(wchar_t*);
 Note: VsStartPosition(wchar_t*);
 
-6C 48
+### 6C 48
 int loc_140115C76(int, int);
 
-6C 4C
+### 6C 4C
 void loc_140115C89(int);
 
-6C 4E
+### 6C 4E
 void loc_140115CCF(int, float);
 
-6C 4F
+### 6C 4F
 void loc_140115CF9(int, bool);
 
-6C 50
+### 6C 50
 void loc_140115D29(int, int);
 
-6C 54
+### 6C 54
 void loc_140115D40(int);
 Note: Creates an EventFactor_AiMoveEnd
 
-6C 55
+### 6C 55
 void loc_140115DA5(int);
 Note: Creates an EventFactor_AiMoveEndOrDie
 
-6C 5A
+### 6C 5A
 void loc_140115DFA(int);
 Note: Creates an EventFactor_CheckFlag (checks true?)
 
-6C 5B
+### 6C 5B
 void loc_140115E43(int);
 Note: Creates an EventFactor_CheckFlag (checks false?)
 
-6C 5E
+### 6C 5E
 void loc_140115EAD(int);
 Note: Creates an EventFactor_AiFollow
 
-AC 5E 01
+### AC 5E 01
 void loc_140115E8C(wchar_t*);
 Note: SoundController::PlayPresetSe(sound_name);
 
-6C 5F
+### 6C 5F
 void loc_140115F0E(wchar_t*, wchar_t*);
 Note: PlaySurroundSe(wchar_t*, wchar_t*);
 
-6C 62
+### 6C 62
 void loc_140115F23(int, bool);
 
-6C 63
+### 6C 63
 void loc_140115F64(int, bool);
 
-6C 64
+### 6C 64
 void loc_140115FA5(wchar_t*, wchar_t*);
 
-AC 64 XX (XX != 0)
+### AC 64 XX (XX != 0)
 void loc_140115FBF(int, wchar_t*, float, bool);
 Note: SetAiObjectDirection_Point(int, wchar_t*, float, bool);
 
-6C 65
+### 6C 65
 void loc_140115FE7(void);
 
-AC 65 XX (XX != 0)
+### AC 65 XX (XX != 0)
 void loc_140115FF6(int, int, float, bool);
 
-6C 66
+### 6C 66
 void loc_14011601E(wchar_t*);
 Note: MapObjectDestroy(wchar_t*);
 
-AC 66 XX (XX != 0)
+### AC 66 XX (XX != 0)
 void loc_140116034(int, bool);
 
-6C 67
+### 6C 67
 void loc_140116063(wchar_t*);
 Note: MapObjectDestroy2(wchar_t*);
 
-6C 68
+### 6C 68
 void loc_140116074(wchar_t*);
 Note: MapObjectDestroy3(wchar_t*);
 
-6C 69
+### 6C 69
 void loc_140116085(wchar_t*);
 Note: MapObjectDestroy4(wchar_t*);
 
-6C 6E
+### 6C 6E
 void loc_14011609A(wchar_t*);
 Note: MapObjectInvincible(wchar_t*);
 
-6C 74
+### 6C 74
 void loc_1401160AB(int, float, wchar_t*, float);
 
-6C 75
+### 6C 75
 void loc_1401160D2(int, float, wchar_t*, float);
 
-6C 7A
+### 6C 7A
 void loc_1401160F9(int, float);
 
-6C 80
+### 6C 80
 void loc_140116123(int, int);
 
-6C 81
+### 6C 81
 void loc_14011618D(int, int);
 
-6C 82
+### 6C 82
 void loc_1401161A4(int);
 
-6C 84
+### 6C 84
 void loc_1401161D0(wchar_t*, float);
 
-6C 85
+### 6C 85
 void loc_1401161E9(wchar_t*, float, int, bool);
 
-6C 86
+### 6C 86
 void loc_140116212(wchar_t*, int, float, float);
 Note: CreateMob_Path(wchar_t*, int, float, float);
 
-6C 88
+### 6C 88
 void loc_14011623A(wchar_t*);
 
-6C 89
+### 6C 89
 void loc_14011624B(wchar_t*, wchar_t*, int, float, float);
 
-6C 8C
+### 6C 8C
 void loc_14011627A(float);
 Note: Creates an EventFactor_AllEnemyDestroy.
 
-6C 8E
+### 6C 8E
 void loc_1401162C1(void);
 
-6C 90
+### 6C 90
 void loc_1401162DA(int, int);
 
-6C 91
+### 6C 91
 void loc_1401162F1(wchar_t*);
 
-6C 92
+### 6C 92
 void loc_140116302(wchar_t*, float, float, float);
 
-6C 93
+### 6C 93
 void loc_140116328(wchar_t*, int, float, float, float, float);
 
-6C 94
+### 6C 94
 void loc_140116363(int);
 
-6C 95
+### 6C 95
 void loc_140116387(int, float, float, float, float, float);
 
-6C 96
+### 6C 96
 void loc_1401163E6(int, float, float);
 
-AC 96 13
+### AC 96 13
 void loc_140116418(int, int);
 Note: Creates an EventFactor_TeamObjectCount.
 
-6C 97
+### 6C 97
 void loc_140116486(int, int, int);
 
-AC 97 13
+### AC 97 13
 void loc_140116467(float, float);
 
-6C 98
+### 6C 98
 void loc_1401164E7(wchar_t*, int, int);
 Note: Creates an EventFactor_AreaTeamObjectCount, which counts units in a certain area rectangle/cylinder/sphere?
 
-AC 98 08
+### AC 98 08
 int loc_1401164A1(float, int, wchar_t*, float, wchar_t*, int);
 
-6C 99
+### 6C 99
 void loc_140116537(int, int);
 Note: Creates an EventFactor_TeamBigObjectCount.
 
-AC 99 08
+### AC 99 08
 void loc_140116500(int);
 
-6C 9A
+### 6C 9A
 void loc_14011659F(int, wchar_t*, wchar_t*);
 
-AC 9A 01
+### AC 9A 01
 void loc_140116582(void);
 
-AC 9A XX (XX > 8)
+### AC 9A XX (XX > 8)
 void loc_1401165B7(int);
 Note: Creates an EventFactor_TeamGeneratorObjectCount.
 
-6C 9B
+### 6C 9B
 void loc_140116418(int, int);
 Note: Creates an EventFactor_TeamObjectCount.
 
-AC 9B 08
+### AC 9B 08
 void loc_1401165FA(int, wchar_t*, float);
 Note: SetDropBoatAutoCruise(int, wchar_t*, float);
 
-6C 9C
+### 6C 9C
 void loc_140116646(int, int);
 Note: Creates an EventFactor_ObjectGroupCount.
 
-AC 9C 13
+### AC 9C 13
 void loc_140116622(float, float, float);
 
-6C 9D
+### 6C 9D
 void loc_14011665D(int);
 Note: Creates an EventFactor_ObjectGroupEncount.
 
-6C A0
+### 6C A0
 void loc_14011668D(int);
 Note: Creates an EventFactor_TeamEncount.
 
-AC A0 0F
+### AC A0 0F
 void loc_140116670(wchar_t*);
 
-6C A1
+### 6C A1
 void loc_1401166C3(int);
 Note: Creates an EventFactor_TeamNotEncount.
 
-6C A2
+### 6C A2
 void loc_1401166FC(void);
 
-6C A3
+### 6C A3
 void loc_14011671D(int, wchar_t*, float);
 
-6C A4
+### 6C A4
 void loc_14011677F(void);
 
-AC A4 01
+### AC A4 01
 void loc_140116739(int, float, float, float, float, float);
 
-6C A5
+### 6C A5
 void loc_1401167AD(void);
 
-AC A5 01
+### AC A5 01
 void loc_14011678F(wchar_t*, float);
 Note: LookCameraToArea(wchar_t*, float);
 
-6C A6
+### 6C A6
 void loc_1401167E1(wchar_t*, wchar_t*);
 Note: EventSe(wchar_t*, wchar_t*);
 
-AC A6 0F
+### AC A6 0F
 void loc_1401167BD(int, bool);
 
-6C AA
+### 6C AA
 void loc_1401167BD(int);
 
-6C AB
+### 6C AB
 void loc_14011681A(int);
 
-6C AC
+### 6C AC
 void loc_140116868(int, int);
 
-AC AC 0D
+### AC AC 0D
 void loc_140116830(int);
 
-6C AD
+### 6C AD
 void loc_14011689B(void);
 
-6C AE
+### 6C AE
 int loc_1401168A9(int);
 
-6C B0
+### 6C B0
 void loc_1401168DC(int, float);
 
-6C B8
+### 6C B8
 void loc_140116921(wchar_t*)
 Note: Creates an EventFactor_ObjectAreaCheck (specifically an implementation of such to check if the player enters an area).
 
-AC B8 08
+### AC B8 08
 void loc_1401168F4(int);
 
-6C B9
+### 6C B9
 void loc_14011692F(int);
 
-6C BA
+### 6C BA
 int loc_14011694A(int);
 
-6C C8
+### 6C C8
 void loc_140116973(float);
 
-6C C9
+### 6C C9
 void loc_14011699D(int);
 
-6C CA
+### 6C CA
 void loc_1401169B2(int, bool);
 
-6C CB
+### 6C CB
 void loc_1401169EE(int, float);
 
-6C CC
+### 6C CC
 void loc_140116A06(int, float);
 
-6C CD
+### 6C CD
 void loc_140116A48(int, bool);
 
-6C CE
+### 6C CE
 void loc_140116A8A(int);
 
-6C CF
+### 6C CF
 void loc_140116AAE(int);
 
-6C D0
+### 6C D0
 void loc_140116B2A(int, float);
 
-AC D0 07
-int loc_140116AF0(wchar_t*, wchar_t*, float, bool);
+### AC D0 07
+>int CreateEnemy(wchar_t* waypoint, wchar_t* sgo_file, float health_scale, bool has_aggro);
+
 Note: CreateEnemy(waypoint, sgo_file, health_scale, has_aggro);
 
-6C D1
+### 6C D1
 void loc_140116B7A(int, float);
 Note: Multiplies the health of the gameobject by a percentage value indicated by the float.
 
-AC D1 07
+### AC D1 07
 int loc_140116B51(wchar_t*, wchar_t*, float, bool);
 Note: CreateEnemy2(waypoint, sgo_file, health_scale, has_aggro);
 
-6C D2
+### 6C D2
 void loc_140116BFC(int, bool);
 
-AC D2 07
+### AC D2 07
 void loc_140116BB9(wchar_t*, float, wchar_t*, int, float, bool);
 Note: CreateEnemyGroup(waypoint, radius, sgo_name, count, health_scale, has_aggro);
 
-6C D3
+### 6C D3
 void loc_140116C3A(wchar_t*, float, wchar_t*, int, float, bool);
 
-6C D4
+### 6C D4
 void loc_140116C75(wchar_t*, float, wchar_t*, int, float, bool, float);
 
-6C D5
+### 6C D5
 void loc_140116D07(int, wchar_t*);
 Note: SetObjectPosition(id, waypoint);
 
-AC D5 07
+### AC D5 07
 void loc_140116CBA(wchar_t*, float, wchar_t*, int, float, bool, float);
 
-6C D6
+### 6C D6
 void loc_140116D56(bool);
 
-AC D6 07
+### AC D6 07
 void loc_140116D1B(wchar_t*, wchar_t*, int, float, bool);
 
-6C D7
+### 6C D7
 void loc_140116DAD(bool);
 
-AC D7 07
+### AC D7 07
 void loc_140116D6B(wchar_t*, wchar_t*, wchar_t*, int, float, bool);
 Note: CreateFlyingEnemyGroup_Area_Route(wchar_t*, wchar_t*, wchar_t*, int, float, bool);
 
-6C D8
+### 6C D8
 void loc_140116DC2(wchar_t*, wchar_t*, int, float, bool);
 
-6C D9
+### 6C D9
 void loc_140116DF5(wchar_t*, wchar_t*, int, float, bool, float);
 
-6C DA
+### 6C DA
 void loc_140116E32(wchar_t*, wchar_t*, wchar_t*, int, float, bool);
 Note: CreateFlyingEnemyGroup_Area_Route2(wchar_t*, wchar_t*, wchar_t*, int, float, bool);
 
-6C DB
+### 6C DB
 int loc_140116E6C(wchar_t*, wchar_t*, float, bool, float);
 Note: CreateEnemy_Spawn(wchar_t*, wchar_t*, float, bool, float);
 
-6C E0
+### 6C E0
 void loc_140116EA9(int, bool);
 
-6C E1
+### 6C E1
 void loc_140116EE5(int, bool);
 
-6C E2
+### 6C E2
 void loc_140116F0F(int, bool);
 
-6C E4
+### 6C E4
 int loc_140116FA4(int, int, int);
 
-AC E4 07
+### AC E4 07
 void loc_140116F59(int, wchar_t*, float, wchar_t*, int, float, bool);
 
-6C E5
+### 6C E5
 int loc_14011701B(int, int);
 
-AC E5 07
+### AC E5 07
 void loc_140116FC6(int, wchar_t*, float, wchar_t*, int, float, bool, float);
 
-6C E6
+### 6C E6
 void loc_14011702B(wchar_t*, float, wchar_t*, int, float, bool);
 Note: CreateFlyingEnemyGroup_OnRoute(wchar_t*, float, wchar_t*, int, float, bool);
 
-6C E7
+### 6C E7
 int loc_140117066(wchar_t*, wchar_t*, float, bool, float);
 
-6C E8
+### 6C E8
 void loc_140117095(wchar_t*);
 Note: CreatePlayer(waypoint, 0);
 
-6C E9
+### 6C E9
 void loc_1401170AC(wchar_t*);
 Note: CreatePlayer(waypoint, 1);
 
-6C EA
+### 6C EA
 void loc_1401170E9(int);
 
-AC EA 03
+### AC EA 03
 void loc_1401170C6(wchar_t*);
 Note: CreatePlayer(waypoint, 2);
 
-6C EB
+### 6C EB
 void loc_14011711A(int);
 
-AC EB 03
+### AC EB 03
 int loc_1401170F6(void);
 Note: Returns the number of local (?) players.
 
-6C EC
+### 6C EC
 void loc_14011715D(int, int);
 
-AC EC 03
+### AC EC 03
 int loc_14011712D(int);
 
-AC EC XX (XX > 0B)
+### AC EC XX (XX > 0B)
 void loc_140117187(float, float, float, float, float, float, float, float, float, float, float, float, int, float, float);
 
-6C ED
+### 6C ED
 void loc_14011724F(void);
 
-AC ED 03
+### AC ED 03
 int loc_140117223(int);
 
-AC ED XX (XX > 0B)
+### AC ED XX (XX > 0B)
 void loc_14011727E(float, float, float, float, float, float, float, float, float, int, float, float, float);
 
-6C EE
+### 6C EE
 int loc_14011732F(wchar_t*, float, wchar_t*, float, wchar_t*, int, float, bool);
 
-AC EE 03
+### AC EE 03
 void loc_140117304(int, int, int);
 
-AC EE XX (XX > 07)
+### AC EE XX (XX > 07)
 void loc_140117384(float, int, float, float, float, float, float);
 
-6C EF
+### 6C EF
 void loc_1401173EA(float, int, float, float, float, float, float);
 
-AC EF 03
+### AC EF 03
 void loc_1401173CB(int, int);
 
-6C F0
+### 6C F0
 void loc_140117431(int, float);
 
-6C F1
+### 6C F1
 void loc_140117449(int);
 
-6C F2
+### 6C F2
 void loc_140117488(int);
 
-AC F2 03
+### AC F2 03
 int loc_14011745C(float, wchar_t*, wchar_t*, bool);
 Note: CreateFriend(float, wchar_t*, wchar_t*, bool);
 
-6C F3
+### 6C F3
 int loc_140117498(wchar_t*, float, wchar_t*, wchar_t*, int, float, bool);
 Note: CreateFriendSquad(wchar_t*, float, wchar_t*, wchar_t*, int, float, bool);
 
-6C F4
+### 6C F4
 void loc_140117528(int);
 
-AC F4 03
+### AC F4 03
 void loc_1401174E5(wchar_t*, float, wchar_t*, int, float, bool);
 
-6C F5
+### 6C F5
 void loc_140117578(int);
 
-AC F5 03
+### AC F5 03
 void loc_140117538(int, wchar_t*, float, wchar_t*, int, float);
 
-6C FA
+### 6C FA
 void loc_140117588(int);
 
-6C FC
+### 6C FC
 void loc_1401175C9(int, int, int, bool);
 
-AC FC 03
+### AC FC 03
 int loc_1401175A8(wchar_t*, wchar_t*, float);
 Note: CreatNeutral(wchar_t*, wchar_t*, float);
 
-6C FD
+### 6C FD
 int loc_1401175ED(wchar_t*, wchar_t*);
 Note: CreateVehicle(waypoint, sgo_filename);
 
-6C FE
+### 6C FE
 int loc_140117613(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float);
 Note: CreateTransporter(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float);
 
-6C FF
+### 6C FF
 int loc_140117645(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float);
 Note: CreateTransporter2(wchar_t*, wchar_t*, wchar_t*, wchar_t*, wchar_t*, float);
 
-2D Commands:
+# 2D Commands:
