@@ -1,4 +1,4 @@
-2C Commands:
+# 2C Commands:
 
 2C
 void loc_140114F59(int);
@@ -135,103 +135,103 @@ void loc_14011546E(void);
 void loc_140115481(void);
 
 ### Defualt Cases
-6C 17
-6C 1B
-6C 25
-6C 2B
-6C 31
-6C 36
-6C 37
-6C 38
-6C 39
-6C 3A
-6C 3B
-6C 3C
-6C 3D
-6C 3E
-6C 3F
-6C 40
-6C 41
-6C 43
-6C 44
-6C 45
-6C 46
-6C 47
-6C 49
-6C 4A
-6C 4B
-6C 4D
-6C 51
-6C 52
-6C 53
-6C 56
-6C 57
-6C 58
-6C 59
-6C 5C
-6C 5D
-6C 60
-6C 61
-6C 6A
-6C 6B
-6C 6C
-6C 6D
-6C 6F
-6C 70
-6C 71
-6C 72
-6C 73
-6C 76
-6C 77
-6C 78
-6C 79
-6C 7B
-6C 7C
-6C 7D
-6C 7E
-6C 7F
-6C 83
-6C 87
-6C 8A
-6C 8B
-6C 8D
-6C 8F
-6C 9E
-6C 9F
-6C A7
-6C A8
-6C A9
-6C AF
-6C B1
-6C B2
-6C B3
-6C B4
-6C B5
-6C B6
-6C B7
-6C BB
-6C BC
-6C BD
-6C BE
-6C BF
-6C C0
-6C C1
-6C C2
-6C C3
-6C C4
-6C C5
-6C C6
-6C C7
-6C DC
-6C DD
-6C DE
-6C DF
-6C E3
-6C F6
-6C F7
-6C F8
-6C F9
-6C FB
+* 6C 17
+* 6C 1B
+*  6C 25
+* 6C 2B
+* 6C 31
+* 6C 36
+* 6C 37
+* 6C 38
+* 6C 39
+* 6C 3A
+* 6C 3B
+* 6C 3C
+* 6C 3D
+* 6C 3E
+* 6C 3F
+* 6C 40
+* 6C 41
+* 6C 43
+* 6C 44
+* 6C 45
+* 6C 46
+* 6C 47
+* 6C 49
+* 6C 4A
+* 6C 4B
+* 6C 4D
+* 6C 51
+* 6C 52
+* 6C 53
+* 6C 56
+* 6C 57
+* 6C 58
+* 6C 59
+* 6C 5C
+* 6C 5D
+* 6C 60
+* 6C 61
+* 6C 6A
+* 6C 6B
+* 6C 6C
+* 6C 6D
+* 6C 6F
+* 6C 70
+* 6C 71
+* 6C 72
+* 6C 73
+* 6C 76
+* 6C 77
+* 6C 78
+* 6C 79
+* 6C 7B
+* 6C 7C
+* 6C 7D
+* 6C 7E
+* 6C 7F
+* 6C 83
+* 6C 87
+* 6C 8A
+* 6C 8B
+* 6C 8D
+* 6C 8F
+* 6C 9E
+* 6C 9F
+* 6C A7
+* 6C A8
+* 6C A9
+* 6C AF
+* 6C B1
+* 6C B2
+* 6C B3
+* 6C B4
+* 6C B5
+* 6C B6
+* 6C B7
+* 6C BB
+* 6C BC
+* 6C BD
+* 6C BE
+* 6C BF
+* 6C C0
+* 6C C1
+* 6C C2
+* 6C C3
+* 6C C4
+* 6C C5
+* 6C C6
+* 6C C7
+* 6C DC
+* 6C DD
+* 6C DE
+* 6C DF
+* 6C E3
+* 6C F6
+* 6C F7
+* 6C F8
+* 6C F9
+* 6C FB
 void loc_140117683(void);
 Note: Default (2C) case.
 
@@ -253,13 +253,13 @@ void loc_140115536(int, float);
 Note: Sets an entity's (accessed by the int) route movement speed factor to the float value.
 
 ### 6C 1D
-void SetAiRoute(int id, wchar_t* waypoint);
+>void SetAiRoute(int id, wchar_t* waypoint);
 
 ### 6C 1E
 int loc_140115577(wchar_t*);
 
 ### AC 1E XX (0 < XX <= 0xC)
-void SetAiPath(int id, wchar_t* waypoint);
+>void SetAiPath(int id, wchar_t* waypoint);
 
 ### AC 1E XX (XX > 0xC)
 void loc_1401155B5(float, float);
@@ -276,7 +276,8 @@ int loc_140115631(void);
 Note: Returns dword_1412535C4 (whatever that is)
 
 ### AC 20 XX (0 < XX <= 3)
-void loc_140115657(wchar_t*, float, float);
+>void Explosion(wchar_t*, float, float);
+
 Note: Explosion(wchar_t*, float, float);
 
 ### AC 20 XX (3 < XX)
@@ -285,76 +286,77 @@ void loc_140115672(int);
 ### 6C 21
 void loc_14011569A(int);
 
-AC 21 XX (0 < XX <= 3)
-loc_1401156CB(wchar_t*, float, float);
-Note: Quale(wchar_t*, float, float);
+### AC 21 XX (0 < XX <= 3)
+>Quake(wchar_t*, float, float);
 
-AC 21 XX (3 < XX)
+Note: Quake(wchar_t*, float, float);
+
+### AC 21 XX (3 < XX)
 void loc_1401156E6(int, bool);
 
-6C 22
+### 6C 22
 void loc_140115727(void);
 
-AC 22 XX (XX != 0)
+### AC 22 XX (XX != 0)
 void loc_14011576F(int, int);
 
-6C 23
+### 6C 23
 void loc_1401157BC(wchar_t*);
 
-AC 23 XX (XX != 0)
+### AC 23 XX (XX != 0)
 void loc_1401157D5(int, bool);
 
-6C 24
+### 6C 24
 void loc_140115828(wchar_t*);
 
-AC 24 XX (XX != 0)
+### AC 24 XX (XX != 0)
 void loc_14011584A(int, float);
 
-6C 26
+### 6C 26
 int loc_140115898(void);
 Note: Actually decreases the stackptr by 2 elements.
 
-AC 26 XX (XX != 0)
+### AC 26 XX (XX != 0)
 void loc_1401158AA(int, bool);
 
-6C 27
+### 6C 27
 int loc_1401158C3(wchar_t*);
 
-AC 27 XX (XX != 0)
+### AC 27 XX (XX != 0)
 void loc_1401158E5(int, bool);
 
-6C 28
+### 6C 28
 void loc_140115970(float);
 Note: Creates an EventFactor_Wait which lasts trunc(f * 60.0f) before resolving.
 
-AC 28 0C
+### AC 28 0C
 void loc_14011592C(int, float);
 
-6C 29
+### 6C 29
 void loc_140115A0D(int, float);
 Note: Creates an EventFactor_Timer
 
-AC 29 0C
+### AC 29 0C
 void loc_1401159BB(int, bool);
 
-6C 2A
+### 6C 2A
 void loc_140115A64(float);
 Note: Also create an EventFactor_Wait, not sure of the difference.
 
-6C 2C
+### 6C 2C
 void loc_140115AAF(wchar_t*);
 Note: SoundController::PlayBgm(soundname);
 
-6C 2D
+### 6C 2D
 void loc_140115AC0(float);
 
-6C 2E
+### 6C 2E
 void loc_140115AFC(wchar_t*, float);
 
-6C 2F
+### 6C 2F
 void loc_140115B12(wchar_t*, float, float);
 
-6C 30
+### 6C 30
 void loc_140115B2D(wchar_t*, float, float);
 
 6C 32
