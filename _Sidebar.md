@@ -1,0 +1,1 @@
+[Node documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation)
