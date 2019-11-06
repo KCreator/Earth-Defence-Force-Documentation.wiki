@@ -3,134 +3,138 @@
 2C
 void loc_140114F59(int);
 
-6C 01
-void loc_140114F6C(<any>);
+###  6C 01:
+>void loc_140114F6C(<any>);
+
 Note: This function simply pops a value off the BVM stack.
 
-AC 01 XX (XX != 0)
-int CreateEventObject( wchar_t* waypoint, wchar_t* sgo_filename);
+### AC 01 XX (XX != 0)
+>int CreateEventObject( wchar_t* waypoint, wchar_t* sgo_filename);
 
-6C 02
-void registerevent(wchar_t* function_name, float unknown, bool multiple_functions_per_event(?));
+### 6C 02
+>void registerevent(wchar_t* function_name, float unknown, bool multiple_functions_per_event(?));
 
-AC 02 XX (XX != 0)
-int CreateEventObject2(wchar_t* waypoint, wchar_t* sgo_filename);
+### AC 02 XX (XX != 0)
+>int CreateEventObject2(wchar_t* waypoint, wchar_t* sgo_filename);
 
-6C 03
+### 6C 03
 void loc_140114FCF(int);
 
-AC 03 XX (XX != 0)
+### AC 03 XX (XX != 0)
 void loc_140115000(void);
 
-6C 04
+### 6C 04
 AC 04 XX (XX != 4)
 void loc_140115074(void);
 
-AC 04 04
+### AC 04 04
 void loc_14011500D(int, bool);
 
-6C 05
+### 6C 05
 void loc_14011507E(void);
 
-AC 05 XX (0 < XX <= 4)
-int CreateVehicle(wchar_t* waypoint, wchar_t* sgo_filename, float health_scale(?));
+### AC 05 XX (0 < XX <= 4)
+>int CreateVehicle(wchar_t* waypoint, wchar_t* sgo_filename, float health_scale(?));
 
-AC 05 XX (XX > 4)
+### AC 05 XX (XX > 4)
 void loc_1401150B5(void);
 
-6C 06
+### 6C 06
 void loc_1401150C2(void);
 
-AC 06 XX (XX != 0)
+### AC 06 XX (XX != 0)
 void loc_1401150D8(int, wchar_t*, wchar_t*, float);
 
-6C 07
+### 6C 07
 int loc_1401150FE(void);
 
-AC 07 XX (XX != 0)
+### AC 07 XX (XX != 0)
 void loc_140115154(int, wchar_t*, wchar_t*, float);
 
-6C 08
+### 6C 08
 void loc_14011517A(void);
 
-AC 08 XX (XX != 0)
+### AC 08 XX (XX != 0)
 void loc_14011518C(int, wchar_t*, wchar_t*, float, float);
 
-6C 09
+### 6C 09
 void loc_1401151BA(float);
 
-AC 09 XX (XX != 0)
+### AC 09 XX (XX != 0)
 void loc_1401151E1(int, int, wchar_t*, wchar_t*, float);
 
-6C 0A
+### 6C 0A
 void loc_140115210(void);
 
-AC 0A XX (XX != 0)
+### AC 0A XX (XX != 0)
 void loc_140115210(int, int, wchar_t*, wchar_t*, float, float);
 
-6C 0B
+### 6C 0B
 void loc_140115259(void);
 
-AC 0B XX (XX != 0)
+### AC 0B XX (XX != 0)
 void loc_14011526B(int, wchar_t*, wchar_t*, float, int);
 
-6C 0C
-void loc_140115295(void);
+### 6C 0C
+>void CheckResourceLoaded(void);
+
 Note: Sleeps for 10ms and checks if resources are finished loading. Resets BVM PC if resources are not loaded? Can also prevent custom command return values from being pushed to the BVM stack (if loading isn't done?).
 
-AC 0C XX (XX != 0)
+### AC 0C XX (XX != 0)
 void loc_1401152A7(int, wchar_t*, wchar_t*, float, float, int);
 
-6C 0D
+### 6C 0D
 void loc_1401152DC(wchar_t*, int);
 
-6C 0E 
+### 6C 0E 
 void loc_1401152FE(wchar_t*, wchar_t*, int);
 
-AC 0E XX (XX != 0)
+### AC 0E XX (XX != 0)
 void loc_14011531C(int, wchar_t*, wchar_t*, float, float);
 
-6C 0F
+### 6C 0F
 void loc_14011534D(int);
 
-6C 10
+### 6C 10
 void loc_14011535D(void);
 
-AC 10 XX (XX != 0)
+### AC 10 XX (XX != 0)
 void loc_14011536C(void);
 
-6C 11
+### 6C 11
 void loc_140115379(int);
 
-AC 11 XX (XX != 0)
+### AC 11 XX (XX != 0)
 void loc_1401153B6(void);
 
-6C 12
+### 6C 12
 void loc_1401153F8(<any>, <any>, <any>, <any>);
 Note: Only pops 4 elements off the stack.
 
-AC 12 XX (XX != 0)
+### AC 12 XX (XX != 0)
 void loc_140115406(void);
 
-6C 13
+### 6C 13
 void loc_140115413(void);
 
-6C 14
+### 6C 14
 void loc_140115420(int);
 
-AC 14 XX (XX != 0)
+### AC 14 XX (XX != 0)
 void loc_140115436(void);
 
-6C 15
-int loc_14011544C(void);
+### 6C 15
+>int GetDifficulty();
+
 Note: Returns the game currently selected difficulty, enum Difficulty { Easy = 0, Normal = 1, Hard = 2, Hardest = 3, Inferno = 4 }
 
-AC 15 XX (XX != 0)
+### AC 15 XX (XX != 0)
 void loc_14011546E(void);
 
-6C 16
+### 6C 16
 void loc_140115481(void);
 
+### Defualt Cases
 6C 17
 6C 1B
 6C 25
@@ -231,56 +235,54 @@ void loc_140115481(void);
 void loc_140117683(void);
 Note: Default (2C) case.
 
-6C 18
+### 6C 18
 void loc_140115491(int, wchar_t*);
 
-6C 19
+### 6C 19
 void loc_1401154A8(int, wchar_t*);
 
-6C 1A
+### 6C 1A
 AC 1A XX (XX != 4)
 void loc_1401154DA(int);
 
-AC 1A 04
+### AC 1A 04
 int loc_1401154BF(int, int);
 
-6C 1C
+### 6C 1C
 void loc_140115536(int, float);
 Note: Sets an entity's (accessed by the int) route movement speed factor to the float value.
 
-6C 1D
-void loc_140115560(int, wchar_t*);
-Note: SetAiRoute(id, waypoint);
+### 6C 1D
+void SetAiRoute(int id, wchar_t* waypoint);
 
-6C 1E
+### 6C 1E
 int loc_140115577(wchar_t*);
 
-AC 1E XX (0 < XX <= 0xC)
-void loc_1401155A1(int, wchar_t*);
-Note: SetAiPath(id, waypoint);
+### AC 1E XX (0 < XX <= 0xC)
+void SetAiPath(int id, wchar_t* waypoint);
 
-AC 1E XX (XX > 0xC)
+### AC 1E XX (XX > 0xC)
 void loc_1401155B5(float, float);
 
-6C 1F
+### 6C 1F
 void loc_1401155CC(int);
 
-AC 1F XX (XX != 0)
+### AC 1F XX (XX != 0)
 bool loc_140115602(int);
 Note: Returns true if the GameObject is not on a route, else false.
 
-6C 20
+### 6C 20
 int loc_140115631(void);
 Note: Returns dword_1412535C4 (whatever that is)
 
-AC 20 XX (0 < XX <= 3)
+### AC 20 XX (0 < XX <= 3)
 void loc_140115657(wchar_t*, float, float);
 Note: Explosion(wchar_t*, float, float);
 
-AC 20 XX (3 < XX)
+### AC 20 XX (3 < XX)
 void loc_140115672(int);
 
-6C 21
+### 6C 21
 void loc_14011569A(int);
 
 AC 21 XX (0 < XX <= 3)
