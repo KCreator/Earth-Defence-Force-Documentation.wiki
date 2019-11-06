@@ -1,0 +1,21 @@
+# Accuracy rating
+> accuracy > 0.005 = S++   
+> accuracy > 0.0025 = S+   
+> accuracy > 0.005 = S   
+> accuracy > 0.01 = A+   
+> accuracy > 0.015 = A   
+> accuracy > 0.02 = A-   
+> accuracy > 0.03 = B+   
+> accuracy > 0.05 = B   
+> accuracy > 0.1 = B-   
+> accuracy > 0.15 = C+   
+> accuracy > 0.2 = C   
+> accuracy > 0.25 = C-   
+> accuracy > 0.3 = D   
+> accuracy > 0.4 = E   
+> accuracy > 0.5 = F   
+> accuracy > 0.6 = G   
+> accuracy > 0.8 = I   
+> accuracy > 1.0 = J   
+> accuracy > 1.2 = K   
+> accuracy > 1.4 = L   
