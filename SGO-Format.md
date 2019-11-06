@@ -147,3 +147,178 @@ game_object_drop_item ドロップアイテム数
       ]
     },
 ガイストGも同様のパラメータがあった。
+### ライトニングボウZA、ZAMDの反射について<br>
+          "type": "int",
+          "name": "Modifier",
+          "value": 10 //→5(GD)
+        },
+        {
+          "type": "float",
+          "value": 0.20000000298023224 //→0.10000000149011612(GD)
+        }
+以上はライトニングボウZA。この部分をGDに置き換えたら反射するようになった。<br>
+### レンジャーの補助装備ステータスについて
+
+      "type": "string",
+      "name": "WeaponIcon",
+      "value": "app:/weapon/icon/none"
+    },
+    {
+      "type": "ptr",
+      "name": "custom_parameter",
+      "value": [
+        {
+          "type": "ptr",
+          "value": [
+            
+            {
+              "type": "ptr",
+              "value": [
+                {
+                  "type": "int",
+                  "value": 15 //歩行速度
+                },
+                {
+                  "type": "float",
+                  "value": 6.0 //6.0倍
+                }
+              ]
+            },
+            {
+              "type": "ptr",
+              "value": [
+                {
+                  "type": "int",
+                  "value": 14 //爆発物ダウン
+                },
+                {
+                  "type": "float",
+                  "value": 1 //爆発物でダウンしない
+                }
+              ]
+            },
+            {
+              "type": "ptr",
+              "value": [
+                {
+                  "type": "int",
+                  "value": 1 //アイテム回収範囲
+                },
+                {
+                  "type": "int",
+                  "value": 2000 //回収範囲2000倍
+                }
+              ]
+            }
+          ]
+        }
+### MLRA-TFについて
+      "type": "ptr",
+      "name": "Ammo_CustomParameter",
+      "value": [
+        {
+          "type": "int",
+          "value": 1
+        },
+        {
+          "type": "int",
+          "value": 1
+        },
+        {
+          "type": "int",
+          "value": 200
+        },
+        {
+          "type": "ptr",
+          "value": [
+            {
+              "type": "float",
+              "value": 0
+            },
+            {
+              "type": "float",
+              "value": 0
+            },
+            {
+              "type": "float",
+              "value": -0.05000000074505806
+            }
+          ]
+        },
+        {
+          "type": "float",
+          "value": 1
+        },
+        {
+          "type": "float",
+          "value": 0.30000001192092896
+        },
+        {
+          "type": "float",
+          "value": 2
+        },
+        {
+          "type": "ptr",
+          "value": [
+            {
+              "type": "int",
+              "value": 45 //ミサイルが点火するまでの時間。MLRA-TWは10
+            },
+            {
+              "type": "float",
+              "value": 0.9900000095367432
+            }
+          ]
+        },
+        {
+          "type": "int",
+          "value": 60
+        },
+        {
+          "type": "int",
+          "value": 0
+        },
+        {
+          "type": "ptr",
+          "value": [
+            {
+              "type": "float",
+              "value": 0.25
+            },
+            {
+              "type": "float",
+              "value": 0.25
+            }
+          ]
+        },
+        {
+          "type": "ptr",
+          "value": [
+            {
+              "type": "int",
+              "value": 0
+            },
+            {
+              "type": "string",
+              "value": "weapon_Ranger_ML_go_Medium"
+            },
+            {
+              "type": "float",
+              "value": 0.6309999823570251
+            },
+            {
+              "type": "float",
+              "value": 1.189210057258606
+            },
+            {
+              "type": "float",
+              "value": 1
+            },
+            {
+              "type": "float",
+              "value": 50
+            }
+          ]
+        }
+      ]
+    },
