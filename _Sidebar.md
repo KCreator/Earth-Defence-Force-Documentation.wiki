@@ -1,1 +1,0 @@
-[SGO Format](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format)
