@@ -333,3 +333,108 @@ game_object_drop_item ドロップアイテム数
         }
       ]
     },
+### ニクス セイバーの武装呼び出し
+
+          "type": "ptr",
+          "name": "Summon_CustomParameter",
+          "value": [
+            {
+              "type": "string",
+              "value": "app:/Object/v508_transport.sgo"
+            },
+            {
+              "type": "string",
+              "value": "app:/object/v509_transportbox.sgo"
+            },
+            {
+              "type": "string",
+              "value": "app:/Object/v504_begaruta_white.sgo"
+            },
+            {
+              "type": "ptr",
+              "value": [
+                {
+                  "type": "ptr",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": 65 //耐久倍率
+                    },
+                    {
+                      "type": "float",
+                      "value": 25 //攻撃力倍率
+                    }
+                  ]
+                },
+                {//ここから 下半身関係のステータス
+                  "type": "ptr",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": 8 //歩行最大速度
+                    },
+                    {
+                      "type": "float",
+                      "value": 0.009999999776482582 //歩行加速度
+                    },
+                    {
+                      "type": "float",
+                      "value": 10//65(アサルト)
+                    },
+                    {
+                      "type": "float",
+                      "value": 0.009999999776482582//0.10000000149011612(アサルト)
+                    }
+                  ]
+                },
+                {
+                  "type": "ptr",
+                  "value": [
+                    {
+                      "type": "float",
+                      "value": 10//40(アサルト)
+                    },
+                    {
+                      "type": "float",
+                      "value": 1//3(アサルト)
+                    },
+                    {
+                      "type": "float",
+                      "value": 25//60(アサルト)
+                    },
+                    {
+                      "type": "int",
+                      "value": 760//240(アサルト)
+                    },
+                    {
+                      "type": "float",
+                      "value": 0.3400000035762787//0.5400000214576721(アサルト)
+                    },
+                    {
+                      "type": "int",
+                      "value": 40//80(アサルト)
+                    }
+                  ]//ここまで
+                },
+                {//ここから 上半身関係のステータス
+                  "type": "ptr",
+                  "value": [
+                    {
+                      "type": "ptr",
+                      "value": [
+                        {
+                          "type": "float",
+                          "value": 120//90(アサルト)
+                        },
+                        {
+                          "type": "float",
+                          "value": 0.019999999552965164//0.10000000149011612(アサルト)
+                        },
+                        {
+                          "type": "float",
+                          "value": 0.019999999552965164//0.10000000149011612(アサルト)
+                        }
+                      ]
+                    }
+                  ]
+                },//ここまで
