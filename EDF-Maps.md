@@ -50,7 +50,7 @@ Map list courtesy of Kemui
 | app:/Map/SK_StepMountain01.mac| Mountain road.
 | app:/Map/SK_Valley01.mac| Valley with a single bridge.
 | app:/Map/SK_Crater01.mac| Map of a large crater.
-| app:/Map/NW_Underground01.mac: "fine" weather only. Caves found inside subway tunnels.
+| app:/Map/NW_Underground01.mac| "fine" weather only. Caves found inside subway tunnels.
 | app:/Map/IG_Cave01.mac| "fine" weather only. Caves with green-ish walls.
 | app:/Map/IG_HornetCave01.mac| "fine" weather only. Deep insides of a hornet's nest.
 | app:/Map/IG_TestLightMap.mac| Resource-light, somewhat empty test city. Low LOD settings.
