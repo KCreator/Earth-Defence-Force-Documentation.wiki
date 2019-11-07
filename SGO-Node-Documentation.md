@@ -1,5 +1,16 @@
 documentation of unlabeled SGO nodes
 
+## Sound node
+    Sound   
+    {   
+        int ???
+        string Sound_Name
+        float ???
+        float ???
+        float ???
+        float ???
+    }
+
 ## zonbi711 note
 ### メモ書き
 Ammo[0] 星5値  
