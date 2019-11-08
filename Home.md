@@ -12,6 +12,10 @@ To anyone contributing: feel free to create pages and add information in your na
 [Useful RAM Addresses](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-RAM-Addresses)   
 [BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
 [SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))   
+[EDF4.1 Missions list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Mission-List)   
+[EDF4.1 Official mission used object SGO list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table)   
+[EDF5 Missions list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
+[EDF5 Official mission used object SGO list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
 [Research Goals](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Research-Goals)
 
 # 日本語
@@ -40,5 +44,11 @@ To anyone contributing: feel free to create pages and add information in your na
 [工具类](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
 [EDF 图](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
 [有用的公式和其他信息](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
-[BVM 文献资料](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
-[SGO 文献资料](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(CN))
+[BVM 文献资料](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)     
+[SGO 文献资料](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(CN))    
+   
+[EDF4.1关卡列表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Mission-List)   
+[EDF4.1官方关卡所用的物体sgo表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table)   
+
+[EDF5关卡列表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
+[EDF5官方关卡所用的物体sgo表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
