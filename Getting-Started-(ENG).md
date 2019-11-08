@@ -1,0 +1,40 @@
+Modding EDF is a relatively simple proccess, especially once you set it up.
+
+# Before starting
+To start modding EDF, It is recommended you have the following:
+* A hex editor
+* A CPK Extractor
+* [SGO Transformation Tool](https://github.com/zeddidragon/sgott)
+
+# Step 1
+Open the game's directory, for example:
+>C:/Program Files/Steam/Steamapps/Common/EARTH DEFENSE FORCE 5   
+
+Inside you should see the following:   
+>SOUND   
+>Chunk01.cpk   
+>DX11.cpk   
+>EDF5.exe   
+>Root.cpk   
+>sdkencryptedappticket64.dll   
+>steam_api64.dll   
+>umbra_sandlot.dll   
+
+Create a new folder, ideally called "Mods" so the directory looks like:
+>SOUND  
+>Mods    
+>Chunk01.cpk   
+>DX11.cpk   
+>EDF5.exe   
+>Root.cpk   
+>sdkencryptedappticket64.dll   
+>steam_api64.dll   
+>umbra_sandlot.dll  
+
+Copy Root.cpk into a folder elsewhere, and run a cpk extractor of your choice on it.
+We are interested in the file: "DEFAULTPACKAGE/Config.sgo". Copy that to your Mods folder and use SGOTT on that file to generate a json, we will be editing this later.
+
+# Step 2
+Open EDF5.exe in a hex editor, we are looking for the unicode string "app:/DEFAULTPACKAGE/Config.sgo". Be absolutely sure your hex editor is set to override mode, and replace that string with "./Mods/Config.sgo". Fill in the rest of the string with '00' bytes. This will force the game to load the local copy you made in the Mods/ folder.
+
+From here, you can edit this file to swap several SGO referneces to local copies in the Mods folder, including the weaponlist and weapontext files. Further documentation will be provided on this wiki.
