@@ -24,6 +24,7 @@ Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Document
 
 ### SolidBullet01
 Size: 1
+
 |Type|Description|Behavour|
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
