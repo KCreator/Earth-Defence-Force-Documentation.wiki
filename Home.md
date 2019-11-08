@@ -14,17 +14,27 @@ To anyone contributing: feel free to create pages and add information in your na
 [SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))
 
 # 日本語
+>注：これは機械翻訳されています。正しい文法で編集してください
+
+プロトタイプEDF Modding wikiへようこそ！現時点では、これは実際のWikiを入手する将来のプレースホルダーです。メインのgitプロジェクトにドキュメントをアップロードし、このwikiを知識で更新できます。
+
+寄稿者の皆様へ：自由にページを作成し、母国語で情報を追加してください。あなたの貢献に感謝します。
 
 ## ウェブページ
-[Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
-[EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
-[Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
-[BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
-[SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(JP))   
-[Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Weapon-List(JP))
+[道具](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
+[EDF 写像](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
+[有用な数式とその他の情報](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
+[BVM ドキュメンテーション](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
+[SGO ドキュメンテーション](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(JP))   
+[武器リスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Weapon-List(JP))
 
 # 中文
+> 注意：这是机器翻译的。请使用正确的语法进行编辑
 
+欢迎使用EDF Modding原型Wiki！
+就目前而言，这是将来获得实际Wiki时的占位符。我们可能会将文档上传到主要的git项目，并用知识更新此Wiki。
+
+对于任何贡献者：可以随意创建页面并以您的母语添加信息。预先感谢您的贡献。
 ## 网页
 [Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
 [EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
