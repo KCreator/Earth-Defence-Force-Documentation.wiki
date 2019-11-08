@@ -58,7 +58,7 @@ Size: 11
 |Float|Impact Laser Speed|Controls how far the impact lasers travel|
 |Int|Impact Laser Segments|How curved the impact lasers can be|
 
-### LaserBullet01
+### LaserBullet02
 Size: 1
 
 |Type|Description|Behavour|
