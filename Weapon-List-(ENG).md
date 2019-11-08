@@ -1,3 +1,5 @@
+# Contents:
+[Ranger](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Weapon-List-%28ENG%29#Ranger)   
 ## Ranger
 |Weapon Name|SGO Path|
 |---|---|
