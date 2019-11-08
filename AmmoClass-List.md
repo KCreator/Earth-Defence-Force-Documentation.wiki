@@ -37,7 +37,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |SlashWaveBullet01|||
 |SmokeCandleBullet01|||
 |SmokeCandleBullet02|||
-|SolidBullet01|Simple bullet type, can be set to bounce||
+|SolidBullet01|Simple bullet type, can be set to bounce|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)|
 |SolidBullet01Rail|||
 |SolidBullet02|||
 |SolidBullet02D|||
