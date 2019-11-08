@@ -54,18 +54,19 @@ Remember! All offsets are calculated from the first byte of the _individual wayp
 +0x24 is an offset to the path waypoint's name. Not all waypoints direct to a valid string since not all are used by name.   
 
 **Shape Setup**, which are about 0x30 in length:   
-+0x08 is the string offset naming the shape type (rectangle, sphere, whatwasthethird).   
-+0x10 is the offset to the shape's name.   
-+0x24 is the offset to the shape's size data.   
++ 0x08 is the string offset naming the shape type **Rectangle, Sphere, Cylinder**.   
++ 0x10 is the offset to the shape's name.   
++ 0x24 is the offset to the shape's size data.   
 
 **Shape Data**, which are about 0x40 in length:   
-+0x00 position X?   
-+0x04 position Y?   
-+0x08 position Z?   
-+0x10 rectangle size X?   
-+0x14 rectangle size Y?   
-+0x18 rectangle size Z?   
-+0x30 sphere diameter?   
++ 0x00 position X?   
++ 0x04 position Y?   
++ 0x08 position Z?   
++ 0x10 rectangle size X?   
++ 0x14 rectangle size Y?   
++ 0x18 rectangle size Z?   
++ 0x30 sphere / cylinder diameter   
++ 0x34 cylinder height
 
 **Camera Path Nodes**, which are exactly 0x74 in length:   
 Remember! All offsets are calculated from the first byte of the _individual node's_ data block.   
