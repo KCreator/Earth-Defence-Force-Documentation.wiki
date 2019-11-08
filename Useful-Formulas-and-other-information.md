@@ -24,3 +24,13 @@
 ```
 result = BASE_VALUE * (p1 * (TARGET_LEVEL / 5)^p2 - p1 + 1)
 ```
+
+# Weapon Categories
+### EDF 5
+|Class|Category|ID|
+|---|---|---|
+|Ranger|Assualt Rifles|000|
+### EDF 4.1
+|Class|Category|ID|
+|---|---|---|
+|Ranger|Assualt Rifles|00|
