@@ -2,7 +2,8 @@
 Usually controlled by the node xgs_scene_object_class
 
 ### Table of Contents:
-[Weapon Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes#Weapon-Classes)
+[Weapon Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes#Weapon-Classes)   
+[Vehicle Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes#Vehicle-Classes)   
 # Weapon Classes
 |Class Name|Notes|See Also|
 |---|---|---|
@@ -26,3 +27,13 @@ Usually controlled by the node xgs_scene_object_class
 |Weapon_VehicleMaser|Added in EDF 5. EMC gun, fires a ray with interesting behavour.||
 |Weapon_VehicleRailGun|||
 |Weapon_VehicleShoot|Supports aiming rays||
+
+
+# Vehicle Classes
+|Class Name|Notes|See Also|
+|---|---|---|
+
+
+# Object Classes
+|Class Name|Notes|See Also|
+|---|---|---|
