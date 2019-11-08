@@ -7,6 +7,7 @@ Documentation of various SGO nodes.
 # Contents:
 [Special Types](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Special-Types)   
 [Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
+[WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)
 
 # Special Types
 ### Sound Parameters
@@ -82,6 +83,20 @@ Size: 1
 |Type|Description|Behavour|
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
+
+# WeaponList node
+Used by weaponlist.sgo   
+Size:
+
+|Type|Description|Behavour|
+|---|---|---|
+|String|Internal Name|Weapons internal name, doesnt seem to be used|
+|String|SGO File path|Path to the weapon sgo to load|
+|Int|Category|Category and Class this weapon belongs to. Refer to <Todo:Document this>|
+|Float|Drop rate|How rare this weapon is|
+|Float|Weapon Level|Weapon's level, determined by (level = value*25), level 4.0 = level 100|
+|Int|Unlock Type|Method of unlocking. 0: Drops normally, 1: Given on new savegame|
+|Structure|Unknown|Probably related to star values|
 
 ## zonbi711 note
 ### メモ書き
