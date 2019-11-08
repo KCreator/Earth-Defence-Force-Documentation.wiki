@@ -58,6 +58,13 @@ Size: 11
 |Float|Impact Laser Speed|Controls how far the impact lasers travel|
 |Int|Impact Laser Segments|How curved the impact lasers can be|
 
+### LaserBullet01
+Size: 1
+
+|Type|Description|Behavour|
+|---|---|---|
+|int|Controls laser type| 0: Simple laser effect, 1: Pulse laser, 2: EDF4 Mothership Genocide Gun beam|
+
 ### SolidBullet01
 Size: 1
 
