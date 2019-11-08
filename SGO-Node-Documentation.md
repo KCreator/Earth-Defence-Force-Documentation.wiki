@@ -1,7 +1,7 @@
 documentation of unlabeled SGO nodes
 
 See Also:
-[AmmoClass](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List)
+[AmmoClass](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List)   
 [Object Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes)
 
 ## Sound node
