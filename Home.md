@@ -11,7 +11,8 @@ To anyone contributing: feel free to create pages and add information in your na
 [Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
 [Useful RAM Addresses](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-RAM-Addresses)   
 [BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
-[SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))
+[SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))   
+[Research Goals](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Research-Goals)
 
 # 日本語
 >注：これは機械翻訳されています。正しい文法で編集してください
