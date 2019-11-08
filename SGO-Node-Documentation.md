@@ -65,6 +65,17 @@ Size: 1
 |---|---|---|
 |int|Controls laser type| 0: Simple laser effect, 1: Pulse laser, 2: EDF4 Mothership Genocide Gun beam|
 
+### LightningBullet01
+Size: 5
+
+|Type|Description|Behavour|
+|---|---|---|
+|Float|Initial Noise|
+|Float|Random Velocity|
+|Float|Curve Noise|
+|Float|Bounce Factor|
+|Int|Modifier|
+
 ### SolidBullet01
 Size: 1
 
