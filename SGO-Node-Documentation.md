@@ -5,22 +5,50 @@ documentation of unlabeled SGO nodes
 [Object Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes)
 
 # Contents:
-[Sound parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)   
+[Special Types](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Special-Types)   
 [Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
 
-## Sound Parameters
-    Sound   
-    {   
-        int ???
-        string Sound_Name
-        float ???
-        float ???
-        float ???
-        float ???
-    }
+# Special Types
+### Sound Parameters
+Size: 6
+
+|Type|Description|Behavour|
+|---|---|---|
+|int|Unknown|Unknown|
+|string|Sound Name|Name of the sound that will play|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+
+### Colour Parameters
+Size: 4
+|Type|Description|Behavour|
+|---|---|---|
+|float|Red|Red value of colour|
+|float|Green|Greenvalue of colour|
+|float|Blue|Bluevalue of colour|
+|float|Alpha|Opacity|
 
 # Ammo_CustomParameter
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
+
+### LaserBullet01
+Size: 11
+
+|Type|Description|Behavour|
+|---|---|---|
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|Laser Flare Colour|The colour of the laser impact "Flare"|
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|Flare light colour| The colour of the impact flare light |
+|Float|Flare Scale|Scale of the impact flare|
+|Float|Flare Light Scale|Scale of the impact flare light|
+|Int|Flare Lifetime|Time, in frames, the impact flare will live for|
+|Int|Number of Impact lasers|Amount of lasers that shoot off the impact point|
+|Float|Unknown|Unknown|
+|Float|Unknown|Unknown|
+|Float|Impact Laser Spread|Controls how much spread the impact lasers have|
+|Float|Impact Laser Speed|Controls how far the impact lasers travel|
+|Int|Impact Laser Segments|How curved the impact lasers can be|
 
 ### SolidBullet01
 Size: 1
