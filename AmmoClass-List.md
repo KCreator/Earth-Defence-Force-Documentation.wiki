@@ -7,6 +7,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |BarrierBullet01||
 |BeamBullet01|Energy pulse, used by ixion weapons in EDF 4||
 |BombBullet01|||
+|BombBullet02|||
 |ClusterBullet01|Highly customisable bullet that emits other bullets. Used by wing diver special weapons||
 |DecoyBullet01|Decoy|||
 |FlameBullet01|Flame bullet, used by flamethrowers||
@@ -16,22 +17,32 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |LaserBullet01|Laser bullet, many customisation options||
 |LaserBullet02|Multiple modes, including pulse laser and genocide gun beam||
 |LaserBullet03|Reflecting laser||
+|LaserSpearBullet01|EDF 5 only, doesnt seem to work||
 |LightningBullet01|Electrical projectile, behavour configurable in ammo_customparameter||
 |MissileBullet01|Homing rocket||
-|MissileBullet02|Homing rocket, emits subprojectiles within certain range, used by blood storm and neagling XEM||
+|MissileBullet02|Homing rocket, emits subprojectiles. Used by Ifrit, Blood Storm and Neagling XEM||
 |NapalmBullet01|Emits subprojectiles over time on impact||
 |NeedleBullet01|Used by GiantBee enemies, large needle projectile||
 |PileBunkerBullet01|||
 |PlasmaBullet01|Plasma, explodes on impact||
+|PulseBullet01| EDF 5 only, energy projectile that explodes on impact||
 |RocketBullet01|||
-|RocketBullet02|Emits subprojectiles||
+|RocketBullet01_LowLight|||
 |SentryGunBullet01|||
 |ShieldBashBullet01|||
 |ShockWaveBullet01|||
+|ShockWaveBullet01Exp|||
+|ShockWaveBullet02|||
+|ShockWaveBullet02Exp|||
 |SlashWaveBullet01|||
 |SmokeCandleBullet01|||
+|SmokeCandleBullet02|||
 |SolidBullet01|Simple bullet type, can be set to bounce||
+|SolidBullet01Rail|||
 |SolidBullet02|||
+|SolidBullet02D|||
+|SolidExpBullet01|||
+|SolidPelletBullet01|||
 |SpiderStringBullet01|||
 |SpiderStringBullet02|||
 |SupportUnitBullet01|||
