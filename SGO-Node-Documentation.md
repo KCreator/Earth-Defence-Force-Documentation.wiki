@@ -31,6 +31,13 @@ Size: 4
 |float|Blue|Bluevalue of colour|
 |float|Alpha|Opacity|
 
+### Star Rating Parameters
+Size: 
+
+|Type|Description|Behavour|
+|---|---|---|
+|Varies|Value at level 5|Used as a baseline for the level equation|
+
 # Ammo_CustomParameter
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
 
