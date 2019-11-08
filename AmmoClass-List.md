@@ -18,7 +18,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |LaserBullet02|Multiple modes, including pulse laser and genocide gun beam||
 |LaserBullet03|Reflecting laser||
 |LaserSpearBullet01|EDF 5 only, doesnt seem to work||
-|LightningBullet01|Electrical projectile, behavour configurable in ammo_customparameter||
+|LightningBullet01|Electrical projectile, behavour configurable in ammo_customparameter|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LightningBullet01)|
 |MissileBullet01|Homing rocket||
 |MissileBullet02|Homing rocket, emits subprojectiles. Used by Ifrit, Blood Storm and Neagling XEM||
 |NapalmBullet01|Emits subprojectiles over time on impact||
