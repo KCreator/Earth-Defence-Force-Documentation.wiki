@@ -32,7 +32,9 @@ To anyone contributing: feel free to create pages and add information in your na
 [有用な数式とその他の情報](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
 [BVM ドキュメンテーション](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
 [SGO ドキュメンテーション](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(JP))   
-[武器リスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Weapon-List(JP))
+[武器リスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Weapon-List(JP))   
+[EDF5 ミッションリスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
+[EDF4.1 ミッションリスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Mission-List)   
 
 # 中文
 > 注意：这是机器翻译的。请使用正确的语法进行编辑
