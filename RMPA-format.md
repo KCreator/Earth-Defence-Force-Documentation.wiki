@@ -42,7 +42,7 @@ Route and Camera Waypoints aren't extended to keep aligned to 0, so only the fir
 +0x24 is an offset to a timing enumerator?
 +0x2C is an offset to a different timing enumerator?
 
-Types:
+# Types
 
 **Route Waypoints**, which are exactly 0x3C in length:
 Remember! All offsets are calculated from the first byte of the _individual waypoint's_ data block.
