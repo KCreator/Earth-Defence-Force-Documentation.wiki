@@ -1,4 +1,4 @@
-documentation of unlabeled SGO nodes
+Documentation of various SGO nodes.
 
 ### See Also
 [AmmoClass](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List)   
