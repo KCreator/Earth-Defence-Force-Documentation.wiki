@@ -1,5 +1,12 @@
 BVM documentation goes here
 
+## AUK233 note:
+>in 4.1:   
+2C(0x7D4, shape name[Seems to use cylinder], object, amount[use int], scale[use float], aggressive[0 or 1]);   
+in 5:   
+2C(0x7D4, point, radius[use float], object, amount[use int], scale[use float], aggressive[0 or 1], delay[use float, 1f = 1s]);   
+Maybe I need to make a txt to record the parameter I know.
+
 ## zonbi711 note
 ### メモ書き
 GetGameDifficulty 0easy 1normal 2hard 3hdst 4inf<br>
