@@ -6,6 +6,7 @@ As it stands right now, this is a placeholder for some future time when we get a
 To anyone contributing: feel free to create pages and add information in your native language. Thank you in advance for your contributions.
 
 ## Pages
+[Getting Started](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))   
 [Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
 [EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
 [Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
