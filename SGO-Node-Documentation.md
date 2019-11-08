@@ -4,7 +4,11 @@ documentation of unlabeled SGO nodes
 [AmmoClass](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List)   
 [Object Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes)
 
-## Sound node
+# Contents:
+[Sound parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)   
+[Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
+
+## Sound Parameters
     Sound   
     {   
         int ???
@@ -14,6 +18,15 @@ documentation of unlabeled SGO nodes
         float ???
         float ???
     }
+
+# Ammo_CustomParameter
+Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
+
+### SolidBullet01
+Size: 1
+|Type|Description|Behavour|
+|---|---|---|
+|int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
 
 ## zonbi711 note
 ### メモ書き
