@@ -19,3 +19,8 @@
 > accuracy > 1.0 = J   
 > accuracy > 1.2 = K   
 > accuracy > 1.4 = L   
+
+# Star level result Formula  
+```
+result = BASE_VALUE * (p1 * (TARGET_LEVEL / 5)^p2 - p1 + 1)
+```
