@@ -36,8 +36,8 @@ To anyone contributing: feel free to create pages and add information in your na
 
 对于任何贡献者：可以随意创建页面并以您的母语添加信息。预先感谢您的贡献。
 ## 网页
-[Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
-[EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
-[Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
-[BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
-[SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(CN))
+[工具类](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
+[EDF 图](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
+[有用的公式和其他信息](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
+[BVM 文献资料](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
+[SGO 文献资料](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(CN))
