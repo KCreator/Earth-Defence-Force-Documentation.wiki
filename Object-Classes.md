@@ -2,7 +2,7 @@
 Usually controlled by the node xgs_scene_object_class
 
 ### Table of Contents:
-
+[Weapon Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes#Weapon-Classes)
 # Weapon Classes
 |Class Name|Notes|See Also|
 |---|---|---|
