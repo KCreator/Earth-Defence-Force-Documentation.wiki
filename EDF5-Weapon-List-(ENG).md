@@ -7,6 +7,7 @@
 ## Ranger
 |Weapon Name|SGO Path|
 |---|---|
+|PA-11|AssultRifle01.sgo|
 |PA-11LS|AWEAPON001.sgo|
 ||AWEAPON002.sgo|
 ||AWEAPON003.sgo|
