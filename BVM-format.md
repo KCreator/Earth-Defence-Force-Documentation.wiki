@@ -89,7 +89,9 @@ game->2C(3200, true, greyboss, 0.010000 ) →かの者NPCの補正倍率を定�
 
     '800': 'Explosion(wchar_t*, float, float);',
     '801': 'Quake(wchar_t*, float, float);',
-
+```  
+  
+```python
     '900': 'AddToMobGroup(string sgo, float)',
     '902': 'CreateMob_Path(str, int, float, float)',
 
@@ -115,7 +117,9 @@ game->2C(3200, true, greyboss, 0.010000 ) →かの者NPCの補正倍率を定�
     '1028': 'set_balam_can_using?(int, int)',
     '1029': 'int CreateVehicle2(str spawnpoint, str sgo, float scale)',
     '1050': 'int loc_1401154BF(int, int);',
+```  
 
+```python
     '2000': 'int CreateEnemy(spawnpoint, sgo, scale, active)',
     '2001': 'int CreateEnemy2(spawnpoint, sgo, scale, active)',
     '2002': 'void CreateEnemyGroup(spawnpoint, radius, sgo_name, count, health_scale, has_aggro);',
@@ -133,7 +137,9 @@ game->2C(3200, true, greyboss, 0.010000 ) →かの者NPCの補正倍率を定�
     '2022': 'CreateFlyingEnemyGroup_OnRoute(str routeNode, flaot distance, str sgoName, int count, float hpScale, bool active)',
     '2023': 'int CreateEnemy3(string spawnpoint, string sgo_name, float hpScale, bool active)',
     '2030': 'int CreateEnemySquad(spawnpoint, radius, sgo_leader, scale_leader, sgo_follower, count, scale_follower, active)',
+```  
 
+```python
     '2100': 'SetGenerator(int id, int, str sgo, int amount, float hpScale, float rate, float interval, bool)',
     '2101': 'set_generator_once??',
     '2200': 'int create_enemy_squad_in_dropboat??(int, str, float, str, int, float, int)',
@@ -162,7 +168,9 @@ game->2C(3200, true, greyboss, 0.010000 ) →かの者NPCの補正倍率を定�
     '3202': 'SetObjectDestroy(int id)',
     '3300': 'int deploy_balam??(int, int, int)',
     '3400': 'int set_follower??(int id, int No.)',
+```   
 
+```python
     '4000': 'play_sound??(str)',
     '4006': 'SetChatter(int id, bool CanTalk)',
     # '4102': '0x1006: void loc_1401150D8(int, str, str, float)',
@@ -194,7 +202,9 @@ game->2C(3200, true, greyboss, 0.010000 ) →かの者NPCの補正倍率を定�
     '5101': 'SetEffectRain(**)',
     '5102': 'SetEffectDust(**)',
     '5103': 'SetEffectFog(**)',
+```  
 
+```python
     '9000': 'CreateEventFactorWait(float TimeDelta)',
     '9001': 'CreateEventFactorTimer(int, float, TimeDelta)',
     '9002': 'CreateEventFactorWait2(float TimeDelta)',
