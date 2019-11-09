@@ -43,6 +43,7 @@ Size:
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
 
 ### LaserBullet01
+NOTE 4.1 behavour. 5 May have changed it slightly.   
 Size: 11
 
 |Type|Description|Behavour|
@@ -67,6 +68,7 @@ Size: 1
 |int|Controls laser type| 0: Simple laser effect, 1: Pulse laser, 2: EDF4 Mothership Genocide Gun beam|
 
 ### LightningBullet01
+NOTE 4.1 behavour. 5 May have changed it slightly.   
 Size: 5
 
 |Type|Description|Behavour|
