@@ -53,3 +53,4 @@ To anyone contributing: feel free to create pages and add information in your na
 [EDF4.1官方关卡所用的物体sgo表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table)   
 [EDF5关卡列表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
 [EDF5官方关卡所用的物体sgo表](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
+[EDF5全武器表, 中日对照](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List(CN))
