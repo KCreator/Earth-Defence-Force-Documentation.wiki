@@ -237,5 +237,5 @@ game->2C(3200, true, greyboss, 0.010000 ) →かの者NPCの補正倍率を定�
     '9300': 'CreateEventFactorAiMoveEnd(int ID)',
     '9301': 'CreateEventFactorAiMoveEndOrDie(int id)',
     '9310': 'CreateEventFactorAiFollow(int Soldier)',
-    '9400': "CreateEventFactorPlayerAreaCheck(",
+    '9400': "CreateEventFactorPlayerAreaCheck(string ShapeNode)",
 ```
