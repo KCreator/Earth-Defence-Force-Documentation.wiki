@@ -105,6 +105,7 @@ Documentation of a weapon SGO
 TODO: Add all values in order
 
 |Node Name|Description|
+|---|---|
 |AmmoClass|Name of the bullet to use|
 |AmmoSpeed|How fast the bullet travels|
 |AmmoAlive|How long the bullet should exist for, in frames.|
