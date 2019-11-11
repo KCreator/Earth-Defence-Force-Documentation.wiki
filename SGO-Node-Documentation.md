@@ -100,6 +100,18 @@ Size:
 |Int|Unlock Type|Method of unlocking. 0: Drops normally, 1: Given on new savegame|
 |Structure|Unknown|Probably related to star values|
 
+#Weapon SGO
+Documentation of a weapon SGO
+TODO: Add all values in order
+
+|Node Name|Description|
+|AmmoClass|Name of the bullet to use|
+|AmmoSpeed|How fast the bullet travels|
+|AmmoAlive|How long the bullet should exist for, in frames.|
+|AmmoCount||
+|AmmoExplosion|Explosive radius of bullet|
+|AmmoDamage|Damage value of bullet|
+
 ## zonbi711 note
 ### メモ書き
 Ammo[0] 星5値  
