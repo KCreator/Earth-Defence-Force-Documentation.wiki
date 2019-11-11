@@ -15,7 +15,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |GrenadeBullet01|Grenade, multiple options in ammo_customparameter||
 |HomingLaserBullet01|Homing beam projectile, used by Mirage weapons||
 |LaserBullet01|Laser bullet, many customisation options|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)|
-|LaserBullet02|Multiple modes, including pulse laser and genocide gun beam||
+|LaserBullet02|Multiple modes, including pulse laser and genocide gun beam|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#laserbullet02)|
 |LaserBullet03|Reflecting laser||
 |LaserSpearBullet01|EDF 5 only, doesnt seem to work||
 |LightningBullet01|Electrical projectile, behavour configurable in ammo_customparameter|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LightningBullet01)|
