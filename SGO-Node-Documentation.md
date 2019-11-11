@@ -100,9 +100,9 @@ Size:
 |Int|Unlock Type|Method of unlocking. 0: Drops normally, 1: Given on new savegame|
 |Structure|Unknown|Probably related to star values|
 
-#Weapon SGO
-Documentation of a weapon SGO
-TODO: Add all values in order
+# Weapon SGO
+Documentation of a weapon SGO   
+TODO: Add all values in order   
 
 |Node Name|Description|
 |---|---|
