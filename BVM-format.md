@@ -1,4 +1,22 @@
-BVM documentation goes here
+# Header
+The BVM header is as followed:
+* Hex identifier "0x42 0x56 0x4D 0x20", forming the string: 'BVM '.
+* 4-byte unknown, usualy "0x50 (P) 0x0 0x0 0x0"
+* Padding bytes, size 8
+* Unknown Bytes: 0x38, 0x1, 0x15, 0x1, 0x2, 0x0, 0x0, 0x0
+* 4 byte integer defining number of global variables
+* 4 byte integer defining offset to variables
+* 4 byte integer defining number of functions
+* 4 byte integer defining offset to functions
+* Unknown Bytes: 0x00, 0x02, 0x00, 0x00, 0x00, 0x02, 0x00, 0x00
+* 4 byte integer defining Pointer to default values
+* 4 byte integer defining Pointer to functions start
+* 4 byte integer defining Pointer to string table
+* 4 byte integer point to string refering to BVM type (?)
+
+# BVM Code
+
+# String Table
 
 ## AUK233 note:
 >in 4.1:   
