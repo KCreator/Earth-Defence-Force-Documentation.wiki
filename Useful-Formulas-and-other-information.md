@@ -21,9 +21,41 @@
 > accuracy > 1.4 = L   
 
 # Star level result Formula  
+Part from *SomeWeapon.SGO :  
+```json
+      "type": "ptr",
+      "name": "AmmoDamage",
+      "value": [
+        {
+          "type": "float",
+          "value": 12000    // base value
+        },
+        {
+          "type": "int",
+          "value": 8       // type, ReloadTime, FireRate, AmmoSpeed,
+        },                 // FireAccuracy, FireAccuracy are different
+        {
+          "type": "int",
+          "value": 1
+        },
+        {
+          "type": "int",
+          "value": 8      // Max Star Level
+        },
+        {
+          "type": "float",
+          "value": 0.5    // parameter_1 (p1)
+        },
+        {
+          "type": "float",
+          "value": 0.5   // parameter_2 (p2)
+        }
+      ]
+```
 ```
 result = BASE_VALUE * (p1 * (TARGET_LEVEL / 5)^p2 - p1 + 1)
 ```
+LaTeX:  
 ![](http://latex.codecogs.com/png.latex?\\z={b}\times{(p1\times({S\over5})^{p2}-p1+1)})
 
 # Weapon Categories
