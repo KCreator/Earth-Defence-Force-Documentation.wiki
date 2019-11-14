@@ -24,7 +24,7 @@
 ```
 result = BASE_VALUE * (p1 * (TARGET_LEVEL / 5)^p2 - p1 + 1)
 ```
-![](http://latex.codecogs.com/png.latex?\\z={b}\times{(p1\times(S\div5)^{p2}-p1+1)})
+![](http://latex.codecogs.com/png.latex?\\z={b}\times{(p1\times({S\over5})^{p2}-p1+1)})
 
 # Weapon Categories
 ### EDF 5
