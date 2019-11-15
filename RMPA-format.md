@@ -48,22 +48,21 @@ Route and Camera Waypoints aren't extended to keep aligned to 0, so only the fir
 **Route Waypoints**, which are exactly 0x3C in length:   
 Remember! All offsets are calculated from the first byte of the _individual waypoint's_ data block.   
 - +0x00 is the waypoint's number in the current route, starting from 0.   
-- +0x04    
+- +0x04 how many next-waypoints   
 - +0x08 is an offset to a 0x10 sized block that controls what the next waypoint will be.   
 - +0x10 is an offset to the end of that 0x10-sized next-waypoint block.  
-- +0x14   
-- +0x18    
-- +0x1C is an offset to an SGO that'll apply extra settings, mostly just width. 
 - +0x14 is the numeric waypoint identifier based on the whole RMPA.   
-- +0x20    
+- +0x18 extra SGO size   
+- +0x1C is an offset to an SGO that'll apply extra settings, mostly just width. 
+- +0x20  name string length     
 - +0x24 is an offset to the path waypoint's name. Not all waypoints direct to a valid string since not all are used by name.   
 
 **Shape Setup**, which are about 0x30 in length:   
-- +0x04   
+- +0x04  name string length    
 - +0x08 is the string offset naming the shape type **Rectangle, Sphere, Cylinder**.   
-- +0x0c    
+- +0x0c  name string length     
 - +0x10 is the offset to the shape's name.   
-- +0x18   
+- +0x18 is the offset to the shape's size data, equal with 0x24   
 - +0x1C is the numeric waypoint identifier based on the whole RMPA.
 - +0x24 is the offset to the shape's size data.   
 
@@ -101,7 +100,7 @@ Remember! All offsets are calculated from the first byte of the _individual node
 - +0x04 appears to be a pointer to the end of the current enumeration it's a part of.
 - +0x08 is the numeric waypoint identifier based on the whole RMPA?   
 - The first set of floats is the spawnpoint itself, while the second set is where the spawned entity will "Look at".   
-- +0x30   
+- +0x30 name string length     
 - +0x34 is the offset to the spawn's name.   
 
 # mp-s notes:
