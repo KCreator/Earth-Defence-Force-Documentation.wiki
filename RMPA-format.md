@@ -93,3 +93,39 @@ Remember! All offsets are calculated from the first byte of the _individual node
 +0x08 is the numeric waypoint identifier based on the whole RMPA?   
 The first set of floats is the spawnpoint itself, while the second set is where the spawned entity will "Look at".   
 +0x34 is the offset to the spawn's name.   
+
+# mp-s notes:
+###### RMPA Header
+- Type Header--routes  
+    - enumeration Sub-header 1  
+    - enumeration Sub-header 2  
+    - enumeration Sub-header 3  
+        - Waypoint 1-1   
+        - waypoint 1-2
+        - route bind
+        - sgo extra
+        - route bind
+        - sgo extra  
+        - ...
+- Type Header--Shape
+    - enumeration Sub-header 1  
+    - enumeration Sub-header 2  
+        - Shape setup1  
+        - shape setup2
+        - shape data  
+        - shape data  
+        - Shape setup1  
+        - shape setup2
+        - shape data  
+        - shape data  
+- Type Header--camera  
+    - placeholder
+- Type Header--spawnpoint  
+    - enumeration Sub-header 1  
+    - enumeration Sub-header 2  
+        - spawnpoint 1-1  
+        - spawnpoint 1-2  
+        - spawnpoint 1-3  
+        - spawnpoint 2-1  
+        - spawnpoint 2-2  
+- string table list  
