@@ -8,3 +8,11 @@
 
 0x09 : compressed contents
 
+- guess:
+  ```
+  huffman
+  lzss
+  lz77
+  lzw
+  lzss + huffman
+  ```
