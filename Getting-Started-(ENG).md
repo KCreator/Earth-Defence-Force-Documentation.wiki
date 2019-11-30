@@ -34,6 +34,10 @@ Create a new folder, ideally called "Mods" so the directory looks like:
 Copy Root.cpk into a folder elsewhere, and run a cpk extractor of your choice on it.
 We are interested in the file: "DEFAULTPACKAGE/Config.sgo". Copy that to your Mods folder and use SGOTT on that file to generate a json, we will be editing this later.
 
+## Recommended CPK Extractors:
+[YACpkTool](https://github.com/Brolijah/YACpkTool): Cabable of extracting the entire archive, has no UI   
+[CriPakTools](https://github.com/wmltogether/CriPakTools/releases): Has a UI   
+
 # Step 2
 Open EDF5.exe in a hex editor, we are looking for the unicode string "app:/DEFAULTPACKAGE/Config.sgo". Be absolutely sure your hex editor is set to override mode, and replace that string with "./Mods/Config.sgo". Fill in the rest of the string with '00' bytes. This will force the game to load the local copy you made in the Mods/ folder.
 
