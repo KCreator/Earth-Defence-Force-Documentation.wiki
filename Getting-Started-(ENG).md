@@ -39,6 +39,14 @@ We are interested in the file: "DEFAULTPACKAGE/Config.sgo". Copy that to your Mo
 [CriPakTools](https://github.com/wmltogether/CriPakTools/releases): Has a UI   
 
 # Step 2
-Open EDF5.exe in a hex editor, we are looking for the unicode string "app:/DEFAULTPACKAGE/Config.sgo". Be absolutely sure your hex editor is set to override mode, and replace that string with "./Mods/Config.sgo". Fill in the rest of the string with '00' bytes. This will force the game to load the local copy you made in the Mods/ folder.
+Open EDF5.exe in a hex editor. We are looking for the unicode string "app:/DEFAULTPACKAGE/Config.sgo".
+Be absolutely sure your hex editor is set to override mode, and replace that string with "./Mods/Config.sgo". Fill in the rest of the string with '00' bytes. This will force the game to load the local copy you made in the Mods/ folder.
 
-From here, you can edit this file to swap several SGO referneces to local copies in the Mods folder, including the weaponlist and weapontext files. Further documentation will be provided on this wiki.
+After this step, you should have something like this:
+![](https://raw.githubusercontent.com/KCreator/Earth-Defence-Force-Documentation/master/Documents/EDF5Modding%20End%20result.png)
+
+From here, you can edit this file to swap several SGO references to local copies in the Mods folder, including the weaponlist and weapontext files. Further documentation will be provided on this wiki.
+
+# Step 3:
+Open the json (config.json) created in step 1.
+TODO: Finish documentation on loading custom weapon lists
