@@ -1,5 +1,5 @@
 # Accuracy rating
-> accuracy > 0.005 = S++   
+> accuracy > 0.0005 = S++   
 > accuracy > 0.0025 = S+   
 > accuracy > 0.005 = S   
 > accuracy > 0.01 = A+   
