@@ -19,6 +19,8 @@ Appears to be an archive, contains evidence of CMPL compression. Stores textures
 - 0x18 ->  0x20 length block:
     - 0x00 file name relative position
     - 0x04 file size
+    - 0x08 parent directory name
+    - 0x0C bool?
     - 0x10 FILETIME 
     - 0x18 file content absolute start position
 
