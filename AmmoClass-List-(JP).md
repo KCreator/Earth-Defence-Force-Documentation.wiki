@@ -1,0 +1,51 @@
+# Ammo Class
+> 注：翻訳は不完全です   
+
+AmmoClassは、武器が放出する発射物を定義します。これは有効な箇条書きタイプのリストです
+
+|Name|Notes|See Also
+|---|---|---|
+|AcidBullet01|Acid projectile||
+|BarrierBullet01||
+|BeamBullet01|Energy pulse, used by ixion weapons in EDF 4||
+|BombBullet01|||
+|BombBullet02|||
+|ClusterBullet01|Highly customisable bullet that emits other bullets. Used by wing diver special weapons||
+|DecoyBullet01|Decoy|||
+|FlameBullet01|Flame bullet, used by flamethrowers||
+|FlameBullet02|Fireball bullet||
+|GrenadeBullet01|Grenade, multiple options in ammo_customparameter||
+|HomingLaserBullet01|Homing beam projectile, used by Mirage weapons||
+|LaserBullet01|Laser bullet, many customisation options|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)|
+|LaserBullet02|Multiple modes, including pulse laser and genocide gun beam|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#laserbullet02)|
+|LaserBullet03|Reflecting laser||
+|LaserSpearBullet01|EDF 5 only, doesnt seem to work||
+|LightningBullet01|Electrical projectile, behavour configurable in ammo_customparameter|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LightningBullet01)|
+|MissileBullet01|Homing rocket||
+|MissileBullet02|Homing rocket, emits subprojectiles. Used by Ifrit, Blood Storm and Neagling XEM||
+|NapalmBullet01|Emits subprojectiles over time on impact||
+|NeedleBullet01|Used by GiantBee enemies, large needle projectile||
+|PileBunkerBullet01|||
+|PlasmaBullet01|Plasma, explodes on impact||
+|PulseBullet01| EDF 5 only, energy projectile that explodes on impact||
+|RocketBullet01|||
+|RocketBullet01_LowLight|||
+|SentryGunBullet01|||
+|ShieldBashBullet01|||
+|ShockWaveBullet01|||
+|ShockWaveBullet01Exp|||
+|ShockWaveBullet02|||
+|ShockWaveBullet02Exp|||
+|SlashWaveBullet01|||
+|SmokeCandleBullet01|||
+|SmokeCandleBullet02|||
+|SolidBullet01|Simple bullet type, can be set to bounce|[Ammo_CustomParameter Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)|
+|SolidBullet01Rail|||
+|SolidBullet02|||
+|SolidBullet02D|||
+|SolidExpBullet01|||
+|SolidPelletBullet01|||
+|SpiderStringBullet01|Spider web, does damage per impact over its entire lifetime, thread sticks to objects||
+|SpiderStringBullet02|Retarius/Aranea web, similar to 01, but applies a pulling force towards the shooter||
+|SupportUnitBullet01|||
+|TargetMarkerBullet01|||
