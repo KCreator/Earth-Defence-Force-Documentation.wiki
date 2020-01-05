@@ -8,15 +8,11 @@ To anyone contributing: feel free to create pages and add information in your na
 ## Pages
 [Getting Started](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))   
 [Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
-[EDF Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
 [Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
 [Useful RAM Addresses](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-RAM-Addresses)   
 [BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
 [SGO Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))   
-[EDF4.1 Missions list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Mission-List)   
-[EDF4.1 Official mission used object SGO list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table)   
-[EDF5 Missions list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
-[EDF5 Official mission used object SGO list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
+[Lists](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Lists-(Eng))   
 [Research Goals](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Research-Goals)
 
 # 日本語
