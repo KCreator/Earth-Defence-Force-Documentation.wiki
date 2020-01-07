@@ -94,7 +94,7 @@ Used by weapons to describe certain parameters:
 ## Accessory Paramaters
 Each parameter is a small structure added to the customparameter structure, with an integer "id":   
 |Type|Description/Behavour|
-|---|---|---|
+|---|---|
 |0|Amount healed bonus, used by relief assistance equiptment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
 |1|Pickup circle modifier. 100% is assumed, supplied values multiply this value and when applied the circle becomes always active|
 |2|Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
