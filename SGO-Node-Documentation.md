@@ -7,6 +7,7 @@ Documentation of various SGO nodes.
 # Contents:
 [Special Types](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Special-Types)   
 [Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
+[customparameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Customparamater)   
 [WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)
 
 # Special Types
@@ -85,6 +86,28 @@ Size: 1
 |Type|Description|Behavour|
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
+
+# CustomParameter
+Used by weapons to describe certain parameters:   
+### Contents:
+
+## Accessory Paramaters
+Each parameter is a small structure added to the customparameter structure, with an integer "id":   
+|Type|Description/Behavour|
+|---|---|---|
+|0|Amount healed bonus, used by relief assistance equiptment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
+|1|Pickup circle modifier. 100% is assumed, supplied values multiply this value and when applied the circle becomes always active|
+|2|Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
+|12|Enables multi-lock for lock on weapons, should have a value of 1 to enable|
+|13|Lock on speed multiplier.|
+|14|Blast wave knockdown immunity.|
+|15|Walk/run speed modifier.|
+|16|Lock on range modifier.|
+|100|Dash speed (Ranger) modifier.|
+|101|"Swirl Speed" modifier.|
+|102|Dash accelleration modifier.|
+|103|Speed Reduction During Dash (being hit) (a value of 1 seems to give you the 'best' protection, being 0% in the GUI)|
+|104|Obstacle Destruction during dash setting.|
 
 # WeaponList node
 Used by weaponlist.sgo   
