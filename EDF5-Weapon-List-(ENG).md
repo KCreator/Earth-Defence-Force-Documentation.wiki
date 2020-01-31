@@ -6,7 +6,7 @@
 [Vehicle Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Weapon-List-%28ENG%29#Vehicle-Weapons)  
 ## Ranger
 |Weapon Name|SGO Path|Link to JSON
-|---|---|--|
+|---|---|---|
 |PA-11|AssultRifle01.sgo|[AssultRifle01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/assultrifle01.json)|
 |PA-11LS|AWEAPON001.sgo|[AWEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon001.json)|
 |Minion Buster|AWEAPON002.sgo|[AWEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon002.json)|
@@ -51,5 +51,15 @@
 |---|---|
 
 ## Vehicle Weapons
-|Weapon Name|SGO Path|
-|---|---|
+|Weapon Name|SGO Path|Link to JSON|
+|---|---|---|
+|Fuel|v_fuel01.sgo|[v_fuel01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_fuel01.json)|
+|Meltgun|v_505tank_puke.sgo|[v_505tank_puke.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_505tank_puke.json)|
+|Unguided Bomb|v_409heli_bomb01.sgo|[v_409heli_bomb01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_409heli_bomb01.json)|
+|Light Machine Gun (Left)|v_503_bike_gun_l.sgo|[v_503_bike_gun_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_l.json)|
+|Light Machine Gun (Right)|v_503_bike_gun_r.sgo|[v_503_bike_gun_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_r.json)|
+|Railgun|v_403tank_cannon01.sgo|[v_403tank_cannon01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon01.json)
+|Menace Electromagnetic Launcher|v_403tank_cannon02.sgo|[v_403tank_cannon02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon02.json)
+|Epsilon Blast|v_403tank_cannon03.sgo|[v_403tank_cannon03.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon03.json)
+|Force Saber (Left)|v_503_bike_laser_l.sgo|[v_503_bike_laser_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_laser_l.json)
+|Force Saber (Right)|v_503_bike_laser_r.sgo|[v_503_bike_laser_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_laser_r.json)
