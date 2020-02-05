@@ -139,9 +139,9 @@ TODO: Document everything
 |AmmoDamageReduce|Damage falloff configuration|
 |AmmoExplosion|Explosive radius of bullet|
 |AmmoGravityFactor|Gravity value applied to bullet|
-|AmmoHitImpulseAdjust|Possibly the hit force|
+|AmmoHitImpulseAdjust|Hit "force", how much it can knock physical objects away|
 |AmmoHitSe|Sound effect of bullet impact|
-|AmmoHitSizeAdjust|Unknown. Possibly recales the projectile hitbox.|
+|AmmoHitSizeAdjust|Adjusts projectile hitbox. (and hit effect size)|
 |AmmoIsPenetration|Boolean value that determines if the projectile can peirce enemies.|
 |AmmoModel|Path to the model the bullet should use. Not always needed|
 |AmmoOwnerMove|Scale of velocity to inherit from the player|
@@ -153,7 +153,7 @@ TODO: Document everything
 |BaseAnimation|Name of the animation used when idle|
 |ChangeAnimation|Name of the animation used when swapping in/out|
 |EnergyChargeRequire|How much wing diver energy this weapon uses to reload|
-|ExtPrams|Unknown|
+|ExtPrams|Used by fencer's Swing Speed or Charge Speed.|
 |FireAccuracy|Inaccuracy of weapon possibly in radians, 0 being perfect.|
 |FireBurstCount|How many shots in a burst.|
 |FireBurstInterval|Interval between shots in a burst|
