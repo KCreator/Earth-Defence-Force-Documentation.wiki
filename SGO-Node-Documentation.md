@@ -125,17 +125,78 @@ Size:
 |Structure|Unknown|Probably related to star values|
 
 # Weapon SGO
-Documentation of a weapon SGO   
-TODO: Add all values in order   
+Documentation of a weapon SGO (Note: For EDF 5. 4.1 shares most of this)   
+TODO: Document everything   
 
 |Node Name|Description|
 |---|---|
-|AmmoClass|Name of the bullet to use|
-|AmmoSpeed|How fast the bullet travels|
+|AimAnimation|Name of the animation used while aiming|
 |AmmoAlive|How long the bullet should exist for, in frames.|
-|AmmoCount||
-|AmmoExplosion|Explosive radius of bullet|
+|AmmoClass|Name of the bullet to use|
+|AmmoColor|Colour of the bullet|
+|AmmoCount|Maximum ammo for the weapon's clip|
 |AmmoDamage|Damage value of bullet|
+|AmmoDamageReduce|Damage falloff configuration|
+|AmmoExplosion|Explosive radius of bullet|
+|AmmoGravityFactor|Gravity value applied to bullet|
+|AmmoHitImpulseAdjust|Possibly the hit force|
+|AmmoHitSe|Sound effect of bullet impact|
+|AmmoHitSizeAdjust|Unknown. Possibly recales the projectile hitbox.|
+|AmmoIsPenetration|Boolean value that determines if the projectile can peirce enemies.|
+|AmmoModel|Path to the model the bullet should use. Not always needed|
+|AmmoOwnerMove|Scale of velocity to inherit from the player|
+|AmmoSize|Size of projectile|
+|AmmoSpeed|How fast the bullet travels|
+|Ammo_CustomParameter|Further configures bullet based on its class|
+|Ammo_EquipVoice|Voice line to play when equiping. Used by Air Raids|
+|AngleAdjust|Adjusts angles of weapon model?|
+|BaseAnimation|Name of the animation used when idle|
+|ChangeAnimation|Name of the animation used when swapping in/out|
+|EnergyChargeRequire|How much wing diver energy this weapon uses to reload|
+|ExtPrams|Unknown|
+|FireAccuracy|Inaccuracy of weapon possibly in radians, 0 being perfect.|
+|FireBurstCount|How many shots in a burst.|
+|FireBurstInterval|Interval between shots in a burst|
+|FireCondition|Unknown?|
+|FireCount|Amount of projectiles per shot|
+|FireInterval|Fire rate. Amount of frames it takes to fire again|
+|FireLoadSe||
+|FireRecoil||
+|FireSe|Sound effect used by the weapon|
+|FireSpreadType|Type of spread|
+|FireSpreadWidth|Width of spread|
+|FireType||
+|FireVector|Vector of firing|
+|LockonAngle|Determines the size of the lock-on square|
+|LockonFailedTime||
+|LockonHoldTime||
+|LockonRange|Range of target lock ability|
+|LockonTargetType|Type of lock on targeting to use|
+|LockonTime||
+|LockonType||
+|Lockon_AutoTimeOut||
+|Lockon_DistributionType||
+|Lockon_FireEndToClear||
+|ModelConstraint||
+|MuzzleFlash|Type of muzzle flash to use|
+|MuzzleFlash_CustomParameter|Parameters of muzzle flash|
+|ReloadAnimation|Name of the animation used when reloading|
+|ReloadInit||
+|ReloadTime|Time, in frames, it takes to reload|
+|ReloadType|Type of reload. 0:Normal, 1:Wing diver style, 2:Credits|
+|SecondaryFire_Parameter|parameter of secondary fire, e.g. Zoom value|
+|SecondaryFire_Type|Type of secondary fire. 0:None, 1:Zoom, 2:Trigger|
+|ShellCase|Parameters defining ejected shell casings|
+|ShellCaseDischargeSe||
+|ShellCase_CustomParameter||
+|Sight_animation_model||
+|WeaponIcon|Path of weapon icon dss.|
+|animation_model|Weapon's model|
+|custom_parameter|Configures weapon class|
+|name.<lang>|Name of weapon|
+|resource|Resources used by weapon. Not 100% needed by observation|
+|use_underground|Weapon can be used underground?|
+|xgs_scene_object_class|Classname of weapon.|
 
 ## zonbi711 note
 ### メモ書き
