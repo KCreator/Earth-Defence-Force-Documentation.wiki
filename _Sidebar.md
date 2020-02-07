@@ -6,7 +6,7 @@
 [Lists](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Lists-(Eng))   
 |JP|   
 [ホームページ](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki#日本語)  
-[リスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Lists-(JP)) 
+[リスト](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Lists-(JP))   
 |CN|   
 [主页](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki)   
-[编目](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Lists-(CN)) 
+[编目](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Lists-(CN))   
