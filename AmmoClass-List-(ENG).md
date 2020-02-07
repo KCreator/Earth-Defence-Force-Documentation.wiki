@@ -41,7 +41,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |SolidBullet01Rail|||
 |SolidBullet02|||
 |SolidBullet02D|||
-|SolidExpBullet01|||
+|SolidExpBullet01|Minion Buster style bullet||
 |SolidPelletBullet01|||
 |SpiderStringBullet01|Spider web, does damage per impact over its entire lifetime, thread sticks to objects||
 |SpiderStringBullet02|Retarius/Aranea web, similar to 01, but applies a pulling force towards the shooter||
