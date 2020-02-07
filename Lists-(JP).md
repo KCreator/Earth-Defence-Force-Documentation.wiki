@@ -1,0 +1,14 @@
+このウェブページは翻訳が必要です
+
+This is a portal page for various lists
+
+[Ammo Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List-(ENG))   
+[Sound Effects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-5-Sound-effects-(ENG))   
+[Maps](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Maps)   
+[Music](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF-Music)   
+[4.1 Missions](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Mission-List)   
+[5 Missions](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
+[Object Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes)   
+[4.1 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table)   
+[5 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
+[5 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG))
