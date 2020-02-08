@@ -43,7 +43,49 @@ Size:
 # Ammo_CustomParameter
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
 
-### LaserBullet01
+## ClusterBullet01
+Size: 
+|Type|Description|Behavour|
+|---|---|---|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|int|Unknown|Unknown|
+|struct|Homing Properties Struct?|Seems to control homing properties|
+|struct|Subbullet definition?|Controls sub bullets|
+
+### Homing Properties struct:   
+Size: 2   
+|Type|Description|Behavour|
+|---|---|---|
+|int|Enabled?||
+|float|Homing lockon radius?|Unknown|
+   
+### Clusterbullet subbullet struct:  
+Size: 
+|Type|Description|Behavour|
+|---|---|---|
+|struct|Unknown|Unknown|
+|struct|Unknown|Unknown|
+|int|Unknown|Unknown|
+|int|Unknown|Unknown|
+|string|AmmoClass|Defines class of sub projectile to use.|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|int|Unknown|Unknown|
+|int|Unknown|Unknown|
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the sub projectile emitted |
+|struct|Ammo_Customparameter?|Ammo_Customparameter?|
+|int|Unknown|Unknown|
+|int|Unknown|Unknown|
+|int|Unknown|Unknown|
+|struct|Unknown|Unknown|
+|struct|Unknown|Unknown|
+
+## LaserBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.   
 Size: 11
 
@@ -61,14 +103,14 @@ Size: 11
 |Float|Impact Laser Speed|Controls how far the impact lasers travel|
 |Int|Impact Laser Segments|How curved the impact lasers can be|
 
-### LaserBullet02
+## LaserBullet02
 Size: 1
 
 |Type|Description|Behavour|
 |---|---|---|
 |int|Controls laser type| 0: Simple laser effect, 1: Pulse laser, 2: EDF4 Mothership Genocide Gun beam|
 
-### LightningBullet01
+## LightningBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.   
 Size: 5
 
@@ -80,7 +122,7 @@ Size: 5
 |Float|Bounce Factor|
 |Int|Modifier|
 
-### SolidBullet01
+## SolidBullet01
 Size: 1
 
 |Type|Description|Behavour|
