@@ -1,5 +1,8 @@
 A type of archive containing various data.
 
+Additional notes:
+0xC: Size of largest file?
+
 Format:
 ### s. note:  
 0x00 Header: SSA\0  
