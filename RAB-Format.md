@@ -2,6 +2,7 @@ A type of archive containing various data.
 
 Additional notes:
 0xC: Size of largest file?
+0x10: Uncompressed Size of largest file?
 
 Format:
 ### s. note:  
