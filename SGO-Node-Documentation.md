@@ -122,6 +122,18 @@ Size: 5
 |Float|Bounce Factor|
 |Int|Modifier|
 
+## NapalmBullet01
+Size:   
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|??|??|
+|struct|Spread?|Seems to control "spread" of subprojectiles|
+|Float|Trail Noise|How much "Noise" the smoke trail has|
+|Int|Trail lifetime?|How long the trail lasts?|
+|struct|Napalm Emitter Parameters|The parameters of the napalm emitter itself.|
+|[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)|Napalm Sound Effect|The sound to play during emission|
+
 ## SolidBullet01
 Size: 1
 
