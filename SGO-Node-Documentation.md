@@ -217,7 +217,7 @@ TODO: Document everything
 |FireLoadSe||
 |FireRecoil||
 |FireSe|Sound effect used by the weapon|
-|FireSpreadType|Type of spread|
+|FireSpreadType|Type of spread: 0 - No pattern, 1 - Wide horizontal spread, 2 - Narrow horizontal spread, 3 - Broad vertical spread, 4 - Narrow vertical spread|
 |FireSpreadWidth|Width of spread|
 |FireType||
 |FireVector|Vector of firing|
