@@ -97,16 +97,16 @@ LaTeX:
 |Air Raider|Bombers|312|
 |Air Raider|Missiles|313|
 |Air Raider|Satellites|314|
-|Air Raider|Engineer_Long|301|
-|Air Raider|Engineer_Bomb|303|
-|Air Raider|Engineer_Cannon|304|
-|Air Raider|Engineer_Support|302|
-|Air Raider|Engineer_Special|305|
-|Air Raider|Engineer_Vehicle1|306|
-|Air Raider|Engineer_Vehicle2|307|
-|Air Raider|Engineer_Vehicle3|308|
-|Air Raider|Engineer_Vehicle4|309|
-|Air Raider|Engineer_Vehicle5|320|
+|Air Raider|Engineer Long|301|
+|Air Raider|Engineer Bomb|303|
+|Air Raider|Engineer Cannon|304|
+|Air Raider|Engineer Support|302|
+|Air Raider|Engineer Special|305|
+|Air Raider|Engineer Vehicle 1|306|
+|Air Raider|Engineer Vehicle 2|307|
+|Air Raider|Engineer Vehicle 3|308|
+|Air Raider|Engineer Vehicle 4|309|
+|Air Raider|Engineer Vehicle 5|320|
 ### EDF 4.1
 |Class|Category|ID|
 |---|---|---|
