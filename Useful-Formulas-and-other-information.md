@@ -63,6 +63,21 @@ LaTeX:
 |Class|Category|ID|
 |---|---|---|
 |Ranger|Assualt Rifles|000|
+|Ranger|Shotguns|1|
+|Ranger|Sniper Rifles|2|
+|Ranger|Rocket Launcher|3|
+|Ranger|Missile Launcher|4|
+|Ranger|Grenades|5|
+|Ranger|Special|6|
+|Ranger|Support|7|
+|Ranger|Vehicle 1|8|
+|Ranger|Vehicle 2|9|
+|Ranger|Vehicle 3|10|
+|Wing Diver|Short Range|100|
+|Wing Diver|Middle Laser|101|
+|Wing Diver|Middle Thunder|102|
+|Wing Diver|Middle Beam|103|
+
 ### EDF 4.1
 |Class|Category|ID|
 |---|---|---|
