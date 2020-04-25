@@ -74,10 +74,39 @@ LaTeX:
 |Ranger|Vehicle 2|9|
 |Ranger|Vehicle 3|10|
 |Wing Diver|Short Range|100|
-|Wing Diver|Middle Laser|101|
-|Wing Diver|Middle Thunder|102|
-|Wing Diver|Middle Beam|103|
-
+|Wing Diver|Kinetic Weapons|101|
+|Wing Diver|Energy Weapons|102|
+|Wing Diver|Pulse Weapons|103|
+|Wing Diver|Long Range|104|
+|Wing Diver|Ranged Weapons|105|
+|Wing Diver|Homing Weapons|106|
+|Wing Diver|Special|107|
+|Wing Diver|Plasma Cores|108|
+|Fencer|CC Strikers|200|
+|Fencer|CC Piercers|201|
+|Fencer|Shields|202|
+|Fencer|Autocannons|203|
+|Fencer|Cannons|204|
+|Fencer|Missile Launchers|205|
+|Fencer|Support Boosters|206|
+|Fencer|Support Shields|207|
+|Fencer|Support Aiming|208|
+|Fencer|Support Actuator|209|
+|Air Raider|Artillery Units|310|
+|Air Raider|Gunships|311|
+|Air Raider|Bombers|312|
+|Air Raider|Missiles|313|
+|Air Raider|Satellites|314|
+|Air Raider|Engineer_Long|301|
+|Air Raider|Engineer_Bomb|303|
+|Air Raider|Engineer_Cannon|304|
+|Air Raider|Engineer_Support|302|
+|Air Raider|Engineer_Special|305|
+|Air Raider|Engineer_Vehicle1|306|
+|Air Raider|Engineer_Vehicle2|307|
+|Air Raider|Engineer_Vehicle3|308|
+|Air Raider|Engineer_Vehicle4|309|
+|Air Raider|Engineer_Vehicle5|320|
 ### EDF 4.1
 |Class|Category|ID|
 |---|---|---|
