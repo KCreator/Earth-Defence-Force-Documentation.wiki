@@ -40,6 +40,33 @@ Size:
 |---|---|---|
 |Varies|Value at level 5|Used as a baseline for the level equation|
 
+### Sub Projectile
+Note: This one is valid for EDF 5 Bombing runs
+Todo: Compare with other subprojectile nodes and determine if they are the same.
+Size: 
+
+|Type|Description|Behavour|
+|---|---|---|
+|struct|Unknown|Unknown|
+|struct|Unknown|Unknown|
+|Int|Num Subprojectiles|Number of emitted sub projectiles|
+|int|Delay between bullets|Delay in frames between each fired sub projectile|
+|string|AmmoClass|Defines class of sub projectile to use.|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|float|Unknown|Unknown|
+|int|Subprojectile Lifetime|Life, in frames, of the emitted Subprojectile.|
+|int|Unknown|Unknown|
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the sub projectile emitted |
+|Struct|Ammo_Customparameter|Ammo_Customparameter|
+|Int|Unknown|Unknown|
+|Int|Unknown|Unknown|
+|Int|Unknown|Unknown|
+|Struct|Unknown|Unknown|
+|Struct|Unknown|Unknown|
+
 # Ammo_CustomParameter
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
 
@@ -140,6 +167,34 @@ Size: 1
 |Type|Description|Behavour|
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
+
+## Weapon_RadioContact
+Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
+Size: 4   
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|?|Likely depreciated (Relic of 4.1)|
+|Int|?|Likely depreciated (Relic of 4.1)|
+|[Bombing Run Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Bombing-Run-Parameters)|Bombing Run Parameters|Structure containing the bombing run's parameters, controls the bombing run.|
+|Struct|?|Likely controls voice lines when run starts|
+
+### Bombing Run Parameters
+Size: 11   
+
+|Type|Description|Behavour|
+|---|---|---|
+|String|Bomber Type|Object to load that will perform the bombing run, as a path to an SGO.|
+|Int|Number of bombers per run|How many planes will perform the run.|
+|Int|Delay between aircraft|Delay, in frames, between each aircraft's run.|
+|Float|Altitude of aircraft|The height, relative to the bombing position, that each aircraft should fly at|
+|Float|Speed of aircraft|Speed the aircraft should be travelling at|
+|Float|?||
+|Float|?||
+|Float|Angle Offset?|Seems to chgange the starting direction when aiming the strike|
+|Int|Distribution type|0:Linear, 1: Radial, 2:On same line(?)|
+|Struct|?||
+|[Subprojectile](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sub-Projectile)|Subprojectile Node|Contains the parameters for the bomber's "Bombs"|
 
 # CustomParameter
 Used by weapons to describe certain parameters:   
