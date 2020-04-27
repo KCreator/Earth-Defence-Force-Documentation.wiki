@@ -52,7 +52,7 @@ Size:
 |Int|Num Subprojectiles|Number of emitted sub projectiles|
 |int|Delay between bullets|Delay in frames between each fired sub projectile|
 |string|AmmoClass|Defines class of sub projectile to use.|
-|float|Unknown|Unknown|
+|float|AmmoSpeed|Speed of emitted sub projectiles|
 |float|Unknown|Unknown|
 |float|Unknown|Unknown|
 |float|Unknown|Unknown|
@@ -75,7 +75,7 @@ Size:
 |Type|Description|Behavour|
 |---|---|---|
 |float|Unknown|Unknown|
-|float|Unknown|Unknown|
+|float|Projectile Spread?|Seems to control the spread of emitted bullets|
 |float|Unknown|Unknown|
 |int|Unknown|Unknown|
 |struct|Homing Properties Struct?|Seems to control homing properties|
