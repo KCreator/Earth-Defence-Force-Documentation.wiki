@@ -28,10 +28,10 @@ Create a new folder, ideally called "Mods" so the directory looks like:
 >steam_api64.dll   
 >umbra_sandlot.dll  
 
-Copy Root.cpk into a folder elsewhere, and run a cpk extractor of your choice on it. We want the file "Mainscript/Mainscript.as". Copy this file into the Mods folder.
+Copy Root.cpk into a folder elsewhere, and run a cpk extractor of your choice on it. We want everything in the "Mainscript" folder. Copy these files into the Mods folder.
 
 # Step 2
-Open the Mainscript.as in a text editor, such as notepad.
+Open "Mainscript.as" in a text editor, such as notepad.
 
 Find this part of the file:
 ```
