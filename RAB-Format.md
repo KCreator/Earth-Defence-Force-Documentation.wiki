@@ -23,10 +23,10 @@ Note: 0x0C and 0x10 can refer to different files.
 | 0x00 | 4 | Relative offset to beginning of file name |
 | 0x04 | 4 | Size of file compressed |
 | 0x08 | 4 | File type index |
-| 0x0C | 4 | Unknown (bool?) |
+| 0x0C | 4 | Boolean, equals 1 if file type is "HD-TEXTURE", otherwise 0 |
 | 0x10 | 8 | Date and time of file (Win32 FILETIME) |
 | 0x18 | 4 | Offset to file's data |
-| 0x1C | 4 | Unknown |
+| 0x1C | 4 | Unknown, always 0 |
 
 
 **Sorted file name table,** one for each file: 8 (0x8) bytes  
