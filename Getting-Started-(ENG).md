@@ -1,3 +1,5 @@
+NOTE: Currently, this tutorial is obsolete. A proper rewrite is in order.
+
 Modding EDF is a relatively simple proccess, especially once you set it up.
 
 # Before starting
