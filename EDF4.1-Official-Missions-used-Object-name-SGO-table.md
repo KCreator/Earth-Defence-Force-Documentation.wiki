@@ -1,23 +1,28 @@
-|name|object path|
-|----|----|
-|place holder|"app:/Object/AiArmySoldier_AF_Leader.sgo"|
-|place holder|"app:/Object/AiArmySoldier_SG.sgo"|
-|place holder|"app:/Object/AiPaleWing_IZN_Leader.sgo"|
-|place holder|"app:/Object/AiPaleWing_LR.sgo"|
-|place holder|"app:/Object/AiHeavyArmor_SP_Leader.sgo"|
-|place holder|"app:/Object/AiHeavyArmor_SP.sgo"|
-|place holder|"app:/Object/AiArmySoldier_SG_Leader.sgo"|
-|place holder|"app:/Object/AiArmySoldier_RL.sgo"|
-|place holder|"app:/Object/AiArmySoldier_SN.sgo"|
-|place holder|"app:/Object/AiArmySoldier_RL_Leader.sgo"|
-|place holder|"app:/Object/AiPaleWing_TB_Leader.sgo"|
+|Name|File Path|Notes|
+|----|----|----|
+|Player Ranger|"app:/Object/ArmySoldier.sgo"|Don't place in missions!|
+|Player Wing Diver|"app:/Object/PaleWing.sgo"|Don't place in missions!|
+|Player Air Raider|"app:/Object/Engineer.sgo"|Don't place in missions!|
+|Player Fencer|"app:/Object/HeavyArmor.sgo"|Don't place in missions!|
+|AI Ranger Assault Rifle Leader|"app:/Object/AiArmySoldier_AF_Leader.sgo"|
+|AI Ranger Assault Rifle |"app:/object/AiArmySoldier_AF.sgo"|
+|AI Ranger Shotgun Leader|"app:/Object/AiArmySoldier_SG_Leader.sgo"|
+|AI Ranger Shotgun|"app:/Object/AiArmySoldier_SG.sgo"|
+|AI Wing Diver Idunn(?) Leader|"app:/Object/AiPaleWing_IZN_Leader.sgo"|
+|AI Wing Diver Laser(?)|"app:/Object/AiPaleWing_LR.sgo"|
+|AI Fencer Spine Driver(?) Leader|"app:/Object/AiHeavyArmor_SP_Leader.sgo"|
+|AI Fencer Spine Driver(?)|"app:/Object/AiHeavyArmor_SP.sgo"|
+|AI Ranger Rocket Launcher Leader|"app:/Object/AiArmySoldier_RL_Leader.sgo"|
+|AI Ranger Rocket Launcher|"app:/Object/AiArmySoldier_RL.sgo"|
+|AI Ranger Sniper|"app:/Object/AiArmySoldier_SN.sgo"|
+|AI Wing Diver Thunder Bow Leader|"app:/Object/AiPaleWing_TB_Leader.sgo"|
 |place holder|"app:/Object/AiHeavyArmor_SMC_Leader.sgo"|
 |place holder|"app:/Object/AiHeavyArmor_SMC.sgo"|
 |place holder|"app:/object/Vehicle404_bigtank_ai.sgo"|
 |place holder|"app:/object/Vehicle501_FortressRobo_ai.sgo"|
 |place holder|"app:/Object/Hector401SS.sgo"|
 |place holder|"app:/Object/Hector401SG.sgo"|
-|place holder|"app:/Object/GiantSpider01NetLightSyncMode.sgo"|
+|place holder|"app:/Object/GiantSpider01NetLightSyncMode.sgo"|Lightweight online synchronization?|
 |place holder|"app:/Object/GiantSpiderQueen.sgo"|
 |place holder|"app:/object/DemoAirStrikeE50_10.sgo"|
 |place holder|"app:/object/DemoAirStrikeSolid_100.sgo"|
@@ -31,7 +36,6 @@
 |place holder|"app:/object/goldant.sgo"|
 |place holder|"app:/object/silverspider.sgo"|
 |place holder|"app:/Object/GiantAnt02B.sgo"|
-|place holder|"app:/object/AiArmySoldier_AF.sgo"|
 |place holder|"app:/object/AiPaleWing_LR_Leader.sgo"|
 |place holder|"app:/object/GiantSpider01.sgo"|
 |place holder|"app:/Object/Hector401CG.sgo"|
