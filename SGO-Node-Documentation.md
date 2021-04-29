@@ -1,7 +1,7 @@
 Documentation of various SGO nodes.
 
 ### See Also
-[AmmoClass](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List)   
+[AmmoClass](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List-(ENG))   
 [Object Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes)
 
 # Contents:
