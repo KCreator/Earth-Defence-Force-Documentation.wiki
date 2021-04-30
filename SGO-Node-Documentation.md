@@ -89,7 +89,7 @@ Size:
 |float|Momentum Conservation|A value of 1 will cause the initial projectile to move forward for its lifetime, a low value stops it faster|
 |float|Projectile Spread?|Seems to control the spread of emitted bullets|
 |float|Subprojectile Accuracy|Governs the accuracy of emitted subprojectiles. A lower value gives higher accuracy.|
-|int|Unknown|Unknown|
+|int|Subprojectile Direction|Governs the direction at which subprojectiles are shot. 0 - down, 1 - up, 2 - forward, 3 - forward and up, 4(+) - right|
 |struct|Homing Properties Struct?|Seems to control homing properties|
 |[Sub Projectile](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sub-Projectile)|Subbullet definition?|Controls sub bullets|
 
