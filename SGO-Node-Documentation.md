@@ -76,7 +76,7 @@ Size:
 |---|---|---|
 |float|Momentum Conservation|A value of 1 will cause the initial projectile to move forward for its lifetime, a low value stops it faster|
 |float|Projectile Spread?|Seems to control the spread of emitted bullets|
-|float|Unknown|Unknown|
+|float|Subprojectile Accuracy|Governs the accuracy of emitted subprojectiles. A lower value gives higher accuracy.|
 |int|Unknown|Unknown|
 |struct|Homing Properties Struct?|Seems to control homing properties|
 |struct|Subbullet definition?|Controls sub bullets|
