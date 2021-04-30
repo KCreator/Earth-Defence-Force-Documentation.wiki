@@ -98,7 +98,7 @@ Size: 2
 |Type|Description|Behavour|
 |---|---|---|
 |int|Enabled?||
-|float|Homing lockon radius?|Unknown|
+|float|Homing lockon radius|A higher number gives a higher lock-on radius|
 
 ## HomingLaserBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.  
