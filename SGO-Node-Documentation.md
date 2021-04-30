@@ -79,7 +79,7 @@ Size:
 |float|Subprojectile Accuracy|Governs the accuracy of emitted subprojectiles. A lower value gives higher accuracy.|
 |int|Unknown|Unknown|
 |struct|Homing Properties Struct?|Seems to control homing properties|
-|struct|Subbullet definition?|Controls sub bullets|
+|[Sub Projectile](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sub-Projectile)|Subbullet definition?|Controls sub bullets|
 
 ### Homing Properties struct:   
 Size: 2   
@@ -87,30 +87,6 @@ Size: 2
 |---|---|---|
 |int|Enabled?||
 |float|Homing lockon radius?|Unknown|
-   
-### Clusterbullet subbullet struct:  
-Size: 
-|Type|Description|Behavour|
-|---|---|---|
-|struct|Unknown|Unknown|
-|struct|Unknown|Unknown|
-|int|Unknown|Unknown|
-|int|Unknown|Unknown|
-|string|AmmoClass|Defines class of sub projectile to use.|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
-|int|Unknown|Unknown|
-|int|Unknown|Unknown|
-|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the sub projectile emitted |
-|struct|Ammo_Customparameter?|Ammo_Customparameter?|
-|int|Unknown|Unknown|
-|int|Unknown|Unknown|
-|int|Unknown|Unknown|
-|struct|Unknown|Unknown|
-|struct|Unknown|Unknown|
 
 ## HomingLaserBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.  
