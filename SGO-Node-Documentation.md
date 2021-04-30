@@ -68,7 +68,19 @@ Size:
 |Struct|Unknown|Unknown|
 
 # Ammo_CustomParameter
-Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.
+Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.   
+   
+Contents:
+[ClusterBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#ClusterBullet01)   
+[HomingLaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#HomingLaserBullet01)   
+[LaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)   
+[LaserBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet02)   
+[LightningBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LightningBullet01)   
+[MissileBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)
+[NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet01)   
+[NapalmBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet02)   
+[SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
+[SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 
 ## ClusterBullet01
 Size: 
@@ -140,6 +152,44 @@ Size: 5
 |Float|Curve Noise|
 |Float|Bounce Factor|
 |Int|Modifier|
+
+## MissileBullet01
+NOTE 4.1 behavour. 5 May have changed it slightly.   
+Size: 
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|||
+|Int|||
+|Int|||
+|Struct|Unknown structure with a size of 3||
+|Float|Acceleration Rate||
+|Float|Turning Rate||
+|Float|Top Speed||
+|Struct|Unknown structure with a size of 2||
+|Int|Homing Delay||
+
+## MissileBullet02
+NOTE 4.1 behavour. 5 May have changed it slightly.   
+Size: 
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|||
+|Int|||
+|Int|||
+|Struct|Unknown structure with a size of 3||
+|Float|Acceleration Rate||
+|Float|Turning Rate||
+|Float|Top Speed||
+|Struct|Unknown structure with a size of 2||
+|Int|Homing Delay||
+|Int|||
+|Sound|||
+|Struct|||
+|Struct|||
+|Struct|||
+|Sub Projectile Structure|Sub projectile parameters||
 
 ## NapalmBullet01
 Size:   
