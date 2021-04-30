@@ -97,7 +97,7 @@ Size:
 Size: 2   
 |Type|Description|Behavour|
 |---|---|---|
-|int|Enabled?||
+|int|Enabled|0 - homing disabled, 1 - homing enabled|
 |float|Homing lockon radius|A higher number gives a higher lock-on radius|
 
 ## HomingLaserBullet01
