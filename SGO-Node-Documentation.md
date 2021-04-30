@@ -112,6 +112,22 @@ Size:
 |struct|Unknown|Unknown|
 |struct|Unknown|Unknown|
 
+## HomingLaserBullet01
+NOTE 4.1 behavour. 5 May have changed it slightly.  
+Size: 9
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|Unknown||
+|Int|Unknown||
+|Int|Unknown||
+|Float|Unknown||
+|Float|Unknown||
+|Float|Unknown||
+|Int|Unknown||
+|Int|Unknown||
+|Float|Unknown||
+
 ## LaserBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.   
 Size: 11
@@ -160,6 +176,31 @@ Size:
 |Int|Trail lifetime?|How long the trail lasts?|
 |struct|Napalm Emitter Parameters|The parameters of the napalm emitter itself.|
 |[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)|Napalm Sound Effect|The sound to play during emission|
+
+## SentryGunBullet01
+NOTE 4.1 behavour. 5 May have changed it slightly.  
+Size: 
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|||
+|String|||
+|Int|||
+|Int|||
+|Float|Range||
+|Float|Turning Speed||
+|String|Bone to fire from?||
+|Structure|Unknown structure with a size of 3||
+|String|Projectile Type||
+|Int|Turret Ammo||
+|Int|Rate of fire||
+|Int|Projectile life?||
+|Float|Projectile Speed||
+|Float|Projectile Scale||
+|Ammo_Customparamaters|Projectile Custom Paramaters||
+|Sound|Shoot sound||
+|String|Muzzleflash Type||
+|Structure|Muzzleflash Paramaters||
 
 ## SolidBullet01
 Size: 1
