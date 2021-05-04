@@ -15,8 +15,8 @@
 [Special Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#special-weapons)  
 [Support Equipment](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#support-equipment)  
 [Bikes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#bikes)  
-[Tanks](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#tanks-(ranger))  
-[Helicopters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#helicopters-(ranger))  
+[Tanks](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#tanks-ranger)  
+[Helicopters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#helicopters-ranger)  
 
 ### Assault Rifles
 |Weapon Name|SGO Path|Link to JSON
