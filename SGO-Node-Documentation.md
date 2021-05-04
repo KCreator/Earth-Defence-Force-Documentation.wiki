@@ -61,7 +61,7 @@ Size:
 |int|Unknown|Unknown|
 |[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the sub projectile emitted |
 |Struct|Ammo_Customparameter|Ammo_Customparameter|
-|Int|Unknown|Unknown|
+|String?|Projectile model?|Can also be an int with a value of 0|
 |Int|Unknown|Unknown|
 |Int|Unknown|Unknown|
 |Struct|Unknown|Unknown|
