@@ -1098,16 +1098,16 @@
 |Flashing Spear M4|HWEAPON038.sgo|[HWEAPON038.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon038.json)|
 |Blasthole Spear M5|HWEAPON039.sgo|[HWEAPON039.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon039.json)|
 |Jackhammer M4|HWEAPON040.sgo|[HWEAPON040.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon040.json)|
-||HWEAPON041.sgo|[HWEAPON041.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon041.json)|
-||HWEAPON042.sgo|[HWEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon042.json)|
-||HWEAPON043.sgo|[HWEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon043.json)|
-||HWEAPON044.sgo|[HWEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon044.json)|
-||HWEAPON045.sgo|[HWEAPON045.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon045.json)|
-||HWEAPON046.sgo|[HWEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon046.json)|
-||HWEAPON047.sgo|[HWEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon047.json)|
-||HWEAPON048.sgo|[HWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon048.json)|
-||HWEAPON049.sgo|[HWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon049.json)|
-||HWEAPON050.sgo|[HWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon050.json)|
+|Blast Twin Spears M3|HWEAPON041.sgo|[HWEAPON041.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon041.json)|
+|Blasthole Spear M6|HWEAPON042.sgo|[HWEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon042.json)|
+|Spine Driver M4|HWEAPON043.sgo|[HWEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon043.json)|
+|Jackhammer MA|HWEAPON044.sgo|[HWEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon044.json)|
+|Blasthole Spear MS|HWEAPON045.sgo|[HWEAPON045.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon045.json)|
+|Blast Twin Spears M4|HWEAPON046.sgo|[HWEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon046.json)|
+|Flashing Spear M5|HWEAPON047.sgo|[HWEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon047.json)|
+|Spine Driver MA|HWEAPON048.sgo|[HWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon048.json)|
+|Deflection Shield 2|HWEAPON049.sgo|[HWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon049.json)|
+|Ion Mirror Shield 2E|HWEAPON050.sgo|[HWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon050.json)|
 ||HWEAPON051.sgo|[HWEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon051.json)|
 ||HWEAPON052.sgo|[HWEAPON052.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon052.json)|
 ||HWEAPON053.sgo|[HWEAPON053.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon053.json)|
