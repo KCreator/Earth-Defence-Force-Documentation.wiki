@@ -1208,16 +1208,20 @@
 |FHD3 Heavy Mortar|HWEAPON128.sgo|[HWEAPON128.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon128.json)|
 |FH21 Light Mortar|HWEAPON129.sgo|[HWEAPON129.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon129.json)|
 |YH3 Dispersal Mortar|HWEAPON130.sgo|[HWEAPON130.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon130.json)|
-||HWEAPON131.sgo|[HWEAPON131.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon131.json)|
-||HWEAPON132.sgo|[HWEAPON132.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon132.json)|
-||HWEAPON133.sgo|[HWEAPON133.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon133.json)|
-||HWEAPON134.sgo|[HWEAPON134.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon134.json)|
-||HWEAPON135.sgo|[HWEAPON135.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon135.json)|
-||HWEAPON136.sgo|[HWEAPON136.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon136.json)|
-||HWEAPON137.sgo|[HWEAPON137.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon137.json)|
-||HWEAPON138.sgo|[HWEAPON138.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon138.json)|
-||HWEAPON139.sgo|[HWEAPON139.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon139.json)|
-||HWEAPON140.sgo|[HWEAPON140.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon140.json)|
+|FH22 Mortar|HWEAPON131.sgo|[HWEAPON131.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon131.json)|
+|FHER Explosion Mortar|HWEAPON132.sgo|[HWEAPON132.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon132.json)|
+|FH29 Mortar|HWEAPON133.sgo|[HWEAPON133.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon133.json)|
+|YH7 Dispersal Mortar|HWEAPON134.sgo|[HWEAPON134.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon134.json)|
+|FHEZ Super-Heavy Mortar|HWEAPON135.sgo|[HWEAPON135.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon135.json)|
+
+### Missile Launchers
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
+|Phoenix 1|HWEAPON136.sgo|[HWEAPON136.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon136.json)|
+|Arm Hound|HWEAPON137.sgo|[HWEAPON137.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon137.json)|
+|Leviathan|HWEAPON138.sgo|[HWEAPON138.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon138.json)|
+|Haytal Multi-Missile Launcher|HWEAPON139.sgo|[HWEAPON139.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon139.json)|
+|Arcane 6-Barrel Launcher|HWEAPON140.sgo|[HWEAPON140.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon140.json)|
 ||HWEAPON141.sgo|[HWEAPON141.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon141.json)|
 ||HWEAPON142.sgo|[HWEAPON142.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon142.json)|
 ||HWEAPON143.sgo|[HWEAPON143.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon143.json)|
