@@ -1173,6 +1173,10 @@
 |Powerdyne|HWEAPON101.sgo|[HWEAPON101.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon101.json)|
 |NCS1 Cannon Shot|HWEAPON102.sgo|[HWEAPON102.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon102.json)|
 |30mm Gallic Heavy Cannon M2|HWEAPON103.sgo|[HWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon103.json)|
+
+### Cannons
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |Javelin Catapult|HWEAPON104.sgo|[HWEAPON104.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon104.json)|
 |25mm Light Canister Cannon|HWEAPON105.sgo|[HWEAPON105.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon105.json)|
 |NC102 Hand Cannon|HWEAPON106.sgo|[HWEAPON106.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon106.json)|
@@ -1190,16 +1194,20 @@
 |NCSS Cannon Shot|HWEAPON118.sgo|[HWEAPON118.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon118.json)|
 |NC290 Hand Cannon|HWEAPON119.sgo|[HWEAPON119.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon119.json)|
 |35mm Battle Cannon|HWEAPON120.sgo|[HWEAPON120.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon120.json)|
-||HWEAPON121.sgo|[HWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon121.json)|
-||HWEAPON122.sgo|[HWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon122.json)|
-||HWEAPON123.sgo|[HWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon123.json)|
-||HWEAPON124.sgo|[HWEAPON124.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon124.json)|
-||HWEAPON125.sgo|[HWEAPON125.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon125.json)|
-||HWEAPON126.sgo|[HWEAPON126.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon126.json)|
-||HWEAPON127.sgo|[HWEAPON127.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon127.json)|
-||HWEAPON128.sgo|[HWEAPON128.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon128.json)|
-||HWEAPON129.sgo|[HWEAPON129.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon129.json)|
-||HWEAPON130.sgo|[HWEAPON130.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon130.json)|
+
+### Mortars
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
+|FH10 Light Mortar|HWEAPON121.sgo|[HWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon121.json)|
+|YH1 Dispersal Mortar|HWEAPON122.sgo|[HWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon122.json)|
+|FHD1 Heavy Mortar|HWEAPON123.sgo|[HWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon123.json)|
+|YH2 Dispersal Mortar|HWEAPON124.sgo|[HWEAPON124.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon124.json)|
+|FH11 Light Mortar|HWEAPON125.sgo|[HWEAPON125.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon125.json)|
+|FHD2 Heavy Mortar|HWEAPON126.sgo|[HWEAPON126.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon126.json)|
+|FH12 Light Mortar|HWEAPON127.sgo|[HWEAPON127.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon127.json)|
+|FHD3 Heavy Mortar|HWEAPON128.sgo|[HWEAPON128.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon128.json)|
+|FH21 Light Mortar|HWEAPON129.sgo|[HWEAPON129.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon129.json)|
+|YH3 Dispersal Mortar|HWEAPON130.sgo|[HWEAPON130.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon130.json)|
 ||HWEAPON131.sgo|[HWEAPON131.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon131.json)|
 ||HWEAPON132.sgo|[HWEAPON132.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon132.json)|
 ||HWEAPON133.sgo|[HWEAPON133.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon133.json)|
