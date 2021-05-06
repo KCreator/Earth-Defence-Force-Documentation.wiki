@@ -1222,16 +1222,16 @@
 |Leviathan|HWEAPON138.sgo|[HWEAPON138.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon138.json)|
 |Haytal Multi-Missile Launcher|HWEAPON139.sgo|[HWEAPON139.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon139.json)|
 |Arcane 6-Barrel Launcher|HWEAPON140.sgo|[HWEAPON140.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon140.json)|
-||HWEAPON141.sgo|[HWEAPON141.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon141.json)|
-||HWEAPON142.sgo|[HWEAPON142.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon142.json)|
-||HWEAPON143.sgo|[HWEAPON143.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon143.json)|
-||HWEAPON144.sgo|[HWEAPON144.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon144.json)|
-||HWEAPON145.sgo|[HWEAPON145.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon145.json)|
-||HWEAPON146.sgo|[HWEAPON146.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon146.json)|
-||HWEAPON147.sgo|[HWEAPON147.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon147.json)|
-||HWEAPON148.sgo|[HWEAPON148.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon148.json)|
-||HWEAPON149.sgo|[HWEAPON149.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon149.json)|
-||HWEAPON150.sgo|[HWEAPON150.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon150.json)|
+|FG01 High Altitude Impact Launcher|HWEAPON141.sgo|[HWEAPON141.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon141.json)|
+|Phoenix|HWEAPON142.sgo|[HWEAPON142.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon142.json)|
+|G2 Arm Hound|HWEAPON143.sgo|[HWEAPON143.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon143.json)|
+|Haytal Multi-Missile Launcher M2|HWEAPON144.sgo|[HWEAPON144.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon144.json)|
+|M2 Blood Storm|HWEAPON145.sgo|[HWEAPON145.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon145.json)|
+|Leviathan MA|HWEAPON146.sgo|[HWEAPON146.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon146.json)|
+|FG02 High Altitude Impact Launcher|HWEAPON147.sgo|[HWEAPON147.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon147.json)|
+|Phoenix 2|HWEAPON148.sgo|[HWEAPON148.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon148.json)|
+|Arcane 6-Barrel Launcher G2|HWEAPON149.sgo|[HWEAPON149.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon149.json)|
+|Haytal Multi-Missile Launcher MA|HWEAPON150.sgo|[HWEAPON150.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon150.json)|
 ||HWEAPON151.sgo|[HWEAPON151.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon151.json)|
 ||HWEAPON152.sgo|[HWEAPON152.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon152.json)|
 ||HWEAPON153.sgo|[HWEAPON153.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon153.json)|
