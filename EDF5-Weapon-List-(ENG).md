@@ -1150,16 +1150,16 @@
 |Disruptor|HWEAPON078.sgo|[HWEAPON078.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon078.json)|
 |FG9 Hand Gatling|HWEAPON079.sgo|[HWEAPON079.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon079.json)|
 |FGS Diffusion Gatling|HWEAPON080.sgo|[HWEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon080.json)|
-||HWEAPON081.sgo|[HWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon081.json)|
-||HWEAPON082.sgo|[HWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon082.json)|
-||HWEAPON083.sgo|[HWEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon083.json)|
-||HWEAPON084.sgo|[HWEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon084.json)|
-||HWEAPON085.sgo|[HWEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon085.json)|
-||HWEAPON086.sgo|[HWEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon086.json)|
-||HWEAPON087.sgo|[HWEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon087.json)|
-||HWEAPON088.sgo|[HWEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon088.json)|
-||HWEAPON089.sgo|[HWEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon089.json)|
-||HWEAPON090.sgo|[HWEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon090.json)|
+|Dexter Automatic Shotgun D2|HWEAPON081.sgo|[HWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon081.json)|
+|Galleon Triple Burst Cannon|HWEAPON082.sgo|[HWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon082.json)|
+|Flame Revolver DC1|HWEAPON083.sgo|[HWEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon083.json)|
+|UT2 Hand Gatling|HWEAPON084.sgo|[HWEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon084.json)|
+|Galleon Lightweight Cannon M3|HWEAPON085.sgo|[HWEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon085.json)|
+|Dexter Automatic Shotgun G|HWEAPON086.sgo|[HWEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon086.json)|
+|FG10 Hand Gatling|HWEAPON087.sgo|[HWEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon087.json)|
+|Galleon 3R Burst Cannon|HWEAPON088.sgo|[HWEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon088.json)|
+|Flame Revolver DC2|HWEAPON089.sgo|[HWEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon089.json)|
+|Power Disruptor|HWEAPON090.sgo|[HWEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon090.json)|
 ||HWEAPON091.sgo|[HWEAPON091.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon091.json)|
 ||HWEAPON092.sgo|[HWEAPON092.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon092.json)|
 ||HWEAPON093.sgo|[HWEAPON093.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon093.json)|
