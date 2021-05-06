@@ -1127,6 +1127,9 @@
 |Master Shield|HWEAPON067.sgo|[HWEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon067.json)|
 |Great Shield|HWEAPON068.sgo|[HWEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon068.json)|
 
+### Autocannons
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |Galleon Lightweight Cannon|HWEAPON069.sgo|[HWEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon069.json)|
 |Dexter Automatic Shotgun|HWEAPON070.sgo|[HWEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon070.json)|
 ||HWEAPON071.sgo|[HWEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon071.json)|
