@@ -1262,6 +1262,9 @@
 |Multi-Charger 3-4|HWEAPON174.sgo|[HWEAPON174.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon174.json)|
 |Multi-Charger 4-3|HWEAPON175.sgo|[HWEAPON175.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon175.json)|
 
+### Sheild Support items
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |Deflect Cell|HWEAPON176.sgo|[HWEAPON176.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon176.json)|
 |Shield Protection Armor|HWEAPON177.sgo|[HWEAPON177.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon177.json)|
 |Barricade System 1|HWEAPON178.sgo|[HWEAPON178.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon178.json)|
@@ -1275,12 +1278,19 @@
 |Barricade System X|HWEAPON186.sgo|[HWEAPON186.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon186.json)|
 |Shield Protection Armor Y|HWEAPON187.sgo|[HWEAPON187.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon187.json)|
 
+### Muzzle Support items
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |Muzzle Stabilizer|HWEAPON188.sgo|[HWEAPON188.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon188.json)|
 |Muzzle Stabilizer 2|HWEAPON189.sgo|[HWEAPON189.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon189.json)|
 |Muzzle Stabilizer 3|HWEAPON190.sgo|[HWEAPON190.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon190.json)|
 |Muzzle Stabilizer 4|HWEAPON191.sgo|[HWEAPON191.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon191.json)|
 |Muzzle Stabilizer 5|HWEAPON192.sgo|[HWEAPON192.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon192.json)|
 |Muzzle Stabilizer S|HWEAPON193.sgo|[HWEAPON193.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon193.json)|
+
+### Exoskeleton Support items
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |V1 Exoskeleton|HWEAPON194.sgo|[HWEAPON194.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon194.json)|
 |V1 Leg Exoskeleton|HWEAPON195.sgo|[HWEAPON195.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon195.json)|
 |V1 Arm Exoskeleton|HWEAPON196.sgo|[HWEAPON196.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon196.json)|
