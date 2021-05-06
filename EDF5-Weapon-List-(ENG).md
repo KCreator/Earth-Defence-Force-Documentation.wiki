@@ -1080,6 +1080,10 @@
 |Force Ax G3|HWEAPON021.sgo|[HWEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon021.json)|
 |Vibro Roller D9|HWEAPON022.sgo|[HWEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon022.json)|
 |Dyna Force Blade|HWEAPON023.sgo|[HWEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon023.json)|
+
+### CC Piercers
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |Flashing Spear|HWEAPON024.sgo|[HWEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon024.json)|
 |Jackhammer|HWEAPON025.sgo|[HWEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon025.json)|
 |Spine Driver|HWEAPON026.sgo|[HWEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon026.json)|
@@ -1106,6 +1110,10 @@
 |Blast Twin Spears M4|HWEAPON046.sgo|[HWEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon046.json)|
 |Flashing Spear M5|HWEAPON047.sgo|[HWEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon047.json)|
 |Spine Driver MA|HWEAPON048.sgo|[HWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon048.json)|
+
+### Shields
+|Weapon Name|SGO Path|Link to JSON
+|---|---|---|
 |Deflection Shield 2|HWEAPON049.sgo|[HWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon049.json)|
 |Ion Mirror Shield 2E|HWEAPON050.sgo|[HWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon050.json)|
 |Deflection Shield 3|HWEAPON051.sgo|[HWEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon051.json)|
