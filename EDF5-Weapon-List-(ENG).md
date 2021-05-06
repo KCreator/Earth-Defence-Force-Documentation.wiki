@@ -1180,16 +1180,16 @@
 |30mm Gallic Heavy Cannon M3|HWEAPON108.sgo|[HWEAPON108.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon108.json)|
 |Javelin Storm|HWEAPON109.sgo|[HWEAPON109.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon109.json)|
 |NC104 Hand Cannon|HWEAPON110.sgo|[HWEAPON110.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon110.json)|
-||HWEAPON111.sgo|[HWEAPON111.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon111.json)|
-||HWEAPON112.sgo|[HWEAPON112.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon112.json)|
-||HWEAPON113.sgo|[HWEAPON113.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon113.json)|
-||HWEAPON114.sgo|[HWEAPON114.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon114.json)|
-||HWEAPON115.sgo|[HWEAPON115.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon115.json)|
-||HWEAPON116.sgo|[HWEAPON116.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon116.json)|
-||HWEAPON117.sgo|[HWEAPON117.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon117.json)|
-||HWEAPON118.sgo|[HWEAPON118.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon118.json)|
-||HWEAPON119.sgo|[HWEAPON119.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon119.json)|
-||HWEAPON120.sgo|[HWEAPON120.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon120.json)|
+|NCS2 Cannon Shot|HWEAPON111.sgo|[HWEAPON111.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon111.json)|
+|NC201 Hand Cannon|HWEAPON112.sgo|[HWEAPON112.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon112.json)|
+|Twin Javelin Catapult|HWEAPON113.sgo|[HWEAPON113.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon113.json)|
+|30mm Light Canister Cannon|HWEAPON114.sgo|[HWEAPON114.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon114.json)|
+|NC202 Hand Cannon|HWEAPON115.sgo|[HWEAPON115.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon115.json)|
+|35mm Gallic Heavy Cannon|HWEAPON116.sgo|[HWEAPON116.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon116.json)|
+|Javelin Storm ZD|HWEAPON117.sgo|[HWEAPON117.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon117.json)|
+|NCSS Cannon Shot|HWEAPON118.sgo|[HWEAPON118.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon118.json)|
+|NC290 Hand Cannon|HWEAPON119.sgo|[HWEAPON119.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon119.json)|
+|35mm Battle Cannon|HWEAPON120.sgo|[HWEAPON120.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon120.json)|
 ||HWEAPON121.sgo|[HWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon121.json)|
 ||HWEAPON122.sgo|[HWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon122.json)|
 ||HWEAPON123.sgo|[HWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon123.json)|
