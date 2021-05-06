@@ -1118,16 +1118,17 @@
 |Deflection Shield 6|HWEAPON058.sgo|[HWEAPON058.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon058.json)|
 |Ion Mirror Shield 4E|HWEAPON059.sgo|[HWEAPON059.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon059.json)|
 |Deflection Shield 7|HWEAPON060.sgo|[HWEAPON060.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon060.json)|
-||HWEAPON061.sgo|[HWEAPON061.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon061.json)|
-||HWEAPON062.sgo|[HWEAPON062.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon062.json)|
-||HWEAPON063.sgo|[HWEAPON063.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon063.json)|
-||HWEAPON064.sgo|[HWEAPON064.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon064.json)|
-||HWEAPON065.sgo|[HWEAPON065.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon065.json)|
-||HWEAPON066.sgo|[HWEAPON066.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon066.json)|
-||HWEAPON067.sgo|[HWEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon067.json)|
-||HWEAPON068.sgo|[HWEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon068.json)|
-||HWEAPON069.sgo|[HWEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon069.json)|
-||HWEAPON070.sgo|[HWEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon070.json)|
+|Tower Shield 4E|HWEAPON061.sgo|[HWEAPON061.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon061.json)|
+|Ion Mirror Shield 5E|HWEAPON062.sgo|[HWEAPON062.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon062.json)|
+|Deflection Shield MA|HWEAPON063.sgo|[HWEAPON063.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon063.json)|
+|Powered Reflector|HWEAPON064.sgo|[HWEAPON064.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon064.json)|
+|Deflection Shield MGX|HWEAPON065.sgo|[HWEAPON065.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon065.json)|
+|Ion Mirror Shield MG|HWEAPON066.sgo|[HWEAPON066.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon066.json)|
+|Master Shield|HWEAPON067.sgo|[HWEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon067.json)|
+|Great Shield|HWEAPON068.sgo|[HWEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon068.json)|
+
+|Galleon Lightweight Cannon|HWEAPON069.sgo|[HWEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon069.json)|
+|Dexter Automatic Shotgun|HWEAPON070.sgo|[HWEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon070.json)|
 ||HWEAPON071.sgo|[HWEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon071.json)|
 ||HWEAPON072.sgo|[HWEAPON072.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon072.json)|
 ||HWEAPON073.sgo|[HWEAPON073.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon073.json)|
