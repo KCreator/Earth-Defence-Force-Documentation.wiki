@@ -54,9 +54,9 @@ Size:
 |string|AmmoClass|Defines class of sub projectile to use.|
 |float|AmmoSpeed|Speed of emitted sub projectiles|
 |float|Unknown|Unknown|
+|float|Subprojectile Scale|Size of the emitted projectile.|
 |float|Unknown|Unknown|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
+|float|Subprojectile Explosive Radius|Radius ( In meters ) that the emitted projectile will explode.|
 |int|Subprojectile Lifetime|Life, in frames, of the emitted Subprojectile.|
 |int|Unknown|Unknown|
 |[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the sub projectile emitted |
