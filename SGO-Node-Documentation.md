@@ -64,21 +64,22 @@ Size:
 |String?|Projectile model?|Can also be an int with a value of 0|
 |Int|Unknown|Unknown|
 |Int|Unknown|Unknown|
-|Struct|Unknown|Unknown|
-|Struct|Unknown|Unknown|
+|[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)?|Unknown|Unknown|
+|[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)?|Unknown|Unknown|
 
 # Ammo_CustomParameter
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.   
    
-Contents:
+Contents:   
 [ClusterBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#ClusterBullet01)   
+[FlameBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#FlameBullet02)   
 [HomingLaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#HomingLaserBullet01)   
 [LaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)   
 [LaserBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet02)   
 [LightningBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LightningBullet01)   
-[MissileBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)
+[MissileBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
 [NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet01)   
-[NapalmBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet02)   
+[NapalmBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet02)    
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 
@@ -99,6 +100,16 @@ Size: 2
 |---|---|---|
 |int|Enabled|0 - homing disabled, 1 - homing enabled|
 |float|Homing lockon radius|A higher number gives a higher lock-on radius|
+
+## FlameBullet02
+Size: 5   
+|Type|Description|Behavour|
+|---|---|---|
+|Int|Unknown||
+|Float|Unknown||
+|Float|Unknown||
+|Int|Unknown||
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|Change in colour?|Float values to modify colour with over time|
 
 ## HomingLaserBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.  
@@ -147,11 +158,11 @@ Size: 5
 
 |Type|Description|Behavour|
 |---|---|---|
-|Float|Initial Noise|
-|Float|Random Velocity|
-|Float|Curve Noise|
-|Float|Bounce Factor|
-|Int|Modifier|
+|Float|Initial Noise||
+|Float|Random Velocity|How much the bolt's path will move randomly|
+|Float|Curve Noise|How much the bolt will curve on itself|
+|Float|Bounce Factor|How much to modify the bolt's speed after bouncing|
+|Int|Modifier|Appears to scale the bolt's iterations per frame. Higher values = faster bolt with more jagginess|
 
 ## MissileBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.   
