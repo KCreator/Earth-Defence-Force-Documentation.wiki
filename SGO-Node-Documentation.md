@@ -29,8 +29,8 @@ Size: 4
 |Type|Description|Behavour|
 |---|---|---|
 |float|Red|Red value of colour|
-|float|Green|Greenvalue of colour|
-|float|Blue|Bluevalue of colour|
+|float|Green|Green value of colour|
+|float|Blue|Blue value of colour|
 |float|Alpha|Opacity|
 
 ### Star Rating Parameters
@@ -77,9 +77,9 @@ Contents:
 [LaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)   
 [LaserBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet02)   
 [LightningBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LightningBullet01)   
-[MissileBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
-[NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet01)   
-[NapalmBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet02)    
+[MissileBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet01)   
+[MissileBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet02)    
+[NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 
