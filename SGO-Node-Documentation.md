@@ -368,7 +368,7 @@ TODO: Document everything
 |MuzzleFlash|Type of muzzle flash to use|
 |MuzzleFlash_CustomParameter|Parameters of muzzle flash|
 |ReloadAnimation|Name of the animation used when reloading|
-|ReloadInit||
+|ReloadInit|Controls how much the weapon will be loaded at the start of a mission. 1 is fully loaded.|
 |ReloadTime|Time, in frames, it takes to reload|
 |ReloadType|Type of reload. 0:Normal, 1:Wing diver style, 2:Credits|
 |SecondaryFire_Parameter|parameter of secondary fire, e.g. Zoom value|
