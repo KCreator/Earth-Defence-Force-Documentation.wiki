@@ -184,10 +184,10 @@ Size: 9
 |---|---|---|
 |Int|Unknown||
 |Int|Unknown||
-|Int|Unknown||
+|Int|Trail Length|Length of the laser "trail"|
 |Float|Unknown||
 |Float|Unknown||
-|Float|Unknown||
+|Float|Speed Scale?||
 |Int|Unknown||
 |Int|Unknown||
 |Float|Unknown||
