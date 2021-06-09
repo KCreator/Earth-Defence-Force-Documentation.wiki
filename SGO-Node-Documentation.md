@@ -67,6 +67,71 @@ Size:
 |[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)?|Unknown|Unknown|
 |[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)?|Unknown|Unknown|
 
+### Summon customparameters
+Size: 4
+|Type|Description|Behavour|
+|---|---|---|
+|String|Transporter Object|Path to object SGO of the transporter to use|
+|String|Transporter Box Object|Path to object SGO of the transporter box to use|
+|String|Summoned Vehicle|Path to the SGO for the object to summon|
+|Object configuration|Object Configuration|Tweaks values of summoned object|
+
+### Object configuration (NIX)
+6 structs configuring the vehicle:   
+   
+***Scaling***   
+Size: 2   
+|Type|Description|Behavour|
+|---|---|---|
+|Float|HP Scale|Scales HP|
+|Float|Weapon Damage Scale|Scales weapon damage|
+
+***Handling***   
+Size: 4   
+|Type|Description|Behavour|
+|---|---|---|
+|Float|Movement Speed (Forward/Backward)|forward and backward speed (10 recommended)|
+|Float|Acceleration/Momentum||
+|Float|Turning Speed|leg turning speed left/right turn speed (100 for full body turning)|
+|Float|Twist Speed(Turning Acceleration?)|torso twist speed|
+
+***Jumping***  
+Size: 6   
+|Type|Description|Behavour|
+|---|---|---|
+|Float|Jump Speed|jump height/distance/speed|
+|Float|Jump Charge?|time it takes to begin jump.  Higher the number the better, too high fucks up jump. 4 seems good.|
+|Float|Unknown|Unknown|
+|Int|Boost Life|Time(In frames) the boosters are allowed to run|
+|Float|Flight Speed|Speed of vertical ascent while boosting|
+|Int|Boost Delay|Time (In frames) to wait before firing boosters while jumping|
+
+***Unknown***  
+Size: 1   
+|Type|Description|Behavour|
+|---|---|---|
+|struct|Unknown(Size of 3, all floats)||
+
+***Equiped Weapons***  
+Size: 8   
+|Type|Description|Behavour|
+|---|---|---|
+|Weapon Settings|Weapon 1||
+|Weapon Settings|Weapon 2||
+|Weapon Settings|Weapon 3||
+|Weapon Settings|Weapon 4||
+|Weapon Settings|Weapon 5||
+|Weapon Settings|Weapon 6||
+|Weapon Settings|Weapon 7||
+|Weapon Settings|Weapon 8||
+
+***Unknown***  
+Size: 2   
+|Type|Description|Behavour|
+|---|---|---|
+|Float|Unknown|Unknown|
+|Float|Unknown|Unknown|
+
 # Ammo_CustomParameter
 Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AmmoClass-List) will behave.   
    
