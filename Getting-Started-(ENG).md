@@ -1,14 +1,36 @@
-NOTE: Currently, this tutorial is obsolete. A proper rewrite is in order.
+NOTE:Mapping documentation needed.
+NOTE:More detailing about weapon modification needed.
+## New Method
+### Basic setup
+Install [BlueAmulet's EDF5 ModLoader](https://github.com/BlueAmulet/EDF5ModLoader) by unpacking it inside EDF5's main game folder, and create a "Mods" folder inside EDF5's main folder.
+_To install mods just move the files from the mod's folder into your Mods folder._
 
-Modding EDF is a relatively simple proccess, especially once you set it up.
+### Weapon modification
+For modifying weapons you will need [Zeddidragon's SGOTT](https://github.com/zeddidragon/sgott).
 
-# Before starting
+Download both the source and the newest release
+and unpack it anywhere. Preferably outside EDF's folder.
+![](https://imgur.com/a/PUOzevx)
+
+Find the weapon you want to modify inside 
+>./sgott-master/data/5/weapons
+([Refer to the weapon's list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)))
+
+It's recommended to use a text editor like [Notepad++](https://notepad-plus-plus.org/downloads/) for better reading clarity.
+
+After modifying the .json files drag and drop them into SGOTT.exe _**ONE AT A TIME**_ to turn them into .SGO files.
+
+Place the .SGO files into your /EDF5/Mods folder, and you're done.
+
+If your game crashes please don't be afraid to ask for help on the [EDF Discord](https://discord.gg/6kqZUc7).
+## Old Method
+### Before starting
 To start modding EDF, It is recommended you have the following:
 * A hex editor
 * A CPK Extractor
 * [SGO Transformation Tool](https://github.com/zeddidragon/sgott)
 
-# Step 1
+### Step 1
 Open the game's directory, for example:
 >C:/Program Files/Steam/Steamapps/Common/EARTH DEFENSE FORCE 5   
 
@@ -36,11 +58,11 @@ Create a new folder, ideally called "Mods" so the directory looks like:
 Copy Root.cpk into a folder elsewhere, and run a cpk extractor of your choice on it.
 We are interested in the file: "DEFAULTPACKAGE/Config.sgo". Copy that to your Mods folder and use SGOTT on that file to generate a json, we will be editing this later.
 
-## Recommended CPK Extractors:
+### Recommended CPK Extractors:
 [YACpkTool](https://github.com/Brolijah/YACpkTool): Cabable of extracting the entire archive, has no UI   
 [CriPakTools](https://github.com/wmltogether/CriPakTools/releases): Has a UI   
 
-# Step 2
+## Step 2
 Open EDF5.exe in a hex editor. We are looking for the unicode string "app:/DEFAULTPACKAGE/Config.sgo".
 Be absolutely sure your hex editor is set to override mode, and replace that string with "./Mods/Config.sgo". Fill in the rest of the string with '00' bytes. This will force the game to load the local copy you made in the Mods/ folder.
 
@@ -49,6 +71,6 @@ After this step, you should have something like this:
 
 From here, you can edit this file to swap several SGO references to local copies in the Mods folder, including the weaponlist and weapontext files. Further documentation will be provided on this wiki.
 
-# Step 3:
+## Step 3:
 Open the json (config.json) created in step 1.
 TODO: Finish documentation on loading custom weapon lists
