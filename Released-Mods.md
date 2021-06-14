@@ -1,4 +1,27 @@
+# Overhauls
+
 [EDF 4.1 Rebalance Mod](https://github.com/zeddidragon/sgott/releases)   
 [AUK233's EDF 4.1 "Limit Break" Mod](https://www.moddb.com/mods/earth-defense-force-41-mod)   
 
 [Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1)   
+
+
+***
+
+
+### Discord links to smaller mods so I can keep them organized somewhere
+[Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/853784195926589460/EDF5_DLC_Music_Changes.zip)   
+"Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." Only compatible with online if everyone has the mod installed. Delete DLC1_MISSIONLIST.ONLINE.LIST.SGO and DLC2_MISSIONLIST.ONLINE.LIST.SGO to disable the online edits.
+
+[Kemui52's Heal as All Classes for 4.1](https://cdn.discordapp.com/attachments/599213952865665044/840265384560558090/HealAllClasses.zip)   
+Uses an xDelta patch for the EXE to use a config that lets all classes heal AI squadmates in 4.1.
+
+[Kemui52's Playable Monsters Mini-Pack for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/830181630253596743) (Discord message link because lol, no readme)  
+A redo of Kittopia's playable monsters mod so that it only uses the default four class slots and is compatible with the mod loader.
+
+### Cheap model edits that Kemui wants to make obsolete when he beats EDF5 in seven years
+[5's Ranger NPC Leader over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/827987803665072168/5RangerLeader_over_5Ranger_Model.zip)   
+[5's Ranger NPC over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826522220070830090/5RangerNPC_over_5Ranger_Model.zip)   
+[5's Sarge over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826361911507025950/5Sarge_over_5Ranger_Model.zip)   
+[5's Air Raider over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/816778688107511861/Ranger2Raider_Model.zip)   
+[4.1's Ranger over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/818592144691691520/41Ranger_over_5Ranger_Model.zip)   
