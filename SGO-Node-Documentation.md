@@ -285,7 +285,7 @@ Size:
 
 |Type|Description|Behavour|
 |---|---|---|
-|Int|||
+|Int|Friendly Fire|0-Disabled 1-Enabled (In 5, dunno about 4.1)|
 |String|||
 |Int|||
 |Int|||
