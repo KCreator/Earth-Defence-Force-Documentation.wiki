@@ -1,7 +1,7 @@
 NOTE:Mapping documentation needed.                                                                                       
 NOTE:More detailing about weapon modification needed.                                                                
 NOTE:Readability fix needed.                    
-_NOTE:Probably should move the modding guides to a seperate page later._
+NOTE:_Definitely_ should move the modding guides to a seperate page later.
 
 # New Method
 ## Basic setup
@@ -25,10 +25,12 @@ Find the weapon you want to modify inside
 >./sgott-master/data/5/weapons
 ([Refer to the **weapon's list**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)))
 
-If you extracted the **Root.CPK**, instead, find the **.SGO** corresponding to the weapon you want to modify.
+If you extracted the **Root.CPK**, instead, find the **.SGO** corresponding to the weapon you want to modify inside
+>./root.cpk_unpacked/weapon/
+
 Then drag it into **SGOTT.exe** to unpack it into a readable format.
 
-It's recommended to use a text editor like [Notepad++](https://notepad-plus-plus.org/downloads/) for better reading clarity.
+It's recommended to use a text editor like [Notepad++](https://notepad-plus-plus.org/downloads/) for better reading clarity while editing.
 ### Compiling and use
 After modifying your **.json** files drag and drop them into **SGOTT.exe** _**ONE AT A TIME**_ to turn them back into **.SGO** files.
 
