@@ -147,7 +147,8 @@ Contents:
 [NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
-[SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)
+[SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01) 
+[TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation/_edit#targetmarkerbullet01)
 ## ClusterBullet01
 Size: 
 |Type|Description|Behavour|
@@ -317,6 +318,14 @@ Size: 2
 |---|---|---|
 |int|Buff type| 0: Health, 1: Wing Diver Energy (still possible in 5), 2: Defense, 3: Power|
 |struct|Buff Beam Origin|3 floats that control the origin point of the "buff beam" in an x,y,z format|
+
+## TargetMarkerBullet01
+Size: 3
+|Type|Name|Description|
+|---|---|---|
+|float|Lock-on Speed|Lock-on speed modifier|
+|float|Lock-on Distance|Lock-on distance modifier|
+|int|Multi-Lock Capability|Allows for multiple locks on one beacon. 0: Disabled, 1: Enabled. TO DO: Test leviathan and other guide only missiles while set to 0.|
 
 ## Weapon_RadioContact
 Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
