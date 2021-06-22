@@ -311,6 +311,12 @@ Size: 1
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
 
+## SupportUnitBullet01
+Size: 2
+|---|---|---|
+|int|Buff type| 0: Health, 1: Wing Diver Energy (still possible in 5), 2: Defense, 3: Power|
+|struct||Unknown struct with three floats. (Posts use 0,1,0; and guns have 0,0,0).|
+
 ## Weapon_RadioContact
 Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
 Size: 4   
