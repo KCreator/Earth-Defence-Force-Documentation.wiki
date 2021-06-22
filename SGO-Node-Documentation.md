@@ -147,7 +147,7 @@ Contents:
 [NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
-
+[SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)
 ## ClusterBullet01
 Size: 
 |Type|Description|Behavour|
@@ -316,7 +316,7 @@ Size: 2
 |Type|Name|Description|
 |---|---|---|
 |int|Buff type| 0: Health, 1: Wing Diver Energy (still possible in 5), 2: Defense, 3: Power|
-|struct||Unknown struct with three floats. (Posts use 0,1,0; and guns have 0,0,0).|
+|struct|Buff Beam Origin|3 floats that control the origin point of the "buff beam" in an x,y,z format|
 
 ## Weapon_RadioContact
 Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
