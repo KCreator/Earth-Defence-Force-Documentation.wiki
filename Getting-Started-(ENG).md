@@ -1,6 +1,8 @@
-NOTE:Mapping documentation needed.
+NOTE:Mapping documentation needed.                                                                                       
+NOTE:More detailing about weapon modification needed.                                                                
+NOTE:Readability fix needed.                    
+_NOTE:Probably should move the modding guides to a seperate page later._
 
-NOTE:More detailing about weapon modification needed.
 # New Method
 ## Basic setup
 Install [BlueAmulet's EDF5 ModLoader](https://github.com/BlueAmulet/EDF5ModLoader) by unpacking it inside EDF5's main game folder and create a "Mods" folder inside EDF5's main folder.
@@ -11,21 +13,30 @@ _To install mods just move the files from the mod's folder into your Mods folder
 ### Setup
 For modifying weapons you will need [Zeddidragon's SGOTT](https://github.com/zeddidragon/sgott).
 
-Download both the source and the newest release
-and unpack it anywhere. Preferably outside EDF's folder.
+Download the newest release and unpack it anywhere. Preferably outside EDF's folder.
 ![](https://imgur.com/a/PUOzevx)
+
+If you are only planning on creating new weapons for EDF all you will need is the **.json** files included with SGOTT source.
+
+If you want to get all of EDF's files you will need a **.CPK** extractor like [YACpkTool](https://github.com/Brolijah/YACpkTool).                         
+Unpack it outside of EDF's directory and drag a copy of **Root.CPK** into **YACpkTool.exe**.
 
 Find the weapon you want to modify inside 
 >./sgott-master/data/5/weapons
-([Refer to the weapon's list](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)))
+([Refer to the **weapon's list**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)))
+
+If you extracted the **Root.CPK**, instead, find the **.SGO** corresponding to the weapon you want to modify.
+Then drag it into **SGOTT.exe** to unpack it into a readable format.
 
 It's recommended to use a text editor like [Notepad++](https://notepad-plus-plus.org/downloads/) for better reading clarity.
 ### Compiling and use
-After modifying the .json files drag and drop them into SGOTT.exe _**ONE AT A TIME**_ to turn them into .SGO files.
+After modifying your **.json** files drag and drop them into **SGOTT.exe** _**ONE AT A TIME**_ to turn them back into **.SGO** files.
 
-Place the .SGO files into your /EDF5/Mods folder, and you're done.
+Place the **.SGO** files into your **./EDF5/Mods/Weapon folder**, and you're done.                                             
+The weapon's you modified should now reflect their changes while in-game.                                         
+To make the changes visible in the equippement menu aswell, edit the **WEAPONTABLE.EN.SGO** file.
 
-If your game crashes please don't be afraid to ask for help on the [EDF Discord](https://discord.gg/6kqZUc7).
+If your game crashes please don't be afraid to ask for help on the [**EDF Discord**](https://discord.gg/6kqZUc7).
 # Old Method
 ## Before starting
 To start modding EDF, It is recommended you have the following:
