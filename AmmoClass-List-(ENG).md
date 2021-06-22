@@ -45,5 +45,5 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |SolidPelletBullet01|||
 |SpiderStringBullet01|Spider web, does damage per impact over its entire lifetime, thread sticks to objects||
 |SpiderStringBullet02|Retarius/Aranea web, similar to 01, but applies a pulling force towards the shooter||
-|SupportUnitBullet01|||
+|SupportUnitBullet01|Used by Guard Posts, Life Vendors, Assist Guns, etc. Plasma Chargers are still possible in 5|[Settings](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)|
 |TargetMarkerBullet01|||
