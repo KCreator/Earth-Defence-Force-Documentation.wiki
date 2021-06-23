@@ -148,7 +148,37 @@ Contents:
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 [SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)       
-[TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)
+[TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)   
+
+## BombBullet01
+NOTE: 4.1 behavour, may be different in 5.    
+Size:    
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|IsMobile|Determines if this bomb is mobile (Patroller, roomba-bomb, ect)|
+|Int|IsDetector|Determines if this bomb utilises enemy detection to detonate|
+|Float|Unknown|Unknown|
+|Int|PrimerDelay|Time the bomb will wait before priming?|
+|Int|Unknown|Unknown|
+|Vector3|LEDPosition|Position of glow effect|
+|Int|ExplosionType|Type of explosion to use. Options: Explosion/Flechettes/Flare(?)|
+|struct|Splendor Parameters|Parameters for splendor type explosion|
+|struct|Size 4, Unknown|Unknown|
+
+### Splendor Parameters
+size: 7   
+
+|Type|Description|Behavour|
+|---|---|---|
+|Struct (3)|Spread| 3 floats: H. Spread, V. Spread, V. Offset |
+|Float|Search Range?||
+|Int|FlechetteCount||
+|Int|FlechetteLifetime||
+|Float|FlechetteSpeed||
+|Float|FlechetteSize||
+|Struct|Size 1, single int.|Unknown|
+
 ## ClusterBullet01
 Size: 
 |Type|Description|Behavour|
