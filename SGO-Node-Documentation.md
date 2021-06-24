@@ -18,8 +18,8 @@ Size: 6
 |---|---|---|
 |int|Unknown|Unknown|
 |string|Sound Name|Name of the sound that will play|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
+|float|Volume(?)|Relative to a baseline of 1|
+|float|Dampening(?)|Lower values are deeper and louder|
 |float|Unknown|Unknown|
 |float|Unknown|Unknown|
 
