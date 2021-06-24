@@ -148,7 +148,8 @@ Contents:
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 [SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)       
-[TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)   
+[TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)         
+ 
 
 ## BombBullet01
 NOTE: 4.1 behavour, may be different in 5.    
@@ -356,6 +357,12 @@ Size: 3
 |float|Lock-on Speed|Lock-on speed modifier|
 |float|Lock-on Distance|Lock-on distance modifier|
 |int|Multi-Lock Capability|Allows for multiple locks on one beacon. 0: Disabled, 1: Enabled. TO DO: Test leviathan and other guide only missiles while set to 0.|
+
+##PileBunkerBullet01
+Size: 1
+|Type|Name|Description|
+|---|---|---|
+|Sound|Unknown|Notably different from the fire sound or the hit sound|
 
 ## Weapon_RadioContact
 Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
