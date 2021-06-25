@@ -33,6 +33,15 @@ Size: 4
 |float|Blue|Blue value of colour|
 |float|Alpha|Opacity|
 
+### Vector 3
+Size: 3
+
+|Type|Description|Behavour|
+|---|---|---|
+|float|X|X offset|
+|float|Y|Y offset|
+|float|Z|Z offset|
+
 ### Star Rating Parameters
 Size: 
 
@@ -324,7 +333,7 @@ Size:
 |Float|Range||
 |Float|Turning Speed||
 |String|Bone to fire from?||
-|Structure|Unknown structure with a size of 3||
+|Vector 3|Bullet Offset|Relative to the muzzle|
 |String|Projectile Type||
 |Int|Turret Ammo||
 |Int|Rate of fire||
@@ -348,7 +357,7 @@ Size: 2
 |Type|Name|Description|
 |---|---|---|
 |int|Buff type| 0: Health, 1: Wing Diver Energy (still possible in 5), 2: Defense, 3: Power|
-|struct|Buff Beam Origin|3 floats that control the origin point of the "buff beam" in an x,y,z format|
+|Vector 3|Buff Stream Offset|Relative to the bottom of a post. Otherwise relative to exactly where the assist gun lands.|
 
 ## TargetMarkerBullet01
 Size: 3
