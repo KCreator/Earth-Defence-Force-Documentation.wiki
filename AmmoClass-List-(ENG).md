@@ -6,8 +6,8 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |AcidBullet01|Acid projectile||
 |BarrierBullet01|Electromagnetic Bunkers||
 |BeamBullet01|Energy pulse, used by ixion weapons in EDF 4||
-|BombBullet01|Used in Limpet guns and other devices|[Custom Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bombbullet01)|
-|BombBullet02|||
+|BombBullet01|Used in C20, Impulse, and Robot Bombs|[Custom Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bombbullet01)|
+|BombBullet02|Used in Limpet guns, shares parameters with BombBullet01|[Custom Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bombbullet01)|
 |ClusterBullet01|Highly customizable bullet that emits other bullets. Used by wing diver special weapons|[Custom Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#ClusterBullet01)|
 |DecoyBullet01|Decoy||
 |FlameBullet01|Flame bullet, used by flamethrowers||
