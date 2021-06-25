@@ -31,7 +31,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |SentryGunBullet01|Used by ZE-guns||
 |ShieldBashBullet01|||
 |ShockWaveBullet01|||
-|ShockWaveBullet01Exp|||
+|ShockWaveBullet01Exp|Can be called by hammers, and only really works with hammers||
 |ShockWaveBullet02|||
 |ShockWaveBullet02Exp|||
 |SlashWaveBullet01|||
