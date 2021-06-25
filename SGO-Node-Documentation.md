@@ -357,7 +357,7 @@ Size: 2
 |Type|Name|Description|
 |---|---|---|
 |int|Buff type| 0: Health, 1: Wing Diver Energy (still possible in 5), 2: Defense, 3: Power|
-|Vector 3|Buff Stream Offset|Relative to the bottom of a post. Otherwise relative to exactly where the assist gun lands.|
+|Vector 3|Buff Stream Offset|Relative to model origin|
 
 ## TargetMarkerBullet01
 Size: 3
