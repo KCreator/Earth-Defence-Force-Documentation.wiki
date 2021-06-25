@@ -362,7 +362,7 @@ Size: 3
 Size: 1
 |Type|Name|Description|
 |---|---|---|
-|Sound|Unknown|Notably different from the fire sound or the hit sound|
+|Sound|Additional Hit Effect|A third sound that plays for every target hit.|
 
 ## Weapon_RadioContact
 Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
