@@ -69,13 +69,13 @@ BGM_E4M07_ChiteiShinko | Another underground theme, [in 4.1](https://www.youtube
 BGM_E4M08_EarthEater | Theme associated with The Ceiling, [in 4.1](https://www.youtube.com/watch?v=noCFJQVAjb0&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=22)
 
 # EDF2017 Music
-Note: A few are 4.1's remixes.
+Note: A few are 4.1's remixes, denoted by *.
 
 |Music Name|Notes|
 |---|---|
-BGM_Sinkou_intermission | Equipment menu and mission select, [in 2017](https://www.youtube.com/watch?v=v_o5YBgpO6Q&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=2)
+BGM_Sinkou_intermission* | Equipment menu and mission select, [in 2017](https://www.youtube.com/watch?v=v_o5YBgpO6Q&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=2)
 BGM_Sinkou_OPtelop
-BGM_Sinkou_taisenmenu | Versus menu theme, [in 2017](https://www.youtube.com/watch?v=rVFXNr2U_rI&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=3)
+BGM_Sinkou_taisenmenu* | Versus menu theme, [in 2017](https://www.youtube.com/watch?v=rVFXNr2U_rI&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=3)
 BGM_Sinkou_title | Title menu, [in 2017](https://www.youtube.com/watch?v=5s6-dAQ3v_k&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk)
 BGM_Demo_2legTank | Cutscene, [in 2017](https://www.youtube.com/watch?v=5ptMB5onRVQ&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=17)
 BGM_Demo_4legTank | Cutscene, [in 2017](https://www.youtube.com/watch?v=duiTAJFvmlA&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=19)
@@ -86,7 +86,7 @@ BGM_Demo_UFOencount | Cutscene, [in 2017](https://www.youtube.com/watch?v=ISTdTu
 BGM_inGame_chiteishinbu | Underground theme, [in 2017](https://www.youtube.com/watch?v=k-yhnigIO2k&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=10)
 BGM_inGame_Gekitou | Labeled War, [in 2017](https://www.youtube.com/watch?v=D3eOkt-joJg&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=8)
 BGM_inGame_HisounaTatakai | Tragic Battle, [in 2017](https://www.youtube.com/watch?v=-Zk-2NWoRGQ&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=12)
-BGM_inGame_KougekiKaishi  The only song people remember, [in 2017](https://www.youtube.com/watch?v=q41YzPt_WtY&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=7)
+BGM_inGame_KougekiKaishi* | The only song people remember, [in 2017](https://www.youtube.com/watch?v=q41YzPt_WtY&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=7)
 BGM_inGame_Kyodaiari | Theme of Ants, [in 2017](https://www.youtube.com/watch?v=W42rUHugbBM&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=4)
 BGM_inGame_Mothership | Theme of the giant disco ball, [in 2017](https://www.youtube.com/watch?v=vXtp3GymCE0&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=11)
 BGM_inGame_Soutousen | Tense battle theme, [in 2017](https://www.youtube.com/watch?v=VDndlEYH64Q&list=PL0c_OhPBaY2qvt_rctOKFFS_1uNlsSckk&index=9)
