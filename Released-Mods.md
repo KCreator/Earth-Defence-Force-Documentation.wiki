@@ -8,7 +8,7 @@
 
 
 ***
-
+### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/2/)
 
 ### Discord links to smaller mods so I can keep them organized somewhere
 [Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/853784195926589460/EDF5_DLC_Music_Changes.zip)   
