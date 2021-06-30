@@ -160,8 +160,8 @@ Contents:
 [TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)         
 [PileBunkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#pilebunkerbullet01)
 
-## BombBullet01
-NOTE: 4.1 behavour, may be different in 5.    
+## BombBullet01 & BombBullet02
+NOTE: 4.1 behavour, may be different in 5. BombBullet 02 comprises Limpet guns, BombBullet01 comprises roombas, c bombs, etc   
 Size:    
 
 |Type|Description|Behavour|
