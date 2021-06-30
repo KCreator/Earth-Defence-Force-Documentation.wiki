@@ -479,7 +479,7 @@ TODO: Document everything
 |FireSe|Sound effect used by the weapon|
 |FireSpreadType|Type of spread: 0 - No pattern, 1 - Wide horizontal spread, 2 - Narrow horizontal spread, 3 - Broad vertical spread, 4 - Narrow vertical spread|
 |FireSpreadWidth|Width of spread|
-|FireType||
+|FireType|An int. Most weapons are set to 0, but hand grenades and Wing Diver special weapons are set to 1.|
 |FireVector|Vector of firing|
 |LockonAngle|Determines the size of the lock-on square|
 |LockonFailedTime||
