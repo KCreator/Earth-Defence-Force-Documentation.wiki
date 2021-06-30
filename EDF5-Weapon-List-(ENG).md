@@ -1324,7 +1324,8 @@
 |Fuel|v_fuel01.sgo|[v_fuel01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_fuel01.json)|
 |Meltgun|v_505tank_puke.sgo|[v_505tank_puke.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_505tank_puke.json)|
 |Unguided Bomb|v_409heli_bomb01.sgo|[v_409heli_bomb01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_409heli_bomb01.json)|
-|Helicopter Gatling Guns|v_506heli_gatling01_r.sgo|[v_506heli_gatling01_r.sgo](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_506heli_gatling01_r.sgo)|
+|Helicopter Gatling Gun Right|v_506heli_gatling01_r.sgo|[v_506heli_gatling01_r.sgo](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_506heli_gatling01_r.sgo)|
+|Helicopter Gatling Gun Left|v_506heli_gatling01_l.sgo|[v_506heli_gatling01_l.sgo](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_506heli_gatling01_l.sgo)|
 |Light Machine Gun (Left)|v_503_bike_gun_l.sgo|[v_503_bike_gun_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_l.json)|
 |Light Machine Gun (Right)|v_503_bike_gun_r.sgo|[v_503_bike_gun_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_r.json)|
 |Railgun|v_403tank_cannon01.sgo|[v_403tank_cannon01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon01.json)
