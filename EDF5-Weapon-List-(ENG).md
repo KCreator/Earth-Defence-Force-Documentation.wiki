@@ -347,6 +347,8 @@
 |Type-X Free Bike|AWEAPON283.sgo|[AWEAPON283.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon283.json)|
 |Free Bike Hell Custom|AWEAPON284.sgo|[AWEAPON284.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon284.json)|
 |Type-Z Free Bike|AWEAPON285.sgo|[AWEAPON285.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon285.json)|
+|OMEGA Free Bike|DLC_VEHICLE_BIKE.SGO|[DLC_VEHICLE_BIKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_bike.json)|
+
 
 ### Tanks (Ranger)
 |Weapon Name|SGO Path|Link to JSON
@@ -1328,6 +1330,8 @@
 |Helicopter Gatling Gun (Left)|v_506heli_gatling01_l.sgo|[v_506heli_gatling01_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_506heli_gatling01_l.sgo)|
 |Light Machine Gun (Left)|v_503_bike_gun_l.sgo|[v_503_bike_gun_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_l.json)|
 |Light Machine Gun (Right)|v_503_bike_gun_r.sgo|[v_503_bike_gun_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_r.json)|
+|OMEGA Bike Lazer (Left)|V_503_BIKE_LASER_L.SGO|[V_503_BIKE_LASER_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_LASER_L.json)|
+|OMEGA Bike Lazer (Right)|V_503_BIKE_LASER_R.SGO|[V_503_BIKE_LASER_R.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_LASER_R.json)|
 |Railgun|v_403tank_cannon01.sgo|[v_403tank_cannon01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon01.json)
 |B651 Main Cannon|v_404bigtank_mainCannon.sgo|[v_404bigtank_mainCannon.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_404bigtank_mainCannon.sgo)
 |Menace Electromagnetic Launcher|v_403tank_cannon02.sgo|[v_403tank_cannon02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon02.json)
