@@ -85,7 +85,7 @@ Size: 4
 |String|Summoned Vehicle|Path to the SGO for the object to summon|
 |Object configuration|Object Configuration|Tweaks values of summoned object|
 
-### Object configuration (NIX)
+### Object configuration
 6 structs configuring the vehicle:   
    
 ***Scaling***   
