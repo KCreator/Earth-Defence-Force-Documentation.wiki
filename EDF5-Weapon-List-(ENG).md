@@ -1316,6 +1316,7 @@
 ### Exoskeleton Support Items
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Wild Exoskeleton|DLC_HSUPPORT_ACTUATOR.sgo|[DLC_HSUPPORT_ACTUATOR.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_hsupport_actuator.json)|
 |V1 Exoskeleton|HWEAPON194.sgo|[HWEAPON194.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon194.json)|
 |V1 Leg Exoskeleton|HWEAPON195.sgo|[HWEAPON195.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon195.json)|
 |V1 Arm Exoskeleton|HWEAPON196.sgo|[HWEAPON196.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon196.json)|
