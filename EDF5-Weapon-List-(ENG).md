@@ -242,6 +242,8 @@
 |Stampede XM|AWEAPON190.sgo|[AWEAPON190.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon190.json)|
 |Volatile Napalm ZD|AWEAPON191.sgo|[AWEAPON191.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon191.json)|
 |Grenade Launcher UMAZ|AWEAPON192.sgo|[AWEAPON192.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon192.json)|
+|Volcanic Cracker|DLC_PWEAPON01.SGO|[DLC_PWEAPON01.json]()
+|Star Burst|DLC_PWEAPON02.SGO|[DLC_PWEAPON02.json]()
 
 ### Special Weapons
 |Weapon Name|SGO Path|Link to JSON
