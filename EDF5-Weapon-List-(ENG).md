@@ -354,6 +354,7 @@
 ### Tanks (Ranger)
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Light Truck|DLC_VEHICLE_TRUK.sgo|[DLC_VEHICLE_TRUK.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_truk.json)|
 |Blacker 4.1|DLC_VEHICLE_TANK41.sgo|[DLC_VEHICLE_TANK41.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_tank41.json)|
 |Epsilon Self-Propelled Railgun|AWEAPON286.sgo|[AWEAPON286.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon286.json)|
 |EMC|AWEAPON287.sgo|[AWEAPON287.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon287.json)|
