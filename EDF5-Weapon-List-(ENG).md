@@ -69,6 +69,9 @@
 |G&M-A29|AWEAPON042.sgo|[AWEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon042.json)|
 |M5 Raven|AWEAPON043.sgo|[AWEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon043.json)|
 |TZ Stork|AWEAPON044.sgo|[AWEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon044.json)|
+|MA 9 Slade|EX_A_WEAPON001.sgo|[EX_A_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon001.json)|
+|Blazer|EX_B_WEAPON001.sgo|[EX_B_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon001.json)|
+|MA 10 Slade|EX_B_WEAPON002.sgo|[EX_B_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon002.json)|
 
 ### Shotguns
 |Weapon Name|SGO Path|Link to JSON
