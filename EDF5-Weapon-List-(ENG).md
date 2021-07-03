@@ -242,8 +242,6 @@
 |Stampede XM|AWEAPON190.sgo|[AWEAPON190.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon190.json)|
 |Volatile Napalm ZD|AWEAPON191.sgo|[AWEAPON191.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon191.json)|
 |Grenade Launcher UMAZ|AWEAPON192.sgo|[AWEAPON192.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon192.json)|
-|Volcanic Cracker|DLC_PWEAPON01.SGO|[DLC_PWEAPON01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_PWEAPON01.json)|
-|Star Burst|DLC_PWEAPON02.SGO|[DLC_PWEAPON02.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_PWEAPON02.json)|
 
 ### Special Weapons
 |Weapon Name|SGO Path|Link to JSON
@@ -626,6 +624,8 @@
 ### Special
 |Weapon Name|SGO Path|Link to JSON|
 |---|---|---|
+|Volcanic Cracker|DLC_PWEAPON01.SGO|[DLC_PWEAPON01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_PWEAPON01.json)|
+|Star Burst|DLC_PWEAPON02.SGO|[DLC_PWEAPON02.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_PWEAPON02.json)|
 |Diffuser|PWEAPON203.sgo|[PWEAPON203.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon203.json)|
 |Thunder Cluster|PWEAPON204.sgo|[PWEAPON204.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon204.json)|
 |Diffuser Anti-air Custom|PWEAPON205.sgo|[PWEAPON205.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon205.json)|
