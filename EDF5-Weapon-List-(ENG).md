@@ -1024,6 +1024,7 @@
 ### Ground Vehicles
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Caliban Support Vehicle|DLC_VEHICLE_RESCUETANK.sgo|[DLC_VEHICLE_RESCUETANK.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_rescuetank.json)|
 |Caliban Support Vehicle|EWEAPON271.sgo|[EWEAPON271.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon271.json)|
 |Naegling Self-Propelled Missile Launcher|EWEAPON272.sgo|[EWEAPON272.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon272.json)|
 |Armored Vehicle Grape M2|EWEAPON273.sgo|[EWEAPON273.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon273.json)|
