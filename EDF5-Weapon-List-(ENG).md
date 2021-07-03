@@ -1138,6 +1138,7 @@
 ### Shields
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Grim Reaper Shield|DLC_HSHIELD.sgo|[DLC_HSHIELD.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_hshield.json)|
 |Deflection Shield 2|HWEAPON049.sgo|[HWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon049.json)|
 |Ion Mirror Shield 2E|HWEAPON050.sgo|[HWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon050.json)|
 |Deflection Shield 3|HWEAPON051.sgo|[HWEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon051.json)|
