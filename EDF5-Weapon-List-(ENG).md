@@ -330,7 +330,7 @@
 |Relief Assistance Equipment3|AWEAPON270.sgo|[AWEAPON270.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon270.json)|
 |Relief Assistance Equipment4|AWEAPON271.sgo|[AWEAPON271.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon271.json)|
 |Relief Assistance Equipment5|AWEAPON272.sgo|[AWEAPON272.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon272.json)|
-|Probe Type S|DLC_ASUPPORT_PICKUP.sgo|[DLC_ASUPPORT_PICKUP.json(https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_asupport_pickup.json)|
+|Probe Type S|DLC_ASUPPORT_PICKUP.sgo|[DLC_ASUPPORT_PICKUP.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_asupport_pickup.json)|
 |Probe Type 1|AWEAPON273.sgo|[AWEAPON273.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon273.json)|
 |Probe Type 2|AWEAPON274.sgo|[AWEAPON274.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon274.json)|
 |Probe Type 3|AWEAPON275.sgo|[AWEAPON275.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon275.json)|
