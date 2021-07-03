@@ -1049,6 +1049,7 @@
 ### Tanks
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Blacker 5|DLC_VEHICLE_TANK5.sgo|[DLC_VEHICLE_TANK5.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_tank5.json)|
 |Blacker E1|EWEAPON289.sgo|[EWEAPON289.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon289.json)|
 |Blacker A1|EWEAPON290.sgo|[EWEAPON290.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon290.json)|
 |B651 Titan|EWEAPON291.sgo|[EWEAPON291.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon291.json)|
