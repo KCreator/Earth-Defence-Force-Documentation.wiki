@@ -104,6 +104,8 @@
 |D110 Breacher|AWEAPON070.sgo|[AWEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon070.json)|
 |SGN-K12|AWEAPON071.sgo|[AWEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon071.json)|
 |Slaughter EZ|AWEAPON072.sgo|[AWEAPON072.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon072.json)|
+|Buster Shot|EX_A_WEAPON002.sgo|[EX_A_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon002.json)|
+|Fracture|EX_B_WEAPON003.sgo|[EX_B_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon003.json)|
 
 ### Sniper Rifles
 |Weapon Name|SGO Path|Link to JSON
