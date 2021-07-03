@@ -971,6 +971,7 @@
 ### Powered Exoskeletons
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Powered Exoskeleton Nix Gold Coat|DLC_VEHICLE_BEGARUTA01.sgo|[DLC_VEHICLE_BEGARUTA01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_begaruta01.json)|
 |Powered Exoskeleton Nix A|EWEAPON232.sgo|[EWEAPON232.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon232.json)|
 |Nix Grenadier|EWEAPON233.sgo|[EWEAPON233.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon233.json)|
 |Powered Exoskeleton Nix A2|EWEAPON234.sgo|[EWEAPON234.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon234.json)|
