@@ -1079,6 +1079,7 @@
 ### CC Strikers
 |Weapon Name|SGO Path|Link to JSON|
 |---|---|---|
+|Happiness Body Pillow|DLC_HHAMMER.sgo|[DLC_HHAMMER.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_hhammer.json)|
 |Vibro Hammer F3|HWEAPON001.sgo|[HWEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon001.json)|
 |Force Blade|HWEAPON002.sgo|[HWEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon002.json)|
 |Vibro Roller|HWEAPON003.sgo|[HWEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon003.json)|
