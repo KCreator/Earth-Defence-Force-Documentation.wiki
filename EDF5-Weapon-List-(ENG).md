@@ -649,6 +649,7 @@
 ### Plasma Cores
 |Weapon Name|SGO Path|Link to JSON|
 |---|---|---|
+|Reverse Core S|DLC_PREVERSECORES.sgo|[DLC_PREVERSECORES.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_preversecores.json)|
 |Turbo Core|PWEAPON221.sgo|[PWEAPON221.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon221.json)|
 |Plasma Core B|PWEAPON222.sgo|[PWEAPON222.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon222.json)|
 |Rush Core|PWEAPON223.sgo|[PWEAPON223.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon223.json)|
