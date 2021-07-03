@@ -884,6 +884,7 @@
 |Speed Star|EWEAPON157.sgo|[EWEAPON157.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon157.json)|
 |Robot Bomb DZ|EWEAPON158.sgo|[EWEAPON158.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon158.json)|
 |Patroller DA|EWEAPON159.sgo|[EWEAPON159.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon159.json)|
+|FZ-GUN|DLC_ESENTRYFIRE.SGO|[DLC_ESENTRYFIRE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_ESENTRYFIRE.json)|
 |ZE-GUN 2A|EWEAPON160.sgo|[EWEAPON160.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon160.json)|
 |ZER-GUN|EWEAPON161.sgo|[EWEAPON161.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon161.json)|
 |ZE Sniper|EWEAPON162.sgo|[EWEAPON162.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon162.json)|
