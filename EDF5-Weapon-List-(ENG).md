@@ -253,6 +253,8 @@
 |Stampede XM|AWEAPON190.sgo|[AWEAPON190.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon190.json)|
 |Volatile Napalm ZD|AWEAPON191.sgo|[AWEAPON191.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon191.json)|
 |Grenade Launcher UMAZ|AWEAPON192.sgo|[AWEAPON192.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon192.json)|
+|Flame Geyser F|EX_A_WEAPON006.sgo|[EX_A_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon006.json)|
+|Stampede XAM|EX_B_WEAPON006.sgo|[EX_B_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon006.json)|
 
 ### Special Weapons
 |Weapon Name|SGO Path|Link to JSON
