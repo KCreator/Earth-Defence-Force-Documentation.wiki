@@ -357,6 +357,7 @@
 ### Bikes
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|OMEGA Free Bike|DLC_VEHICLE_BIKE.SGO|[DLC_VEHICLE_BIKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_bike.json)|
 |Free Bike 1|AWEAPON278.sgo|[AWEAPON278.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon278.json)|
 |Free Bike G1|AWEAPON279.sgo|[AWEAPON279.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon279.json)|
 |Free Bike Mad Custom|AWEAPON280.sgo|[AWEAPON280.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon280.json)|
@@ -365,8 +366,6 @@
 |Type-X Free Bike|AWEAPON283.sgo|[AWEAPON283.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon283.json)|
 |Free Bike Hell Custom|AWEAPON284.sgo|[AWEAPON284.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon284.json)|
 |Type-Z Free Bike|AWEAPON285.sgo|[AWEAPON285.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon285.json)|
-|OMEGA Free Bike|DLC_VEHICLE_BIKE.SGO|[DLC_VEHICLE_BIKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/dlc_vehicle_bike.json)|
-
 
 ### Tanks (Ranger)
 |Weapon Name|SGO Path|Link to JSON
