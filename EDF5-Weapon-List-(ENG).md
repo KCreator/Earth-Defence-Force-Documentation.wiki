@@ -183,6 +183,7 @@
 |Volcano W30|AWEAPON134.sgo|[AWEAPON134.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon134.json)|
 |Goliath ZD|AWEAPON135.sgo|[AWEAPON135.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon135.json)|
 |Grant MTX|AWEAPON136.sgo|[AWEAPON136.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon136.json)|
+|Goliath ZDXE|EX_A_WEAPON005.sgo|[EX_A_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon005.json)|
 
 ### Missile Launchers
 |Weapon Name|SGO Path|Link to JSON
