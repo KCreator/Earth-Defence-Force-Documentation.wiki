@@ -496,6 +496,8 @@
 |Mag Blaster DX|PWEAPON073.sgo|[PWEAPON073.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon073.json)|
 |Destroyer Blaster FE|PWEAPON074.sgo|[PWEAPON074.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon074.json)|
 |Mag Blaster ZM|PWEAPON075.sgo|[PWEAPON075.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon075.json)|
+|Mag Blaster FDX|EX_A_WEAPON010.sgo|[EX_A_WEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon010.json)|
+|Spine Blaster ZAM4|EX_B_WEAPON012.sgo|[EX_B_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon012.json)|
 
 ### Pulse Weapons
 |Weapon Name|SGO Path|Link to JSON|
