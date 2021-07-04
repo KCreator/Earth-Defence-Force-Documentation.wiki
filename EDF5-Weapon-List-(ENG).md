@@ -554,7 +554,7 @@
 |Bolt Maximum Gun|PWEAPON121.sgo|[PWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon121.json)|
 |Lightning Bow ZA|PWEAPON122.sgo|[PWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon122.json)|
 |Thunder Crossbow RZ|PWEAPON123.sgo|[PWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon123.json)|
-|Spine Blaster ZAM4|EX_B_WEAPON012.sgo|[EX_B_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon012.json)|
+|Lightning Bow ZAMD|EX_B_WEAPON012.sgo|[EX_B_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon012.json)|
 
 ### Long Range
 |Weapon Name|SGO Path|Link to JSON|
