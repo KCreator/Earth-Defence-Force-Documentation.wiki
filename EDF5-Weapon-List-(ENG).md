@@ -456,6 +456,10 @@
 |Spark Whip ZY|PWEAPON042.sgo|[PWEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon042.json)|
 |Dragoon Lance ZM|PWEAPON043.sgo|[PWEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon043.json)|
 |Phalanx ZT|PWEAPON044.sgo|[PWEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon044.json)|
+|Rapier Super Nova|EX_A_WEAPON008.sgo|[EX_A_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon008.json)|
+|Spark Whip ZAM|EX_A_WEAPON009.sgo|[EX_A_WEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon009.json)|
+|Phalanx ZAT|EX_B_WEAPON010.sgo|[EX_B_WEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon010.json)|
+|Monster Lance|EX_B_WEAPON011.sgo|[EX_B_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon011.json)|
 
 ### Mid Range
 |Weapon Name|SGO Path|Link to JSON|
