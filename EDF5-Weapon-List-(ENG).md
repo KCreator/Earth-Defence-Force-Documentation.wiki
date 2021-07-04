@@ -209,6 +209,7 @@
 |MLRA-TF|AWEAPON152.sgo|[AWEAPON152.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon152.json)|
 |MEX5 Emerald|AWEAPON153.sgo|[AWEAPON153.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon153.json)|
 |Prominence MA|AWEAPON154.sgo|[AWEAPON154.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon154.json)|
+|MS Falcon|EX_B_WEAPON007.sgo|[EX_B_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon007.json)|
 
 ### Grenades
 |Weapon Name|SGO Path|Link to JSON
@@ -349,6 +350,9 @@
 |Probe Type 3|AWEAPON275.sgo|[AWEAPON275.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon275.json)|
 |Probe Type 4|AWEAPON276.sgo|[AWEAPON276.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon276.json)|
 |Probe Type 5|AWEAPON277.sgo|[AWEAPON277.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon277.json)|
+|Lightweight Liquid Armor E9|EX_A_WEAPON007.sgo|[EX_A_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon007.json)|
+|Special Recovery Device|EX_B_WEAPON008.sgo|[EX_B_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon008.json)|
+|Hybrid Protector XE|EX_B_WEAPON009.sgo|[EX_B_WEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon009.json)|
 
 ### Bikes
 |Weapon Name|SGO Path|Link to JSON
