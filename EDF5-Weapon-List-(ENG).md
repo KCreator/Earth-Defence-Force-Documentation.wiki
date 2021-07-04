@@ -141,6 +141,10 @@
 |Lysander Z|AWEAPON101.sgo|[AWEAPON101.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon101.json)|
 |Ptarmigan HAZ|AWEAPON102.sgo|[AWEAPON102.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon102.json)|
 |MR100 Fang|AWEAPON103.sgo|[AWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon103.json)|
+|MR100 Fang|AWEAPON103.sgo|[AWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon103.json)|
+|Dunkel N236R|EX_A_WEAPON003.sgo|[EX_A_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon003.json)|
+|KFF71 S|EX_A_WEAPON004.sgo|[EX_A_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon004.json)|
+|Lysander ZF|EX_B_WEAPON004.sgo|[EX_B_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon004.json)|
 
 ### Rocket Launchers
 |Weapon Name|SGO Path|Link to JSON
