@@ -399,9 +399,9 @@
 
 ## Wing Diver
 [Short Range](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#short-range)   
-[Mid Range](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#mid-range)   
+[Mid Range](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#mid-range)  
+[Electrical Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#electrical-weapons)  
 [Pulse Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#pulse-weapons)   
-[Electrical Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#electrical-weapons)   
 [Long Range](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#long-range)   
 [Plasma Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#plasma-weapons)   
 [Homing Weapons](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#homing-weapons)   
@@ -499,35 +499,6 @@
 |Mag Blaster FDX|EX_A_WEAPON010.sgo|[EX_A_WEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon010.json)|
 |Spine Blaster ZAM4|EX_B_WEAPON012.sgo|[EX_B_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon012.json)|
 
-### Pulse Weapons
-|Weapon Name|SGO Path|Link to JSON|
-|---|---|---|
-|Pulse Machine Gun|PWEAPON076.sgo|[PWEAPON076.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon076.json)|
-|Pulse Machine Gun R|PWEAPON077.sgo|[PWEAPON077.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon077.json)|
-|3-Way Pulse Machine Gun|PWEAPON078.sgo|[PWEAPON078.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon078.json)|
-|Pulse Rapid Gun|PWEAPON079.sgo|[PWEAPON079.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon079.json)|
-|4-Way Pulse Machine Gun|PWEAPON080.sgo|[PWEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon080.json)|
-|Stardust Cannon|PWEAPON081.sgo|[PWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon081.json)|
-|5-Way Pulse Machine Gun|PWEAPON082.sgo|[PWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon082.json)|
-|Pulse Machine Gun M2|PWEAPON083.sgo|[PWEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon083.json)|
-|Pulse Buster|PWEAPON084.sgo|[PWEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon084.json)|
-|6-Way Pulse Machine Gun|PWEAPON085.sgo|[PWEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon085.json)|
-|Stardust Cannon Ａ|PWEAPON086.sgo|[PWEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon086.json)|
-|Pulse Machine Gun M3|PWEAPON087.sgo|[PWEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon087.json)|
-|Pulse Buster α|PWEAPON088.sgo|[PWEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon088.json)|
-|Pulse Rapid Gun DE|PWEAPON089.sgo|[PWEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon089.json)|
-|8-Way Pulse Machine Gun|PWEAPON090.sgo|[PWEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon090.json)|
-|Stardust Cannon D|PWEAPON091.sgo|[PWEAPON091.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon091.json)|
-|Pulse Machine Gun M4|PWEAPON092.sgo|[PWEAPON092.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon092.json)|
-|9-Way Pulse Machine Gun|PWEAPON093.sgo|[PWEAPON093.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon093.json)|
-|Pulse Machine Gun M5|PWEAPON094.sgo|[PWEAPON094.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon094.json)|
-|Pulse Buster β|PWEAPON095.sgo|[PWEAPON095.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon095.json)|
-|10-Way Pulse Machine Gun|PWEAPON096.sgo|[PWEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon096.json)|
-|Stardust Cannon F|PWEAPON097.sgo|[PWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon097.json)|
-|Pulse Machine Gun ZDM|PWEAPON098.sgo|[PWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon098.json)|
-|Stardust Fall|EX_A_WEAPON011.sgo|[EX_A_WEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon011.json)|
-|SuperPulse Machine Gun|EX_B_WEAPON013.sgo|[EX_B_WEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon013.json)|
-
 ### Electrical Weapons
 |Weapon Name|SGO Path|Link to JSON|
 |---|---|---|
@@ -556,7 +527,38 @@
 |Bolt Maximum Gun|PWEAPON121.sgo|[PWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon121.json)|
 |Lightning Bow ZA|PWEAPON122.sgo|[PWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon122.json)|
 |Thunder Crossbow RZ|PWEAPON123.sgo|[PWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon123.json)|
-|Lightning Bow ZAMD|EX_B_WEAPON012.sgo|[EX_B_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon012.json)|
+|Lightning Bow ZAMD|EX_A_WEAPON012.sgo|[EX_A_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon012.json)|
+|Bolt Break Gun|EX_B_WEAPON014.sgo|[EX_B_WEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon014.json)|
+|Thunder Crossbow RZAM|EX_B_WEAPON015.sgo|[EX_B_WEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon015.json)|
+
+### Pulse Weapons
+|Weapon Name|SGO Path|Link to JSON|
+|---|---|---|
+|Pulse Machine Gun|PWEAPON076.sgo|[PWEAPON076.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon076.json)|
+|Pulse Machine Gun R|PWEAPON077.sgo|[PWEAPON077.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon077.json)|
+|3-Way Pulse Machine Gun|PWEAPON078.sgo|[PWEAPON078.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon078.json)|
+|Pulse Rapid Gun|PWEAPON079.sgo|[PWEAPON079.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon079.json)|
+|4-Way Pulse Machine Gun|PWEAPON080.sgo|[PWEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon080.json)|
+|Stardust Cannon|PWEAPON081.sgo|[PWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon081.json)|
+|5-Way Pulse Machine Gun|PWEAPON082.sgo|[PWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon082.json)|
+|Pulse Machine Gun M2|PWEAPON083.sgo|[PWEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon083.json)|
+|Pulse Buster|PWEAPON084.sgo|[PWEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon084.json)|
+|6-Way Pulse Machine Gun|PWEAPON085.sgo|[PWEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon085.json)|
+|Stardust Cannon Ａ|PWEAPON086.sgo|[PWEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon086.json)|
+|Pulse Machine Gun M3|PWEAPON087.sgo|[PWEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon087.json)|
+|Pulse Buster α|PWEAPON088.sgo|[PWEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon088.json)|
+|Pulse Rapid Gun DE|PWEAPON089.sgo|[PWEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon089.json)|
+|8-Way Pulse Machine Gun|PWEAPON090.sgo|[PWEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon090.json)|
+|Stardust Cannon D|PWEAPON091.sgo|[PWEAPON091.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon091.json)|
+|Pulse Machine Gun M4|PWEAPON092.sgo|[PWEAPON092.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon092.json)|
+|9-Way Pulse Machine Gun|PWEAPON093.sgo|[PWEAPON093.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon093.json)|
+|Pulse Machine Gun M5|PWEAPON094.sgo|[PWEAPON094.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon094.json)|
+|Pulse Buster β|PWEAPON095.sgo|[PWEAPON095.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon095.json)|
+|10-Way Pulse Machine Gun|PWEAPON096.sgo|[PWEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon096.json)|
+|Stardust Cannon F|PWEAPON097.sgo|[PWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon097.json)|
+|Pulse Machine Gun ZDM|PWEAPON098.sgo|[PWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon098.json)|
+|Stardust Fall|EX_A_WEAPON011.sgo|[EX_A_WEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon011.json)|
+|SuperPulse Machine Gun|EX_B_WEAPON013.sgo|[EX_B_WEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon013.json)|
 
 ### Long Range
 |Weapon Name|SGO Path|Link to JSON|
