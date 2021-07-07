@@ -1145,6 +1145,9 @@
 |Force Ax G3|HWEAPON021.sgo|[HWEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon021.json)|
 |Vibro Roller D9|HWEAPON022.sgo|[HWEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon022.json)|
 |Dyna Force Blade|HWEAPON023.sgo|[HWEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon023.json)|
+|Force Blade MAXE|EX_A_WEAPON017.sgo|[EX_A_WEAPON017.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon017.json)|
+|Quake Haken ZDXE|EX_B_WEAPON020.sgo|[EX_B_WEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon020.json)|
+|Ultimate Hammer XE|EX_B_WEAPON021.sgo|[EX_B_WEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon021.json)|
 
 ### CC Piercers
 |Weapon Name|SGO Path|Link to JSON
@@ -1175,6 +1178,9 @@
 |Blast Twin Spears M4|HWEAPON046.sgo|[HWEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon046.json)|
 |Flashing Spear M5|HWEAPON047.sgo|[HWEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon047.json)|
 |Spine Driver MA|HWEAPON048.sgo|[HWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon048.json)|
+|Jackhammer MBF|EX_A_WEAPON018.sgo|[EX_A_WEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon018.json)|
+|Blast Twin Spears M5|EX_A_WEAPON019.sgo|[EX_A_WEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon019.json)|
+|Blasthole Spear MSXE|EX_B_WEAPON022.sgo|[EX_B_WEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon022.json)|
 
 ### Shields
 |Weapon Name|SGO Path|Link to JSON
@@ -1235,6 +1241,8 @@
 |Dexter Automatic Shotgun ZG|HWEAPON097.sgo|[HWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon097.json)|
 |FGZ Hand Gatling|HWEAPON098.sgo|[HWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon098.json)|
 |Hell Flame Revolver|HWEAPON099.sgo|[HWEAPON099.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon099.json)|
+|Dexter Automatic Shotgun ZGXE|EX_A_WEAPON020.sgo|[EX_A_WEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon020.json)|
+|FGZF Hand Gatling|EX_B_WEAPON023.sgo|[EX_B_WEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon023.json)|
 
 ### Cannons
 |Weapon Name|SGO Path|Link to JSON
@@ -1260,6 +1268,7 @@
 |NCSS Cannon Shot|HWEAPON118.sgo|[HWEAPON118.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon118.json)|
 |NC290 Hand Cannon|HWEAPON119.sgo|[HWEAPON119.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon119.json)|
 |35mm Battle Cannon|HWEAPON120.sgo|[HWEAPON120.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon120.json)|
+|38mm Rage Cannon|EX_A_WEAPON021.sgo|[EX_A_WEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon021.json)|
 
 ### Mortars (Fencer)
 |Weapon Name|SGO Path|Link to JSON
@@ -1279,6 +1288,8 @@
 |FH29 Mortar|HWEAPON133.sgo|[HWEAPON133.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon133.json)|
 |YH7 Dispersal Mortar|HWEAPON134.sgo|[HWEAPON134.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon134.json)|
 |FHEZ Super-Heavy Mortar|HWEAPON135.sgo|[HWEAPON135.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon135.json)|
+|FH29RE Mortar|EX_A_WEAPON022.sgo|[EX_A_WEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon022.json)|
+|Super-Heavy Crusher Mortar|EX_B_WEAPON024.sgo|[EX_B_WEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon024.json)|
 
 ### Missile Launchers (Fencer)
 |Weapon Name|SGO Path|Link to JSON
@@ -1307,6 +1318,8 @@
 |Haytal Multi-Missile Launcher WX|HWEAPON157.sgo|[HWEAPON157.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon157.json)|
 |Phoenix WX|HWEAPON158.sgo|[HWEAPON158.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon158.json)|
 |Arcane 6-Barrel Launcher GX|HWEAPON159.sgo|[HWEAPON159.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon159.json)|
+|M3 Blood Storm|EX_A_WEAPON023.sgo|[EX_A_WEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon023.json)|
+|Rapid Hound|EX_B_WEAPON025.sgo|[EX_B_WEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon025.json)|
 
 ### Booster Support Items
 |Weapon Name|SGO Path|Link to JSON
@@ -1327,6 +1340,9 @@
 |Multi-Charger 3-3|HWEAPON173.sgo|[HWEAPON173.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon173.json)|
 |Multi-Charger 3-4|HWEAPON174.sgo|[HWEAPON174.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon174.json)|
 |Multi-Charger 4-3|HWEAPON175.sgo|[HWEAPON175.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon175.json)|
+|Multi-Charger 4-4|EX_A_WEAPON024.sgo|[EX_A_WEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_A_weapon024.json)|
+|Dash Cell G|EX_B_WEAPON026.sgo|[EX_B_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon026.json)|
+|Add Booster G|EX_B_WEAPON027.sgo|[EX_B_WEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon027.json)|
 
 ### Shield Support Items
 |Weapon Name|SGO Path|Link to JSON
@@ -1343,6 +1359,7 @@
 |Deflect Cell AX|HWEAPON185.sgo|[HWEAPON185.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon185.json)|
 |Barricade System X|HWEAPON186.sgo|[HWEAPON186.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon186.json)|
 |Shield Protection Armor Y|HWEAPON187.sgo|[HWEAPON187.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon187.json)|
+|Deflect Cell AXE|EX_A_WEAPON025.sgo|[EX_A_WEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon025.json)|
 
 ### Muzzle Support Items
 |Weapon Name|SGO Path|Link to JSON
@@ -1368,6 +1385,8 @@
 |V3 Leg Exoskeleton|HWEAPON201.sgo|[HWEAPON201.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon201.json)|
 |V3 Arm Exoskeleton|HWEAPON202.sgo|[HWEAPON202.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon202.json)|
 |VZ Exoskeleton|HWEAPON203.sgo|[HWEAPON203.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon203.json)|
+|Gale Exoskeleton|EX_A_WEAPON026.sgo|[EX_A_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex__weapon0.json)|
+|Bombardment Exoskeleton|EX_B_WEAPON028.sgo|[EX_B_WEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex__weapon0.json)|
 
 ## Vehicle Weapons
 |Weapon Name|SGO Path|Link to JSON|
