@@ -525,6 +525,8 @@
 |10-Way Pulse Machine Gun|PWEAPON096.sgo|[PWEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon096.json)|
 |Stardust Cannon F|PWEAPON097.sgo|[PWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon097.json)|
 |Pulse Machine Gun ZDM|PWEAPON098.sgo|[PWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon098.json)|
+|Stardust Fall|EX_A_WEAPON011.sgo|[EX_A_WEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon011.json)|
+|SuperPulse Machine Gun|EX_B_WEAPON013.sgo|[EX_B_WEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon013.json)|
 
 ### Electrical Weapons
 |Weapon Name|SGO Path|Link to JSON|
