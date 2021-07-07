@@ -755,6 +755,7 @@
 |Gigantic Howitzer|EWEAPON013.sgo|[EWEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon013.json)|
 |B9 Mortar|EWEAPON014.sgo|[EWEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon014.json)|
 |Cannon DZ|EWEAPON015.sgo|[EWEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon015.json)|
+|B10 Mortar|EX_A_WEAPON027.sgo|[EX_A_WEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon027.json)|
 
 ### Gunship
 |Weapon Name|SGO Path|Link to JSON
@@ -794,6 +795,7 @@
 |105mm Rapid-fire Cannon Z|EWEAPON048.sgo|[EWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon048.json)|
 |T2 Rocket Cannon|EWEAPON049.sgo|[EWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon049.json)|
 |150mm Cannon ν Lapis|EWEAPON050.sgo|[EWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon050.json)|
+|T2HS Rocket Cannon|EX_B_WEAPON029.sgo|[EX_B_WEAPON029.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon029.json)|
 
 ### Bombers
 |Weapon Name|SGO Path|Link to JSON
@@ -830,6 +832,9 @@
 |Heavy Bomber Vesta DA|EWEAPON080.sgo|[EWEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon080.json)|
 |Combat Bomber KM6 Plan Z4|EWEAPON081.sgo|[EWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon081.json)|
 |Heavy Bomber Phobos Z Plan 4|EWEAPON082.sgo|[EWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon082.json)|
+|Heavy Bomber Phobos J Cluster Bombs|EX_A_WEAPON028.sgo|[EX_A_WEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon028.json)|
+|Combat Bomber KM6 Plan X18|EX_B_WEAPON030.sgo|[EX_B_WEAPON030.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon030.json)|
+|Heavy Bomber Vesta E Plan X2|EX_B_WEAPON031.sgo|[EX_B_WEAPON031.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon031.json)|
 
 ### Missiles
 |Weapon Name|SGO Path|Link to JSON
@@ -850,6 +855,7 @@
 |Lionic UA45|EWEAPON096.sgo|[EWEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon096.json)|
 |N6 AT Cruise Missiles|EWEAPON097.sgo|[EWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon097.json)|
 |Tempest ATS|EWEAPON098.sgo|[EWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon098.json)|
+|Lionic UA45XE|EX_A_WEAPON029.sgo|[EX_A_WEAPON029.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon029.json)|
 
 ### Satellites
 |Weapon Name|SGO Path|Link to JSON
@@ -909,6 +915,7 @@
 |Limpet Splendor ZD|EWEAPON147.sgo|[EWEAPON147.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon147.json)|
 |Limpet Sniper ZD|EWEAPON148.sgo|[EWEAPON148.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon148.json)|
 |Limpet Chain Gun ZD|EWEAPON149.sgo|[EWEAPON149.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon149.json)|
+|Limpet Splendor ZAM|EX_B_WEAPON032.sgo|[EX_B_WEAPON032.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon032.json)|
 
 ### Stationary Weapons
 |Weapon Name|SGO Path|Link to JSON
@@ -935,6 +942,8 @@
 |ZEX Launcher|EWEAPON168.sgo|[EWEAPON168.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon168.json)|
 |ZEXR-GUN|EWEAPON169.sgo|[EWEAPON169.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon169.json)|
 |FZ-GUN MX|EWEAPON170.sgo|[EWEAPON170.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon170.json)|
+|ZEX Rapid Launcher|EX_A_WEAPON030.sgo|[EX_A_WEAPON030.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon030.json)|
+|ZE Blaster|EX_B_WEAPON033.sgo|[EX_B_WEAPON033.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon033.json)|
 
 ### Support Equipment (Air Raider)
 |Weapon Name|SGO Path|Link to JSON
@@ -1004,6 +1013,7 @@
 |Suppress Gun GA|EWEAPON229.sgo|[EWEAPON229.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon229.json)|
 |Suppress Gun MH|EWEAPON230.sgo|[EWEAPON230.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon230.json)|
 |Suppress Gun MH2|EWEAPON231.sgo|[EWEAPON231.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon231.json)|
+|Absolute Bunker DZ|EX_B_WEAPON034.sgo|[EX_B_WEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon034.json)|
 
 ### Powered Exoskeletons
 |Weapon Name|SGO Path|Link to JSON
@@ -1029,6 +1039,8 @@
 |Nix Red Guard|EWEAPON248.sgo|[EWEAPON248.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon248.json)|
 |Nix Grenadier EZ|EWEAPON249.sgo|[EWEAPON249.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon249.json)|
 |Powered Exoskeleton Nix ZC|EWEAPON250.sgo|[EWEAPON250.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon250.json)|
+|Nix Saber|EX_A_WEAPON034.sgo|[EX_A_WEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon034.json)|
+|Nix Assult|EX_B_WEAPON039.sgo|[EX_B_WEAPON039.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon039.json)|
 
 ### Special Vehicles
 |Weapon Name|SGO Path|Link to JSON
@@ -1047,6 +1059,8 @@
 |Gigantic Unloader Barga Type G|EWEAPON262.sgo|[EWEAPON262.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon262.json)|
 |BMX10 Proteus Gamma|EWEAPON263.sgo|[EWEAPON263.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon263.json)|
 |War Barga|EWEAPON264.sgo|[EWEAPON264.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon264.json)|
+|Depth Crawler V|EX_A_WEAPON033.sgo|[EX_A_WEAPON033.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon033.json)|
+|Strike Barga|EX_B_WEAPON038.sgo|[EX_B_WEAPON038.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon038.json)|
 
 ### Helicopters
 |Weapon Name|SGO Path|Link to JSON
@@ -1057,6 +1071,7 @@
 |N9 Eros Vulture D|EWEAPON268.sgo|[EWEAPON268.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon268.json)|
 |N9 Eros Vulture ZA|EWEAPON269.sgo|[EWEAPON269.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon269.json)|
 |N9 Eros Σ|EWEAPON270.sgo|[EWEAPON270.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon270.json)|
+|N9 Eros Vulture Zam|EX_B_WEAPON037.sgo|[EX_B_WEAPON037.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon037.json)|
 
 ### Ground Vehicles
 |Weapon Name|SGO Path|Link to JSON
@@ -1080,6 +1095,8 @@
 |Caliban Support Vehicle S Turbo|EWEAPON286.sgo|[EWEAPON286.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon286.json)|
 |Armored Vehicle Grape RZ|EWEAPON287.sgo|[EWEAPON287.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon287.json)|
 |Naegling Self-Propelled Missile Launcher XEM|EWEAPON288.sgo|[EWEAPON288.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon288.json)|
+|Caliban Support Vehicle SA Turbo|EX_A_WEAPON031.sgo|[EX_A_WEAPON031.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon031.json)|
+|Armored Vehicle Grape SRXE|EX_B_WEAPON035.sgo|[EX_B_WEAPON035.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon035.json)|
 
 ### Tanks
 |Weapon Name|SGO Path|Link to JSON
@@ -1104,6 +1121,8 @@
 |B651 Titan M3|EWEAPON305.sgo|[EWEAPON305.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon305.json)|
 |Blacker A9|EWEAPON306.sgo|[EWEAPON306.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon306.json)|
 |Blacker E9|EWEAPON307.sgo|[EWEAPON307.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon307.json)|
+|Enhanced Titan|EX_A_WEAPON032.sgo|[EX_A_WEAPON032.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon032.json)|
+|Blacker E10|EX_B_WEAPON036.sgo|[EX_B_WEAPON036.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon036.json)|
 
 ## Fencer
 [CC Strikers](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#cc-strikers)   
