@@ -585,6 +585,7 @@
 |Monster GZ|PWEAPON143.sgo|[PWEAPON143.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon143.json)|
 |Closed Laser F|PWEAPON144.sgo|[PWEAPON144.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon144.json)|
 |Raijin α|PWEAPON145.sgo|[PWEAPON145.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon145.json)|
+|Raijin Limit|EX_B_WEAPON016.sgo|[EX_B_WEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon016.json)|
 
 ### Plasma Weapons
 |Weapon Name|SGO Path|Link to JSON|
@@ -627,6 +628,7 @@
 |Blink Ball FZ|PWEAPON181.sgo|[PWEAPON181.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon181.json)|
 |Plasma Burst Cannon 4Z|PWEAPON182.sgo|[PWEAPON182.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon182.json)|
 |Plasmafall F20|PWEAPON183.sgo|[PWEAPON183.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon183.json)|
+|Plasma Cannon Type G|EX_A_WEAPON014.sgo|[EX_A_WEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon014.json)|
 
 ### Homing Weapons
 |Weapon Name|SGO Path|Link to JSON|
@@ -650,6 +652,7 @@
 |Ghost Chaser DA|PWEAPON200.sgo|[PWEAPON200.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon200.json)|
 |Mirage 15WR|PWEAPON201.sgo|[PWEAPON201.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon201.json)|
 |Fenrir 3-Way|PWEAPON202.sgo|[PWEAPON202.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon202.json)|
+|Geist G|EX_A_WEAPON013.sgo|[EX_A_WEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon013.json)|
 
 ### Special
 |Weapon Name|SGO Path|Link to JSON|
@@ -674,6 +677,7 @@
 |Diffuser Air-to-surface Custom D|PWEAPON218.sgo|[PWEAPON218.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon218.json)|
 |Thunder Orb|PWEAPON219.sgo|[PWEAPON219.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon219.json)|
 |Final Days|PWEAPON220.sgo|[PWEAPON220.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon220.json)|
+|Psi Blast Wall|EX_B_WEAPON017.sgo|[EX_B_WEAPON017.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon017.json)|
 
 ### Plasma Cores
 |Weapon Name|SGO Path|Link to JSON|
@@ -712,6 +716,10 @@
 |VM Rush Core|PWEAPON251.sgo|[PWEAPON251.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon251.json)|
 |VM Jet Core|PWEAPON252.sgo|[PWEAPON252.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon252.json)|
 |VZ Plasma Core|PWEAPON253.sgo|[PWEAPON253.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/pweapon253.json)|
+|Loading Core Type G|EX_A_WEAPON015.sgo|[EX_A_WEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon015.json)|
+|VG Rush Core|EX_A_WEAPON016.sgo|[EX_A_WEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon016.json)|
+|Return Core G|EX_B_WEAPON018.sgo|[EX_B_WEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon018.json)|
+|Mighty Core|EX_B_WEAPON019.sgo|[EX_B_WEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon019.json)|
 
 ## Air Raider
 [Artillery](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#artillery)   
