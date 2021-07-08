@@ -991,7 +991,7 @@
 |Zone Protector ZM|EWEAPON211.sgo|[EWEAPON211.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon211.json)|
 
 ### Special (Air Raider)
-|Weapon Name|SGO Path|Link to JSON|
+|Weapon Name|SGO Path|Link to JSON|Notes|
 |---|---|---|---|
 |Electromagnetic Bunker|EWEAPON212.sgo|[EWEAPON212.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon212.json)||
 |Decoy [Green]|EWEAPON213.sgo|[EWEAPON213.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon213.json)||
