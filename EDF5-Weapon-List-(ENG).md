@@ -991,45 +991,45 @@
 |Zone Protector ZM|EWEAPON211.sgo|[EWEAPON211.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon211.json)|
 
 ### Special (Air Raider)
-|Weapon Name|SGO Path|Link to JSON|Notes|
-|---|---|---|---|
-|Electromagnetic Bunker|EWEAPON212.sgo|[EWEAPON212.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon212.json)||
-|Decoy [Green]|EWEAPON213.sgo|[EWEAPON213.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon213.json)||
-|Anti-Aircraft Bunker|EWEAPON214.sgo|[EWEAPON214.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon214.json)||
-|Heavy Bunker|EWEAPON215.sgo|[EWEAPON215.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon215.json)||
-|Decoy [Blue]|EWEAPON216.sgo|[EWEAPON216.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon216.json)||
-|Electromagnetic Bunker M2|EWEAPON217.sgo|[EWEAPON217.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon217.json)||
-|Personal Shelter|EWEAPON218.sgo|[EWEAPON218.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon218.json)||
-|Elerctormagnetic Prison|EWEAPON219.sgo|[EWEAPON219.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon219.json)||
-|Decoy [Yellow]|EWEAPON220.sgo|[EWEAPON220.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon220.json)||
-|Anti-Aircraft Bunker ME|EWEAPON221.sgo|[EWEAPON221.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon221.json)||
-|Electromagnetic Bunker GH|EWEAPON222.sgo|[EWEAPON222.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon222.json)||
-|Borderline|EWEAPON223.sgo|[EWEAPON223.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon223.json)||
-|Decoy [Black]|EWEAPON224.sgo|[EWEAPON224.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon224.json)||
-|Electromagnetic Wall|EWEAPON225.sgo|[EWEAPON225.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon225.json)||
-|Absolute Bunker|EWEAPON226.sgo|[EWEAPON226.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon226.json)||
-|Suppress Gun|EWEAPON227.sgo|[EWEAPON227.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon227.json)||
-|Suppress Gun B2|EWEAPON228.sgo|[EWEAPON228.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon228.json)||
-|Suppress Gun GA|EWEAPON229.sgo|[EWEAPON229.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon229.json)||
-|Suppress Gun MH|EWEAPON230.sgo|[EWEAPON230.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon230.json)||
-|Suppress Gun MH2|EWEAPON231.sgo|[EWEAPON231.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon231.json)||
-|Pure Decoy Launcher (Airi)|NPDECOYLAUNCHER_AIRI.sgo|[NPDECOYLAUNCHER_AIRI.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_airi.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Amane)|NPDECOYLAUNCHER_.sgo|[NPDECOYLAUNCHER_AMANE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_amane.json)||Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Asuka)|NPDECOYLAUNCHER_ASUKA.sgo|[NPDECOYLAUNCHER_ASUKA.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_asuka.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Eru)|NPDECOYLAUNCHER_ERU.sgo|[NPDECOYLAUNCHER_ERU.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_eru.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Haruka)|NPDECOYLAUNCHER_HARUKA.sgo|[NPDECOYLAUNCHER_HARUKA.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_haruka.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Mari)|NPDECOYLAUNCHER_MARI.sgo|[NPDECOYLAUNCHER_MARI.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_mari.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Mian)|NPDECOYLAUNCHER_MIAN.sgo|[NPDECOYLAUNCHER_MIAN.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_mian.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Mio)|NPDECOYLAUNCHER_MIO.sgo|[NPDECOYLAUNCHER_MIO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_mio.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Nao)|NPDECOYLAUNCHER_NAO.sgo|[NPDECOYLAUNCHER_NAO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_nao.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Nonono)|NPDECOYLAUNCHER_NONONO.sgo|[NPDECOYLAUNCHER_NONONO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_nonono.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Palewing)|NPDECOYLAUNCHER_PALEWING.sgo|[NPDECOYLAUNCHER_PALEWING.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_palewing.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Reika)|NPDECOYLAUNCHER_REIKA.sgo|[NPDECOYLAUNCHER_REIKA.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_reika.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Riho)|NPDECOYLAUNCHER_RIHO.sgo|[NPDECOYLAUNCHER_RIHO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_riho.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Rui)|NPDECOYLAUNCHER_RUI.sgo|[NPDECOYLAUNCHER_RUI.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_rui.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Setu)|NPDECOYLAUNCHER_SETU.sgo|[NPDECOYLAUNCHER_SETU.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_setu.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Uketuke)|NPDECOYLAUNCHER_UKETUKE.sgo|[NPDECOYLAUNCHER_UKETUKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_uketuke.json)|Leave this one alone it will crash the game|
-|Pure Decoy Launcher (Yuu)|NPDECOYLAUNCHER_YUU.sgo|[NPDECOYLAUNCHER_YUU.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_yuu.json)|Leave this one alone it will crash the game|
+|Weapon Name|SGO Path|Link to JSON|
+|---|---|---|
+|Electromagnetic Bunker|EWEAPON212.sgo|[EWEAPON212.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon212.json)|
+|Decoy [Green]|EWEAPON213.sgo|[EWEAPON213.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon213.json)|
+|Anti-Aircraft Bunker|EWEAPON214.sgo|[EWEAPON214.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon214.json)|
+|Heavy Bunker|EWEAPON215.sgo|[EWEAPON215.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon215.json)|
+|Decoy [Blue]|EWEAPON216.sgo|[EWEAPON216.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon216.json)|
+|Electromagnetic Bunker M2|EWEAPON217.sgo|[EWEAPON217.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon217.json)|
+|Personal Shelter|EWEAPON218.sgo|[EWEAPON218.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon218.json)|
+|Elerctormagnetic Prison|EWEAPON219.sgo|[EWEAPON219.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon219.json)|
+|Decoy [Yellow]|EWEAPON220.sgo|[EWEAPON220.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon220.json)|
+|Anti-Aircraft Bunker ME|EWEAPON221.sgo|[EWEAPON221.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon221.json)|
+|Electromagnetic Bunker GH|EWEAPON222.sgo|[EWEAPON222.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon222.json)|
+|Borderline|EWEAPON223.sgo|[EWEAPON223.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon223.json)|
+|Decoy [Black]|EWEAPON224.sgo|[EWEAPON224.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon224.json)|
+|Electromagnetic Wall|EWEAPON225.sgo|[EWEAPON225.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon225.json)|
+|Absolute Bunker|EWEAPON226.sgo|[EWEAPON226.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon226.json)|
+|Suppress Gun|EWEAPON227.sgo|[EWEAPON227.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon227.json)|
+|Suppress Gun B2|EWEAPON228.sgo|[EWEAPON228.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon228.json)|
+|Suppress Gun GA|EWEAPON229.sgo|[EWEAPON229.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon229.json)|
+|Suppress Gun MH|EWEAPON230.sgo|[EWEAPON230.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon230.json)|
+|Suppress Gun MH2|EWEAPON231.sgo|[EWEAPON231.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/eweapon231.json)|
+|Pure Decoy Launcher (Airi)|NPDECOYLAUNCHER_AIRI.sgo|[NPDECOYLAUNCHER_AIRI.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_airi.json)|
+|Pure Decoy Launcher (Amane)|NPDECOYLAUNCHER_.sgo|[NPDECOYLAUNCHER_AMANE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_amane.json)|
+|Pure Decoy Launcher (Asuka)|NPDECOYLAUNCHER_ASUKA.sgo|[NPDECOYLAUNCHER_ASUKA.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_asuka.json)|
+|Pure Decoy Launcher (Eru)|NPDECOYLAUNCHER_ERU.sgo|[NPDECOYLAUNCHER_ERU.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_eru.json)|
+|Pure Decoy Launcher (Haruka)|NPDECOYLAUNCHER_HARUKA.sgo|[NPDECOYLAUNCHER_HARUKA.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_haruka.json)|
+|Pure Decoy Launcher (Mari)|NPDECOYLAUNCHER_MARI.sgo|[NPDECOYLAUNCHER_MARI.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_mari.json)|
+|Pure Decoy Launcher (Mian)|NPDECOYLAUNCHER_MIAN.sgo|[NPDECOYLAUNCHER_MIAN.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_mian.json)|
+|Pure Decoy Launcher (Mio)|NPDECOYLAUNCHER_MIO.sgo|[NPDECOYLAUNCHER_MIO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_mio.json)|
+|Pure Decoy Launcher (Nao)|NPDECOYLAUNCHER_NAO.sgo|[NPDECOYLAUNCHER_NAO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_nao.json)|
+|Pure Decoy Launcher (Nonono)|NPDECOYLAUNCHER_NONONO.sgo|[NPDECOYLAUNCHER_NONONO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_nonono.json)|
+|Pure Decoy Launcher (Palewing)|NPDECOYLAUNCHER_PALEWING.sgo|[NPDECOYLAUNCHER_PALEWING.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_palewing.json)|
+|Pure Decoy Launcher (Reika)|NPDECOYLAUNCHER_REIKA.sgo|[NPDECOYLAUNCHER_REIKA.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_reika.json)|
+|Pure Decoy Launcher (Riho)|NPDECOYLAUNCHER_RIHO.sgo|[NPDECOYLAUNCHER_RIHO.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_riho.json)|
+|Pure Decoy Launcher (Rui)|NPDECOYLAUNCHER_RUI.sgo|[NPDECOYLAUNCHER_RUI.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_rui.json)|
+|Pure Decoy Launcher (Setu)|NPDECOYLAUNCHER_SETU.sgo|[NPDECOYLAUNCHER_SETU.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_setu.json)|
+|Pure Decoy Launcher (Uketuke)|NPDECOYLAUNCHER_UKETUKE.sgo|[NPDECOYLAUNCHER_UKETUKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_uketuke.json)|
+|Pure Decoy Launcher (Yuu)|NPDECOYLAUNCHER_YUU.sgo|[NPDECOYLAUNCHER_YUU.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/npdecoylauncher_yuu.json)|
 |Absolute Bunker DZ|EX_B_WEAPON034.sgo|[EX_B_WEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon034.json)|||
 
 ### Powered Exoskeletons
