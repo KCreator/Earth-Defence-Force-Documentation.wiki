@@ -1332,6 +1332,7 @@
 |---|---|---|
 |Phoenix 1|HWEAPON136.sgo|[HWEAPON136.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon136.json)|
 |Arm Hound|HWEAPON137.sgo|[HWEAPON137.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon137.json)|
+|Bloodstorm|HCLUSTERMISSILE01.sgo|[HCLUSTERMISSILE01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hclustermissile01.json)|
 |Leviathan|HWEAPON138.sgo|[HWEAPON138.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon138.json)|
 |Haytal Multi-Missile Launcher|HWEAPON139.sgo|[HWEAPON139.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon139.json)|
 |Arcane 6-Barrel Launcher|HWEAPON140.sgo|[HWEAPON140.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon140.json)|
