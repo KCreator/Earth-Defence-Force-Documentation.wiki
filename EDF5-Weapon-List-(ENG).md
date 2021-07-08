@@ -1377,7 +1377,7 @@
 |Multi-Charger 3-3|HWEAPON173.sgo|[HWEAPON173.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon173.json)|
 |Multi-Charger 3-4|HWEAPON174.sgo|[HWEAPON174.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon174.json)|
 |Multi-Charger 4-3|HWEAPON175.sgo|[HWEAPON175.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon175.json)|
-|Multi-Charger 4-4|EX_A_WEAPON024.sgo|[EX_A_WEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_A_weapon024.json)|
+|Multi-Charger 4-4|EX_A_WEAPON024.sgo|[EX_A_WEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon024.json)|
 |Dash Cell G|EX_B_WEAPON026.sgo|[EX_B_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon026.json)|
 |Add Booster G|EX_B_WEAPON027.sgo|[EX_B_WEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon027.json)|
 
