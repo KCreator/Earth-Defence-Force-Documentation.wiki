@@ -62,7 +62,7 @@ Size:
 |int|Delay between bullets|Delay in frames between each fired sub projectile|
 |string|AmmoClass|Defines class of sub projectile to use.|
 |float|AmmoSpeed|Speed of emitted sub projectiles|
-|float|Unknown|Unknown|
+|float|AmmoGravity|How quickly the rounds fall|
 |float|Subprojectile Scale|Size of the emitted projectile.|
 |float|Unknown|Unknown|
 |float|Subprojectile Explosive Radius|Radius ( In meters ) that the emitted projectile will explode.|
