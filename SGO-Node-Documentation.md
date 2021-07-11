@@ -8,7 +8,8 @@ Documentation of various SGO nodes.
 [Special Types](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Special-Types)   
 [Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
 [customparameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#CustomParameter)   
-[WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)
+[WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)                                           
+[bike_control](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bike_control)
 
 # Special Types
 ### Sound Parameters
@@ -511,6 +512,23 @@ TODO: Document everything
 |resource|Resources used by weapon. Not 100% needed by observation|
 |use_underground|Weapon can be used underground?|
 |xgs_scene_object_class|Classname of weapon.|
+
+# bike_control
+### Controls bike physics and
+Size: 10
+
+|Type|Description|Behavour|
+|---|---|---|
+|Float|Tilt/Steering resistance?|When set to 1 it becomes impossible to fall off, when set to 0 you cannot steer.|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
+|Float|unknown|unknown|
 
 ## zonbi711 note
 ### メモ書き
