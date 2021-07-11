@@ -514,17 +514,16 @@ TODO: Document everything
 |xgs_scene_object_class|Classname of weapon.|
 
 # bike_control
-### Controls bike physics and
 Size: 10
 
 |Type|Description|Behavour|
 |---|---|---|
-|Float|Tilt/Steering resistance?|When set to 1 it becomes impossible to fall off, when set to 0 you cannot steer.|
+|Float|Tilt/Steering resistance?|When set to 1 it becomes impossible to fall off, when set to 0 you cannot steer|
+|Float|Maximum Steering Speed|At 0 cannot steer, at 1 steers extremely slowly|
 |Float|unknown|unknown|
 |Float|unknown|unknown|
-|Float|unknown|unknown|
-|Float|unknown|unknown|
-|Float|unknown|unknown|
+|Float|Steering animation speed|higher number = faster turning initiation|
+|Float|Roll speed again?|unknown|
 |Float|unknown|unknown|
 |Float|unknown|unknown|
 |Float|unknown|unknown|
