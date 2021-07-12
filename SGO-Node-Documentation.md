@@ -59,18 +59,18 @@ Size:
 |---|---|---|
 |struct|Unknown|Unknown|
 |struct|Unknown|Unknown|
-|Int|Num Subprojectiles|Number of emitted sub projectiles|
-|int|Delay between bullets|Delay in frames between each fired sub projectile|
-|string|AmmoClass|Defines class of sub projectile to use.|
-|float|AmmoSpeed|Speed of emitted sub projectiles|
-|float|AmmoGravity|How quickly the rounds fall|
+|Int|Num Subprojectiles|Number of emitted projectiles|
+|int|Delay between bullets|Delay in frames between each emitted projectile|
+|string|AmmoClass|Defines class of projectile to emit.|
+|float|AmmoSpeed|Speed of emitted projectile|
+|float|AmmoGravity|Controls how quickly the emitted projectile will fall.|
 |float|Subprojectile Scale|Size of the emitted projectile.|
 |float|Unknown|Unknown|
-|float|Subprojectile Explosive Radius|Radius ( In meters ) that the emitted projectile will explode.|
-|int|Subprojectile Lifetime|Life, in frames, of the emitted Subprojectile.|
+|float|Subprojectile Explosive Radius|Radius ( In meters ) of the emitted projectile explosion.|
+|int|Subprojectile Lifetime|Life, in frames, of the emitted projectile.|
 |int|Unknown|Unknown|
-|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the sub projectile emitted |
-|Struct|Ammo_Customparameter|Ammo_Customparameter|
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|SubProjectile Colour| The colour of the projectile emitted |
+|Struct|Ammo_Customparameter|Ammo_Customparameter of the emitted projectile|
 |String?|Projectile model?|Can also be an int with a value of 0|
 |Int|Unknown|Unknown|
 |Int|Unknown|Unknown|
@@ -172,7 +172,7 @@ Size:
 |Float|Unknown|Unknown|
 |Int|PrimerDelay|Time the bomb will wait before priming?|
 |Int|Unknown|Unknown|
-|Vector3|LEDPosition|Position of glow effect|
+|[Vector3](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#vector-3)|LEDPosition|Position of glow effect|
 |Int|ExplosionType|Type of explosion to use. Options: Explosion/Flechettes/Flare(?)|
 |struct|Splendor Parameters|Parameters for splendor type explosion|
 |struct|Size 4, Unknown|Unknown|
@@ -358,7 +358,7 @@ Size: 2
 |Type|Name|Description|
 |---|---|---|
 |int|Buff type| 0: Health, 1: Wing Diver Energy (still possible in 5), 2: Defense, 3: Power|
-|Vector 3|Buff Stream Offset|Relative to model origin|
+|[Vector3](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#vector-3)|Buff Stream Offset|Relative to model origin|
 
 ## TargetMarkerBullet01
 Size: 3
