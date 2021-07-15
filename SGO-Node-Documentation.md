@@ -519,8 +519,8 @@ Size: 10
 |Type|Description|Behavour|
 |---|---|---|
 |Float|Tilt/Steering resistance?|When set to 1 it becomes impossible to fall off, when set to 0 you cannot steer|
-|Float|Maximum Steering Speed|At 0 cannot steer, at 1 steers extremely slowly|
-|Float|unknown|unknown|
+|Float|Maximum Steering Angle|At 0 cannot steer, 70 default|
+|Float|Driving steering pushback|When set to a negative value of 15 inverts steering direction while driving, otherwise makes steering more/less difficult|
 |Float|unknown|unknown|
 |Float|Steering animation speed|higher number = faster turning initiation|
 |Float|Roll speed again?|unknown|
