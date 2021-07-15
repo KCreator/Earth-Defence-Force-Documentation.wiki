@@ -1422,8 +1422,8 @@
 |V3 Leg Exoskeleton|HWEAPON201.sgo|[HWEAPON201.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon201.json)|
 |V3 Arm Exoskeleton|HWEAPON202.sgo|[HWEAPON202.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon202.json)|
 |VZ Exoskeleton|HWEAPON203.sgo|[HWEAPON203.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/hweapon203.json)|
-|Gale Exoskeleton|EX_A_WEAPON026.sgo|[EX_A_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex__weapon0.json)|
-|Bombardment Exoskeleton|EX_B_WEAPON028.sgo|[EX_B_WEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex__weapon0.json)|
+|Gale Exoskeleton|EX_A_WEAPON026.sgo|[EX_A_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon026.json)|
+|Bombardment Exoskeleton|EX_B_WEAPON028.sgo|[EX_B_WEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon028.json)|
 
 ## Vehicle Weapons
 |Weapon Name|SGO Path|Link to JSON|
