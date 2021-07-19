@@ -4,5 +4,4 @@ Here is a list of known tools available:
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series tools of EDF's, compile/decompile BVM Scripts using assembly-style syntax, parse/build RMPA formats, or parse AWE etc.
 * [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A tool for importing MDB models into Blender.
 * [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF 5 that supports a variety of functions.
-Workhorse tool of mass encoding/decoding
 * [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption that supports a few functions from the tools above.
