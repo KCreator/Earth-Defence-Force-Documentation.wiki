@@ -1,13 +1,146 @@
-### Header:   
-`0x00: 'M' 'D' 'B' 0x30`   
-`0x04: 0x14 0x0 0x0 0x0`   
-`0x08: Possibly size of name table (*4)?`   
-`0x0c: Possibly offset to same kind of name table?`   
-`0x10: Unknown, possibly some kind of count or size?`   
-`0x14: Seems to offset to end of possible name table.`   
-`0x1c: Offset to some data?`   
-`0x24: Offset to some data?`   
-`0x2c: Offset to some data?`   
+All offsets are relative to the beginning of their table entries.  
+Since the header is always at the beginning of the file, the offsets there are also absolute file offsets.  
 
-### Name table (Seems to always start at 0x30), each entry seems to be 4 bytes:
-`0x0: Offset to name.   `
+**Header:**
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Always 'MDB0' |
+| 0x04 | 4 | Always 0x14 (Version?) |
+| 0x08 | 4 | Name table count |
+| 0x0C | 4 | Name table offset (Always 0x30) |
+| 0x10 | 4 | Bone count |
+| 0x14 | 4 | Bone offset |
+| 0x18 | 4 | Object count |
+| 0x1C | 4 | Object offset |
+| 0x20 | 4 | Material count |
+| 0x24 | 4 | Material offset |
+| 0x28 | 4 | Texture count |
+| 0x2C | 4 | Texture offset |
+
+
+**Name table:**
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | String offset (Offset, UTF-16) |
+
+
+**Bone table:** 192 (0xC0) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Bone index (Also name table index?) |
+| 0x04 | 4 | Bone parent (-1 for no parent) |
+| 0x08 | 4 | Unknown |
+| 0x0C | 4 | Unknown |
+| 0x10 | 4 | Bone index? (Same as above index, unused?) |
+| 0x14 | 4 | Unknown |
+| 0x18 | 1 | Unknown |
+| 0x19 | 1 | Unknown |
+| 0x1A | 1 | Unknown bool (value == 1) |
+| 0x1B | 1 | Always zero (Unused?) |
+| 0x1C | 4 | Always zero (Unused?) |
+| 0x20 | 4 | Unknown (Likely floats) |
+| ... | ... | ... |
+| 0xBC | 4 | Unknown (Likely floats) |
+
+
+**Texture table:** 16 (0x10) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x0 | 4 | Texture index |
+| 0x4 | 4 | Texture name (Offset, UTF-16) |
+| 0x8 | 4 | Texture filename (Offset, UTF-16) |
+| 0xC | 4 | Always zero |
+
+
+**Material table:** 32 (0x20) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 2 | Index |
+| 0x02 | 1 | Unknown |
+| 0x03 | 1 | Unknown |
+| 0x04 | 4 | Material name (Name table index) |
+| 0x08 | 4 | Sound name? (Offset, UTF-16) |
+| 0x0C | 4 | Material ST1 offset |
+| 0x10 | 4 | Material ST1 count |
+| 0x14 | 4 | Material textures offset |
+| 0x18 | 4 | Material textures count |
+| 0x1C | 4 | Unknown (Usually 3) |
+
+
+**Material SubTable 1:** 32 (0x20) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Unknown float (R?) |
+| 0x04 | 4 | Unknown float (G?) |
+| 0x08 | 4 | Unknown float (B?) |
+| 0x0C | 4 | Unknown float (A?) |
+| 0x10 | 4 | Always zero |
+| 0x14 | 4 | Always zero |
+| 0x18 | 4 | String (Offset, ASCII) |
+| 0x1C | 4 | Unknown |
+
+
+**Material Textures:** 28 (0x1C) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Texture (Texture index) |
+| 0x04 | 4 | Type (Offset, ASCII) |
+| 0x08 | 4 | Unknown (Usually zero) |
+| 0x0C | 4 | Always zero |
+| 0x10 | 4 | Always zero |
+| 0x14 | 4 | Always zero |
+| 0x18 | 4 | Unknown (Usually zero) |
+
+
+**Object table:** 16 (0x10) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Object index |
+| 0x04 | 4 | Name (Name table index) |
+| 0x08 | 4 | Mesh count |
+| 0x0C | 4 | Mesh info (Offset) |
+
+
+**Mesh info:** 40 (0x28) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Unknown |
+| 0x04 | 4 | Material |
+| 0x08 | 4 | Always zero |
+| 0x0C | 4 | Vertex layout info (Offset) |
+| 0x10 | 2 | Size of vertices |
+| 0x12 | 2 | Layout count |
+| 0x14 | 4 | Number of vertices |
+| 0x18 | 4 | Mesh index |
+| 0x1C | 4 | Vertex data (Offset) |
+| 0x20 | 4 | Number of indices |
+| 0x24 | 4 | Indice data (Offset) |
+
+
+**Vertex layout info:** 16 (0x10) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Type |
+| 0x04 | 4 | Offset in vertex data |
+| 0x08 | 4 | Channel (Indicates texcoord0 vs texcoord1) |
+| 0x0C | 4 | Name (Offset, ASCII) |
+
+
+**Vertex types:**
+| Type | Description |
+|-|-|
+| 1 | float4 (16 bytes) |
+| 4 | float3 (12 bytes) |
+| 7 | half4 (8 bytes) |
+| 12 | float2 (8 bytes) |
+| 21 | ubyte4 (4 bytes) |
+
+
+**Indice data:** 2 (0x2) bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 2 | Vertex index |
+
+
+**Vertex data:** Variable length  
+Format of data depends on the vertex layout info
