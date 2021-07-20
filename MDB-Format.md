@@ -1,7 +1,7 @@
 All offsets are relative to the beginning of their table entries.  
 Since the header is always at the beginning of the file, the offsets there are also absolute file offsets.  
 
-**Header:**
+**Header:** 48 (0x30) bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Always 'MDB0' |
@@ -136,7 +136,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 21 | ubyte4 (4 bytes) |
 
 
-**Indice data:** 2 (0x2) bytes
+**Indice data:** 2 bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 2 | Vertex index |
