@@ -110,7 +110,7 @@ Size: 4
 Size: 6   
 |Type|Description|Behavour|
 |---|---|---|
-|Float| ? | ? |
+|Float|Body Turning Speed| ? |
 |Float|Acceleration| ? |
 |Float| ? | ? |
 |Float| ? | ? |
