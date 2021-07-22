@@ -8,7 +8,8 @@ Documentation of various SGO nodes.
 [Special Types](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Special-Types)   
 [Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
 [customparameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#CustomParameter)   
-[WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)                                           
+[WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)                           
+[Equipment-Effects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Equipment-Effects)                
 [bike_control](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bike_control)
 
 # Special Types
@@ -512,6 +513,34 @@ TODO: Document everything
 |resource|Resources used by weapon. Not 100% needed by observation|
 |use_underground|Weapon can be used underground?|
 |xgs_scene_object_class|Classname of weapon.|
+
+# Equipment-Effects
+Size: 10
+
+|Number|Type|Behavour|
+|---|---|---|
+|0|float|Ally Amount (Healing Boxes Obtained)|
+|1|float|Item Acquisition Range|
+|2|Unknown|Unknown|
+|3|Unknown|Unknown|
+|4|Unknown|Unknown|
+|5|Unknown|Unknown|
+|6|Unknown|Unknown|
+|7|Unknown|Unknown|
+|8|Unknown|Unknown|
+|9|Unknown|Unknown|
+|10|Unknown|Unknown|
+|11|Unknown|Unknown|
+|12|Unknown|Unknown|
+|13|float|Lock-On Speed|
+|14|int|Knocked Down by Blast Wave|
+|15|float|Modifys Walking Speed|
+|16|float|Lock-On Range|
+|100|float|Modifys Dash Speed|
+|101|float|Modifys Turning Speed When Dashing|
+|102|float|Modifys Dash Acceleration Speed|
+|103|int|Prop Destruction|
+|104|float|Speed Reduction (Being hit)|
 
 # bike_control
 Size: 10
