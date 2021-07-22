@@ -106,6 +106,17 @@ Size: 4
 |Float|Turning Speed|leg turning speed left/right turn speed (100 for full body turning)|
 |Float|Twist Speed(Turning Acceleration?)|torso twist speed|
 
+***tanks***  
+Size: 6   
+|Type|Description|Behavour|
+|---|---|---|
+|Float| ? | ? |
+|Float|Acceleration| ? |
+|Float| ? | ? |
+|Float| ? | ? |
+|Float| ? | ? |
+|Float| ? | ? |
+
 ***Jumping***  
 Size: 6   
 |Type|Description|Behavour|
