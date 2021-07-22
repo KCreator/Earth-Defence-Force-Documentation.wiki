@@ -410,21 +410,21 @@ Used by weapons to describe certain parameters:
 ## Accessory Paramaters
 Each parameter is a small structure added to the customparameter structure, with an integer "id":   
 
-|ID|Description/Behavour|
-|---|---|
-|0|Amount healed bonus, used by relief assistance equiptment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
-|1|Pickup circle modifier. 100% is assumed, supplied values multiply this value and when applied the circle becomes always active|
-|2|Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
-|12|Enables multi-lock for lock on weapons, should have a value of 1 to enable|
-|13|Lock on speed multiplier.|
-|14|Blast wave knockdown immunity.|
-|15|Walk/run speed modifier.|
-|16|Lock on range modifier.|
-|100|Dash speed (Ranger) modifier.|
-|101|"Swirl Speed" modifier.|
-|102|Dash accelleration modifier.|
-|103|Speed Reduction During Dash (being hit) (a value of 1 seems to give you the 'best' protection, being 0% in the GUI)|
-|104|Obstacle Destruction during dash setting.|
+|ID|Type|Description/Behavour|
+|---|---|---|
+|0|float|Amount healed bonus, used by relief assistance equiptment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
+|1|float|Pickup circle modifier. 100% is assumed, supplied values multiply this value and when applied the circle becomes always active|
+|2||Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
+|12||Enables multi-lock for lock on weapons, should have a value of 1 to enable|
+|13|float|Lock on speed multiplier.|
+|14|int|Blast wave knockdown immunity.|
+|15|float|Walk/run speed modifier.|
+|16|float|Lock on range modifier.|
+|100|float|Dash speed (Ranger) modifier.|
+|101|float|"Swirl Speed" modifier.|
+|102|float|Dash accelleration modifier.|
+|103|int|Speed Reduction During Dash (being hit) (a value of 1 seems to give you the 'best' protection, being 0% in the GUI)|
+|104|float|Obstacle Destruction during dash setting.|
 
 # WeaponList node
 Used by weaponlist.sgo   
@@ -513,34 +513,6 @@ TODO: Document everything
 |resource|Resources used by weapon. Not 100% needed by observation|
 |use_underground|Weapon can be used underground?|
 |xgs_scene_object_class|Classname of weapon.|
-
-# Equipment-Effects
-Size: 10
-
-|Number|Type|Behavour|
-|---|---|---|
-|0|float|Ally Amount (Healing Boxes Obtained)|
-|1|float|Item Acquisition Range|
-|2|Unknown|Unknown|
-|3|Unknown|Unknown|
-|4|Unknown|Unknown|
-|5|Unknown|Unknown|
-|6|Unknown|Unknown|
-|7|Unknown|Unknown|
-|8|Unknown|Unknown|
-|9|Unknown|Unknown|
-|10|Unknown|Unknown|
-|11|Unknown|Unknown|
-|12|Unknown|Unknown|
-|13|float|Lock-On Speed|
-|14|int|Knocked Down by Blast Wave|
-|15|float|Modifys Walking Speed|
-|16|float|Lock-On Range|
-|100|float|Modifys Dash Speed|
-|101|float|Modifys Turning Speed When Dashing|
-|102|float|Modifys Dash Acceleration Speed|
-|103|int|Prop Destruction|
-|104|float|Speed Reduction (Being hit)|
 
 # bike_control
 Size: 10
