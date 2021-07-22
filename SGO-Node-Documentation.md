@@ -412,19 +412,36 @@ Each parameter is a small structure added to the customparameter structure, with
 
 |ID|Type|Description/Behavour|
 |---|---|---|
-|0|float|Amount healed bonus, used by relief assistance equiptment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
+|0|float|Amount healed bonus, used by relief assistance equipment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
 |1|float|Pickup circle modifier. 100% is assumed, supplied values multiply this value and when applied the circle becomes always active|
-|2||Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
-|12||Enables multi-lock for lock on weapons, should have a value of 1 to enable|
+|2|float|Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
+|3|float|Sheild Durability Multiplyer|
+|4| ? | ? |
+|5|float|Sheild consumption modifier|
+|6|float|Damage Reduction Rate, 100 for no damage to be applied to the player|
+|7|float|Knockback Reduction Rate modifier|
+|8| ? | ? |
+|9|float|Recoil Reduction, float value of 0.00 gives the best result of 0%||
+|10|float|Equipment Weight impact on speed, acceleration(confirmation?)|
+|11|float|Equipment Weight impact on rotation speed, float value of 0.00 gives the best result of 0%|
+|12|int|Enables multi-lock for lock on weapons, should have a value of 1 to enable|
 |13|float|Lock on speed multiplier.|
 |14|int|Blast wave knockdown immunity.|
 |15|float|Walk/run speed modifier.|
 |16|float|Lock on range modifier.|
+|17|float|Shield Defense Angle, a value of 1 seems to give you the 'best' protection,|
 |100|float|Dash speed (Ranger) modifier.|
 |101|float|"Swirl Speed" modifier.|
-|102|float|Dash accelleration modifier.|
+|102|float|Dash acceleration modifier.|
 |103|int|Speed Reduction During Dash (being hit) (a value of 1 seems to give you the 'best' protection, being 0% in the GUI)|
 |104|float|Obstacle Destruction during dash setting.|
+|300|int|Consecutive Dashes|
+|301|int|Dash interval, |
+|302|int|Consecutive Boosts|
+|303| ? | ? |
+|304| ? | ? |
+|305|float|Horizontal Boost speed|
+|500|float|Walk speed modifier. FOR FENCER|
 
 # WeaponList node
 Used by weaponlist.sgo   
