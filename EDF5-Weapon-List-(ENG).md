@@ -719,7 +719,7 @@
 |Loading Core Type G|EX_A_WEAPON015.sgo|[EX_A_WEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon015.json)|
 |VG Rush Core|EX_A_WEAPON016.sgo|[EX_A_WEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon016.json)|
 |Return Core G|EX_B_WEAPON018.sgo|[EX_B_WEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon018.json)|
-|Mighty Core|EX_B_WEAPON019.sgo|[EX_B_WEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_a_weapon019.json)|
+|Mighty Core|EX_B_WEAPON019.sgo|[EX_B_WEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ex_b_weapon019.json)|
 
 ## Air Raider
 [Artillery](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#artillery)   
