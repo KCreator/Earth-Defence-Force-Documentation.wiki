@@ -8,6 +8,6 @@ This is a portal page for various lists
 [5 Missions](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Mission-List)   
 [Object Classes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Object-Classes)   
 [4.1 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table) 
-[4.1 Weapon List](https://github.com/KCreator/Earth-Defense-Force-Documentation/wiki/EDF4.1-Weapons-List)
+[4.1 Weapon List](https://github.com/KCreator/Earth-Defense-Force-Documentation/wiki/EDF4.1-Weapons-List)       
 [5 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
 [5 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG))
