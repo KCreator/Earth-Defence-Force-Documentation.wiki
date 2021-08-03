@@ -11,8 +11,8 @@
 ### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/2/)
 
 ### Discord links to smaller mods so I can keep them organized somewhere
-[Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/853784195926589460/EDF5_DLC_Music_Changes.zip)   
-"Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." Only compatible with online if everyone has the mod installed. Delete DLC1_MISSIONLIST.ONLINE.LIST.SGO and DLC2_MISSIONLIST.ONLINE.LIST.SGO to disable the online edits.
+[Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/858615240819212318/edf5_dlc_missions_music_edits.zip)   
+"Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." "Won't change the missions in multiplayer, that'll still use the unedited missions so that it doesn't hang up on the loading screen forever (unless the x at the start of the xDLC1_MISSIONLIST.ONLINE.LIST and xDLC2_MISSIONLIST.ONLINE.LIST files in the Mission folder are removed, but in that case every player in the lobby will need the mod for it to work)."
 
 [Kemui52's Heal as All Classes for 4.1](https://cdn.discordapp.com/attachments/599213952865665044/872220309263089684/41HealAllClasses.zip)   
 Allows all classes to heal AI squadmates in 4.1. Updated to be compatible with the mod loader.
