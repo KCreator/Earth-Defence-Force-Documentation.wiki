@@ -14,8 +14,11 @@
 [Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/853784195926589460/EDF5_DLC_Music_Changes.zip)   
 "Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." Only compatible with online if everyone has the mod installed. Delete DLC1_MISSIONLIST.ONLINE.LIST.SGO and DLC2_MISSIONLIST.ONLINE.LIST.SGO to disable the online edits.
 
-[Kemui52's Heal as All Classes for 4.1](https://cdn.discordapp.com/attachments/599213952865665044/840265384560558090/HealAllClasses.zip)   
-Uses an xDelta patch for the EXE to use a config that lets all classes heal AI squadmates in 4.1.
+[Kemui52's Heal as All Classes for 4.1](https://cdn.discordapp.com/attachments/599213952865665044/872220309263089684/41HealAllClasses.zip)   
+Allows all classes to heal AI squadmates in 4.1. Updated to be compatible with the mod loader.
+
+[Kemui52's Comic Sans Font in 4.1](https://cdn.discordapp.com/attachments/599213952865665044/872220318784159755/41ComicSansMod.zip)   
+Replaces the primary font of 4.1 to be Comic Sans bold. Uses the mod loader. Place the Mods and ComicSansFont folders alongside the EXE.
 
 [Kemui52's Playable Monsters Mini-Pack for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/830181630253596743) (Discord message link because lol, no readme)  
 A redo of Kittopia's playable monsters mod so that it only uses the default four class slots and is compatible with the mod loader.
