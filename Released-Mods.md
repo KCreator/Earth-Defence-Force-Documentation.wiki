@@ -18,7 +18,7 @@
 Allows all classes to heal AI squadmates in 4.1. Updated to be compatible with the mod loader.
 
 [Kemui52's Comic Sans Font in 4.1](https://cdn.discordapp.com/attachments/599213952865665044/872220318784159755/41ComicSansMod.zip)   
-Replaces the primary font of 4.1 to be Comic Sans bold. Uses the mod loader. Place the Mods and ComicSansFont folders alongside the EXE.
+Replaces the primary font of 4.1 to be Comic Sans bold. Uses the mod loader, place the Mods and ComicSansFont folders alongside the EXE. Does not render Japanese or full-width alphanumeric glyphs.
 
 [Kemui52's Playable Monsters Mini-Pack for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/830181630253596743) (Discord message link because lol, no readme)  
 A redo of Kittopia's playable monsters mod so that it only uses the default four class slots and is compatible with the mod loader.
