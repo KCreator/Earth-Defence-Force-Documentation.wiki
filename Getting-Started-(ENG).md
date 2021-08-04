@@ -51,26 +51,26 @@ If your game crashes please don't be afraid to ask for help on the [**EDF Discor
 _Refer to weapon modification for setup_
 
 ### Step 1
-Download [Eternity Audio Tool](https://animegamemods.net/thread/618/)
+Download [Eternity Audio Tool](https://animegamemods.net/thread/618/)              
 Extract it, and create an empty folder somewhere on your PC with the sound files you wish to replace EDF's sounds with.
 
 ### Step 2
-Navigate to `./Earth Defense Force 5/SOUND/PC/`
-then open your desired `ACB` file inside **E.A.T.** with the "external AWB" option.
-_some experimentation will be needed, do ask for help on the EDF discord._
+Navigate to `./Earth Defense Force 5/SOUND/PC/`                 
+then open your desired `ACB` file inside **E.A.T.** with the "external AWB" option.               
+_some experimentation will be needed, do ask for help on the EDF discord._                 
 
 ### Step 3
-List trough the sounds till you find the one you wish to replace.
-[(Refer to BlueAmulet's list)](https://discord.com/channels/207292314064781312/599213952865665044/871896031346982982)
-Select it, and click "Replace".
+List trough the sounds till you find the one you wish to replace.                      
+[(Refer to BlueAmulet's list)](https://discord.com/channels/207292314064781312/599213952865665044/871896031346982982)                    
+Select it, and click "Replace".                   
 
-Find the folder in which your soundfiles are stored, 
-and rename them to the `TRACKID` of the sound you're replacing.
-Then select the folder and open.
+Find the folder in which your soundfiles are stored,                 
+and rename them to the `TRACKID` of the sound you're replacing.                      
+Then select the folder and open.                   
 
 ### Step 4
-Save the file, and you are done!
-Enjoy your new abomination/meme mod/quality soundtrack/rock music/sound replacement!
+Save the file, and you are done!               
+Enjoy your new abomination/meme mod/quality soundtrack/rock music/sound replacement!            
 
 # Old Method
 ## Before starting
