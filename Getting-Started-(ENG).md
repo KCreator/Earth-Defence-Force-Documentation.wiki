@@ -1,6 +1,7 @@
-NOTE:Mapping documentation needed.                                                                                       
-NOTE:More detailing about weapon modification needed.                                                                
-NOTE:Readability fix needed.                    
+NOTE:Mapping documentation needed.                          
+NOTE:Texturing documentation needed. Video planned.                                                                                     
+NOTE:More detailing about weapon modification needed. Video planned.                                                                             
+NOTE:Readability fix needed.                     
 NOTE:_Definitely_ should move the modding guides to a seperate page later.
 
 [Basic Setup (New Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)                                       
@@ -22,11 +23,12 @@ For modifying weapons you will need [Zeddidragon's SGOTT](https://github.com/zed
 Download the newest release and unpack it anywhere. Preferably outside EDF's folder.
 ![](https://imgur.com/a/PUOzevx)
 
+### CPK Unpacking
 If you are only planning on creating new weapons for EDF all you will need is the **.json** files included with SGOTT source.
 
 If you want to get all of EDF's files you will need a **.CPK** extractor like [YACpkTool](https://github.com/Brolijah/YACpkTool).                         
 Unpack it outside of EDF's directory and drag a copy of **Root.CPK** into **YACpkTool.exe**.
-
+### Find your file
 Find the weapon you want to modify inside 
 `./sgott-master/data/5/weapons`
 ([Refer to the **weapon's list**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)))
