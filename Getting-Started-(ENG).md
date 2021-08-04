@@ -3,6 +3,12 @@ NOTE:More detailing about weapon modification needed.
 NOTE:Readability fix needed.                    
 NOTE:_Definitely_ should move the modding guides to a seperate page later.
 
+[Basic Setup (New Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)
+[Weapon Modification](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#weapon-modification)
+[EATing sounds](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#sound-modification)
+
+[Basic setup (Old Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#old-method)
+
 # New Method
 ## Basic setup
 Install [BlueAmulet's EDF5 ModLoader](https://github.com/BlueAmulet/EDF5ModLoader) by unpacking it inside EDF5's main game folder and create a "Mods" folder inside EDF5's main folder.
