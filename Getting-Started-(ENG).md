@@ -61,6 +61,7 @@ _some experimentation will be needed, do ask for help on the EDF discord._
 
 ### Step 3
 List trough the sounds till you find the one you wish to replace.
+[(Refer to BlueAmulet's list)](https://discord.com/channels/207292314064781312/599213952865665044/871896031346982982)
 Select it, and click "Replace".
 
 Find the folder in which your soundfiles are stored, 
