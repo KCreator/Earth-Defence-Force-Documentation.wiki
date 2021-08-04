@@ -3,8 +3,8 @@ NOTE:More detailing about weapon modification needed.
 NOTE:Readability fix needed.                    
 NOTE:_Definitely_ should move the modding guides to a seperate page later.
 
-[Basic Setup (New Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)
-[Weapon Modification](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#weapon-modification)
+[Basic Setup (New Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)                                       
+[Weapon Modification](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#weapon-modification)                                    
 [EATing sounds](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#sound-modification)
 
 [Basic setup (Old Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#old-method)
