@@ -48,8 +48,6 @@ To make the changes visible in the equippement menu aswell, edit the `WEAPONTABL
 
 If your game crashes please don't be afraid to ask for help on the [**EDF Discord**](https://discord.gg/6kqZUc7).
 ## Sound modification
-_Refer to weapon modification for setup_
-
 ### Step 1
 Download [Eternity Audio Tool](https://animegamemods.net/thread/618/)              
 Extract it, and create an empty folder somewhere on your PC with the sound files you wish to replace EDF's sounds with.
