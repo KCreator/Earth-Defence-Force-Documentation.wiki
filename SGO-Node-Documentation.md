@@ -465,7 +465,7 @@ Size:
 |Int|Category|Category and Class this weapon belongs to. Refer to [Weapon Categories](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#Weapon-Categories)|
 |Float|Drop rate|How rare this weapon is|
 |Float|Weapon Level|Weapon's level, determined by (level = value*25), level 4.0 = level 100|
-|Int|Unlock Type|Method of unlocking. 0: Drops normally, 1: Given on new savegame|
+|Int|Unlock Type|Method of unlocking. 0: Drops normally, 1: Given on new savegame, 3: Given as DLC|
 |Structure|Unknown|Probably related to star values|
 
 # Weapon SGO
