@@ -28,27 +28,42 @@ Part from *SomeWeapon.SGO :
       "value": [
         {
           "type": "float",
-          "value": 12000    // base value
+          "comment": "Base Value",
+          "value": 12000
         },
         {
           "type": "int",
-          "value": 8       // type, ReloadTime, FireRate, AmmoSpeed,
-        },                 // FireAccuracy, FireAccuracy are different
+          "comment": "Setting Type",
+          "value": 8,
+          "options": [
+            "AmmoCount = 0",
+            "AmmoDamage = 8",
+            "AmmoSpeed = 16",
+            "FireAccuracy = 13",
+            "ReloadTime = 21",
+            "FireInterval = 25",
+            "AmmoExplosion = 32"
+          ]
+        },
         {
           "type": "int",
+          "comment": "Save Data Position???",
           "value": 1
         },
         {
           "type": "int",
-          "value": 8      // Max Star Level
+          "comment": "Max Star Level",
+          "value": 8
         },
         {
           "type": "float",
-          "value": 0.5    // parameter_1 (p1)
+          "comment": "parameter_1 (p1)",
+          "value": 0.5
         },
         {
           "type": "float",
-          "value": 0.5   // parameter_2 (p2)
+          "comment": "parameter_2 (p2)",
+          "value": 0.5
         }
       ]
 ```
@@ -62,11 +77,11 @@ LaTeX:
 ### EDF 5
 |Class|Category|ID|
 |---|---|---|
-|Ranger|Assualt Rifles|000|
+|Ranger|Assault Rifles|000|
 |Ranger|Shotguns|1|
 |Ranger|Sniper Rifles|2|
-|Ranger|Rocket Launcher|3|
-|Ranger|Missile Launcher|4|
+|Ranger|Rocket Launchers|3|
+|Ranger|Missile Launchers|4|
 |Ranger|Grenades|5|
 |Ranger|Special|6|
 |Ranger|Support|7|
@@ -110,4 +125,4 @@ LaTeX:
 ### EDF 4.1
 |Class|Category|ID|
 |---|---|---|
-|Ranger|Assualt Rifles|00|
+|Ranger|Assault Rifles|00|
