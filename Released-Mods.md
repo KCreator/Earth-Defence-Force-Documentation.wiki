@@ -2,7 +2,7 @@
 
 [EDF 4.1 Rebalance Mod](https://github.com/zeddidragon/sgott/releases)   
 [AUK233's EDF 4.1 "Limit Break" Mod](https://www.moddb.com/mods/earth-defense-force-41-mod)   
-[stafern's port of EDF2017 to 4.1](https://www.mediafire.com/file/naq6788g2rbp6vg/v1.0.3_en.7z/file)   
+[stafern's port of EDF2017 to 4.1](https://www.moddb.com/mods/edf41-mod-edf2017-simulator)   
 
 [Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1)   
 
