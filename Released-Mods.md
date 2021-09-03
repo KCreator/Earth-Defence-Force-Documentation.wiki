@@ -8,9 +8,10 @@
 
 
 ***
-### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/2/)
+### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/1/)   
+### [Link to EDF4.1 nexusmods page](https://www.nexusmods.com/earthdefenseforce4.1theshadowofnewdespair/mods/categories/1/)   
 
-### Discord links to smaller mods so I can keep them organized somewhere
+### Discord links to other mods
 [Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/858615240819212318/edf5_dlc_missions_music_edits.zip)   
 "Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." "Won't change the missions in multiplayer, that'll still use the unedited missions so that it doesn't hang up on the loading screen forever (unless the x at the start of the xDLC1_MISSIONLIST.ONLINE.LIST and xDLC2_MISSIONLIST.ONLINE.LIST files in the Mission folder are removed, but in that case every player in the lobby will need the mod for it to work)."
 
@@ -23,9 +24,12 @@ Replaces the primary font of 4.1 to be Comic Sans bold. Uses the mod loader, pla
 [Kemui52's Playable Monsters Mini-Pack for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/830181630253596743) (Discord message link because lol, no readme)  
 A redo of Kittopia's playable monsters mod so that it only uses the default four class slots and is compatible with the mod loader.
 
-### Cheap model edits that Kemui wants to make obsolete when he beats EDF5 in seven years
-[5's Ranger NPC Leader over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/827987803665072168/5RangerLeader_over_5Ranger_Model.zip)   
-[5's Ranger NPC over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826522220070830090/5RangerNPC_over_5Ranger_Model.zip)   
-[5's Sarge over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826361911507025950/5Sarge_over_5Ranger_Model.zip)   
-[5's Air Raider over Ranger](https://cdn.discordapp.com/attachments/599213952865665044/816778688107511861/Ranger2Raider_Model.zip)   
+### Cheap model edits by Kemui52
+[5's Ranger NPC Leader over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/827987803665072168/5RangerLeader_over_5Ranger_Model.zip)   
+[5's Ranger NPC over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826522220070830090/5RangerNPC_over_5Ranger_Model.zip)   
+[5's Sarge over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826361911507025950/5Sarge_over_5Ranger_Model.zip)   
+[5's Air Raider over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/816778688107511861/Ranger2Raider_Model.zip)   
 [4.1's Ranger over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/818592144691691520/41Ranger_over_5Ranger_Model.zip)   
+[4.1's Ranger NPC Leader over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/883201127787663410/41RangerLeader_over_5Ranger_Model.zip)   
+
+[4.1's Ranger NPC Leader over 4.1's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/883193720198033448/41RangerLeader_over_41Ranger_Model.zip)   
