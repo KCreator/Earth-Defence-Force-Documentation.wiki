@@ -10,5 +10,5 @@ This is a portal page for various lists
 [4.1 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF4.1-Official-Missions-used-Object-name-SGO-table)          
 [4.1 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/4.1-Weapons-List)       
 [5 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Official-Missions-used-Object-name-SGO-table)   
-[5 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG))
+[5 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG))   
 [5 HUD Setup](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Hud-Setup-(ENG))
