@@ -1,9 +1,11 @@
+### Wikipeople notes
 NOTE:Mapping documentation needed.                          
 NOTE:Texturing documentation needed. Video planned.                                                                                     
 NOTE:More detailing about weapon modification needed. Video planned.                                                                             
 NOTE:Readability fix needed.                     
 NOTE:_Definitely_ should move the modding guides to a seperate page later.
 
+### Links
 [Basic Setup (New Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)                                       
 [Weapon Modification](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#weapon-modification)                                    
 [EATing sounds](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#sound-modification)
