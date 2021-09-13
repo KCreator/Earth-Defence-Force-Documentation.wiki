@@ -5,4 +5,6 @@ Here is a list of known tools available:
 * [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A tool for importing MDB models into Blender.
 * [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF 5 that supports a variety of functions.
 * [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption that supports a few functions from the tools above.
-* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio, make sure it's the same audio channel for it to work
+* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio, make sure it's the same audio channel for it to work                               
+* [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/)
+A W.I.P. UI based weapon editor for EDF5
