@@ -5,9 +5,9 @@ NOTE:Texturing documentation needed. Video planned.
 NOTE:More detailing about weapon modification needed. Video planned.    
 
 ### Links
+[**Installing Mod Loader**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))
 [Weapon Modification](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-%28ENG%29/weapon-modification)                
 [EATing sound files](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-%28ENG%29#sound-modification)                    
-[Installing Mod Loader](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))
 
 ## Weapon modification
 ### Setup
