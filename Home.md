@@ -9,6 +9,7 @@ To anyone contributing: feel free to create pages and add information in your na
 [Released Mods](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Released-Mods)   
 [Getting Started](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))   
 [Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
+[Modding Guides](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-(ENG))     
 [Useful formulas/Misc information](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information)   
 [Useful RAM Addresses](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-RAM-Addresses)   
 [BVM Format Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)   
