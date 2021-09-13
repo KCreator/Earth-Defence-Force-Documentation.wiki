@@ -1,10 +1,13 @@
-_This page is mainly to not overwhelm people looking at the getting started page and for better organization_
+_This page is mainly made to get rid of unnecessary clutter in the getting started page_
 ### Wikipeople notes
 NOTE:Mapping documentation needed.                          
 NOTE:Texturing documentation needed. Video planned.                                                                                     
 NOTE:More detailing about weapon modification needed. Video planned.    
 
 ### Links
+[Weapon Modification](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-%28ENG%29/weapon-modification)                
+[EATing sound files](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-%28ENG%29#sound-modification)                    
+[Installing Mod Loader](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))
 
 ## Weapon modification
 ### Setup
