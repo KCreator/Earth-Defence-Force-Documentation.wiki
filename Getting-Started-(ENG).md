@@ -1,6 +1,7 @@
 ### Links
-[Basic Setup (New Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)                                       
-[Basic setup (Old Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#old-method)
+[**Basic Setup (New Method)**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#basic-setup)                                       
+[Basic setup (Old Method)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)#old-method)               
+[**Tutorials**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-%28ENG%29/)
 
 # New Method
 ## Basic setup
