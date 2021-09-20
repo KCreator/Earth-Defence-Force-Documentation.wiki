@@ -9,14 +9,14 @@ The MAC file is divided into blocks with the following headers.
 | Header | Description |
 |-|-|
 | [MARC](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#header-marc-36-0x24-bytes) | Unknown | 
-| SGO<br>(tree or wire)  | Settings related to trees or wire? Can be analyzed by SGOTT. Some maps don't have. | 
+| SGO<br>(tree or wire)  | Settings related to trees or wire? Some maps don't have. <br>Can be analyzed by SGOTT. | 
 | MTAB  | Unknown. Some maps don't have. | 
 | [MAPB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#header-mapb-144-0x90-bytes) | Relates to the coordinates of the map object. | 
-| SGO<br>(Contains the string "Scenetype") | Scenetype = 0 is the normal map, 1 is the underground map (cannot request air support, bike appear immediately). Can be analyzed by SGOTT. | 
-| SGO<br>(Contains the string "Action_00_LOD_Level_00") | Settings for the parameters of each map object. Can be analyzed by SGOTT. | 
-| SGO<br>(Contains the string "Brightness") | Settings for the light and color of the map. It exists for every weather. If "FogEnd" and "FarClipZ" are set to large values, the description distance can be increased. Can be analyzed by SGOTT. | 
-| SGO<br>(Contains the string "Grass10SizeMax") | Settings for Grass ? Can be analyzed by SGOTT.  | 
-| .PMR | Settings for "navigationmap", "grass", "electrical wire","move_limit(map boundaries)". Can be analyzed by SGOTT or S's Tool. |
+| SGO<br>(Contains the string "Scenetype") | Scenetype = 0 is the normal map, 1 is the underground map (cannot request air support, bike appear immediately). <br>Can be analyzed by SGOTT. | 
+| SGO<br>(Contains the string "Action_00_LOD_Level_00") | Settings for the parameters of each map object. <br>Can be analyzed by SGOTT. | 
+| SGO<br>(Contains the string "Brightness") | Settings for the light and color of the map. It exists for every weather. Can be analyzed by SGOTT. <br>(example1) "FarClipZ" is set to a large value, the description distance can be increased.<br>(example2) "FogEnd" is set to a large value, the fog disappears.  | 
+| SGO<br>(Contains the string "Grass10SizeMax") | Settings for Grass ? <br>Can be analyzed by SGOTT.  | 
+| .PMR | Settings for "navigationmap", "grass", "electrical wire","move_limit(map boundaries)". <br>Can be analyzed by SGOTT or S's Tool. |
 | [MAP0](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#header-map0-88-0x58-bytes) | Settings for the offset of each part of the map object and the color of the light emission. |
 
 
@@ -77,7 +77,23 @@ The MAC file is divided into blocks with the following headers.
 
 ## **MAPB's 1st table:** 56 (0x38) bytes
 
-Unknown
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Unknown |
+| 0x04 | 4 | Offset to SGO that contains the string "Action_00_LOD_Level_00"  (***offset from this position***). |
+| 0x08 | 4 | Always zero ? |
+| 0x0C | 4 | Offset to string contains (.mdx) or (.mosb) or (.trb) (***offset from this position***). |
+| 0x10 | 4 | Unknown (always FF FF FF FF ?) |
+| 0x14 | 4 | Always zero ? |
+| 0x18 | 4 | Unknown float value |
+| 0x1C | 4 | Unknown float value |
+| 0x20 | 4 | Always zero ? |
+| 0x24 | 4 | Unknown (always 00 00 80 BF ?) |
+| 0x28 | 4 | Always zero ? |
+| 0x2C | 4 | Unknown (always 00 00 80 BF ?) |
+| 0x20 | 4 | Always zero ? |
+| 0x34 | 4 | Always zero ? |
+
 
 ## **MAPB's 2nd table:** 68 (0x44) bytes
 
