@@ -17,7 +17,7 @@ The MAC file is divided into blocks with the following headers.
 | SGO<br>(Contains the string "Brightness") | Settings for the light and color of the map. It exists for every weather. Can be analyzed by SGOTT. <br>(example1) "FarClipZ" is set to a large value, the description distance can be increased.<br>(example2) "FogEnd" is set to a large value, the fog disappears.  | 
 | SGO<br>(Contains the string "Grass10SizeMax") | Settings for Grass ? <br>Can be analyzed by SGOTT.  | 
 | .PMR | Settings for "navigationmap", "grass", "electrical wire","move_limit(map boundaries)". <br>Can be analyzed by SGOTT or S's Tool. |
-| [MAP0](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#header-map0-88-0x58-bytes) | Settings for the offset of each part of the map object and the color of the light emission. |
+| [MAPO](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#header-mapo-88-0x58-bytes) | Settings for the offset of each part of the map object and the color of the light emission. |
 
 
 # **Header "MARC":** 36 (0x24) bytes
@@ -28,10 +28,21 @@ The MAC file is divided into blocks with the following headers.
 | 0x08 | 4 | Offset to data start position = header size |
 | 0x0C | 4 | Unknown |
 | 0x10 | 4 | Unknown |
-| 0x14 | 4 | Offset to lowermost table(***offset from this position***). |
+| 0x14 | 4 | Offset to [MARC's table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#marcs-table-24-0x18-bytes)(***offset from this position***). |
 | 0x18 | 4 | Count of elements in the table. 24 bytes per count. |
-| 0x1C | 4 | Offset to string table contains "elec_wire_default" |
+| 0x1C | 4 | Offset to string table contains "elec_wire_default.erb" |
 | 0x20 | 4 | Count of elements in the table. 2 bytes per count. |
+
+## **MARC's table:** 24 (0x18) bytes
+
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Offset to a string indicating the block name. <br>have extensions such as (.sgo)(.mta)(.trb)(.erb)(.mapb)(.mapo)(.rmpa) |
+| 0x04 | 4 | block address(absolute) |
+| 0x08 | 4 | block size |
+| 0x0C | 4 | Unknown(Same value for each data ?) |
+| 0x10 | 4 | Unknown(Each data is close to each other ?) |
+| 0x14 | 4 | Always zero ? |
 
 
 # **Header "MAPB":** 144 (0x90) bytes
@@ -186,26 +197,26 @@ When the last 4 bytes of each data are removed, they match each data in [MAPB 3r
 |-|-|-|
 | 0x00 | 4 | Offset to a string containing, for example, "elec_wire_default" |
 
-# **Header "MAP0":** 88 (0x58) bytes
+# **Header "MAPO":** 88 (0x58) bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Always 'MAP0' |
+| 0x00 | 4 | Always 'MAPO' |
 | 0x04 | 4 | Always zero ? |
-| 0x08 | 4 | Offset to [MAP0's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-1st-table-28-0x1c-bytes) |
+| 0x08 | 4 | Offset to [MAPO's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-1st-table-28-0x1c-bytes) |
 | 0x0C | 4 | Count of elements in the table. 28 bytes per count. |
-| 0x10 | 4 | Offset to [MAP0's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-2nd-table-12-0x0c-bytes) |
+| 0x10 | 4 | Offset to [MAPO's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-2nd-table-12-0x0c-bytes) |
 | 0x14 | 4 | Count of elements in the table. 12 bytes per count. |
 | 0x18 | 4 | Always zero ? |
 | 0x1C | 4 | Always zero ? |
-| 0x20 | 4 | Offset to [MAP0's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-3rd-table-56-0x38-bytes) |
+| 0x20 | 4 | Offset to [MAPO's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-3rd-table-56-0x38-bytes) |
 | 0x24 | 4 | Count of elements in the table. 56 bytes per count. |
-| 0x28 | 4 | Offset to [MAP0's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-4th-table-4-0x04-bytes) |
+| 0x28 | 4 | Offset to [MAPO's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-4th-table-4-0x04-bytes) |
 | 0x2C | 4 | Count of elements in the table. 4 bytes per count. |
-| 0x20 | 4 | Offset to [MAP0's 5th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-5th-table-12-0x0c-bytes) |
+| 0x20 | 4 | Offset to [MAPO's 5th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-5th-table-12-0x0c-bytes) |
 | 0x34 | 4 | Count of elements in the table. 12 bytes per count. |
-| 0x38 | 4 | Offset to [MAP0's 6th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-6th-table-16-0x10-bytes) |
+| 0x38 | 4 | Offset to [MAPO's 6th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-6th-table-16-0x10-bytes) |
 | 0x3C | 4 | Count of elements in the table. 16 bytes per count. |
-| 0x40 | 4 | Offset to [MAP0's 7th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#map0s-7th-table-16-0x10-bytes) |
+| 0x40 | 4 | Offset to [MAPO's 7th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-7th-table-16-0x10-bytes) |
 | 0x44 | 4 | Count of elements in the table. 16 bytes per count. |
 | 0x48 | 4 | Offset to string table contains (.mdb) or (.hkt) |
 | 0x4C | 4 | Count of elements in the table. 2 bytes per count. |
@@ -214,25 +225,25 @@ When the last 4 bytes of each data are removed, they match each data in [MAPB 3r
 
 
 
-## **MAP0's 1st table:** 28 (0x1C) bytes
+## **MAPO's 1st table:** 28 (0x1C) bytes
 
 Unknown
 
-## **MAP0's 2nd table:** 12 (0x0C) bytes
+## **MAPO's 2nd table:** 12 (0x0C) bytes
 
 Unknown
 
-## **MAP0's 3rd table:** 56 (0x38) bytes
+## **MAPO's 3rd table:** 56 (0x38) bytes
 
 Unknown. Data including offsets to (.hkt) and (.mdb) strings.
 
-## **MAP0's 4th table:** 4 (0x04) bytes
+## **MAPO's 4th table:** 4 (0x04) bytes
 
 Unknown
 
-## **MAP0's 5th table:** 12 (0x0C) bytes
+## **MAPO's 5th table:** 12 (0x0C) bytes
 
-It is located immediately after the MAP0's header.<br>
+It is located immediately after the MAPO's header.<br>
 The relative position of each component from the base position of the map object ?
 
 | Offset | Size | Description |
@@ -242,7 +253,7 @@ The relative position of each component from the base position of the map object
 | 0x08 | 4 | Relative position of map object components (Z) |
 
 
-## **MAP0's 6th table:** 16 (0x10) bytes
+## **MAPO's 6th table:** 16 (0x10) bytes
 
 Related to deformation and expansion of map objects ?
 
@@ -254,7 +265,7 @@ Related to deformation and expansion of map objects ?
 | 0x0C | 4 | scale ? |
 
 
-## **MAP0's 7th table:** 16 (0x10) bytes
+## **MAPO's 7th table:** 16 (0x10) bytes
 
 | Offset | Size | Description |
 |-|-|-|
