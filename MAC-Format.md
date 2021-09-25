@@ -68,7 +68,7 @@ The MAC file is divided into blocks with the following headers.
 | 0x70 | 4 | Offset to SGO that contains the string "Grass10SizeMax" (***offset from this position***). |
 | 0x74 | 4 | Always zero ? |
 | 0x78 | 4 | Offset to [MAPB's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-table)  |
-| 0x7C | 4 | Offset to [MAPB's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-4th-table-24-0x18-bytes)  |
+| 0x7C | 4 | Offset to [MAPB's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-table-24-0x18-bytes)  |
 | 0x80 | 4 | Always zero ? |
 | 0x84 | 4 | Always zero ? |
 | 0x88 | 4 | Offset to SGO that contains the string "Scenetype" (***offset from this position***). |
@@ -123,15 +123,15 @@ Relates to the coordinates of the map object.
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to [3rd-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-3rd-1-table-12-0x0c-bytes) |
+| 0x00 | 4 | Offset to [3rd-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-1-table-12-0x0c-bytes) |
 | 0x04 | 4 | Count of elements in the table. 12 bytes per count. |
-| 0x08 | 4 | Offset to [3rd-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-3rd-2-table-12-0x0c-bytes) |
+| 0x08 | 4 | Offset to [3rd-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-2-table-12-0x0c-bytes) |
 | 0x0C | 4 | Count of elements in the table. 12 bytes per count. |
 
 ### **MAPB's 3rd-1 table:** 12 (0x0C) bytes
 
 The first 12 bytes appear not to be a float (header?).<br>
-It matches the 12 bytes from the front of each data in the [MAPB 4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-4th-1-table-16-0x10-bytes).
+It matches the 12 bytes from the front of each data in the [MAPB 4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-1-table-16-0x10-bytes).
 
 | Offset | Size | Description |
 |-|-|-|
@@ -161,17 +161,17 @@ It matches the 12 bytes from the front of each data in the [MAPB 4th-1 table](ht
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to [4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-4th-1-table-16-0x10-bytes) |
+| 0x00 | 4 | Offset to [4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/#mapbs-4th-1-table-16-0x10-bytes) |
 | 0x04 | 4 | Count of elements in the table. 16 bytes per count. |
 | 0x08 | 4 | Unknown |
 | 0x0C | 4 | Unknown |
-| 0x10 | 4 | Offset to [4th-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-4th-2-table-4-0x04-bytes) |
+| 0x10 | 4 | Offset to [4th-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/#mapbs-4th-2-table-4-0x04-bytes) |
 | 0x14 | 4 | Count of elements in the table. 4 bytes per count. |
 
 ### **MAPB's 4th-1 table:** 16 (0x10) bytes
 
 The first 16 bytes do not appear to be a float (header?).<br>
-When the last 4 bytes of each data are removed, they match each data in [MAPB 3rd-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/_edit#mapbs-3rd-1-table-12-0x0c-bytes).
+When the last 4 bytes of each data are removed, they match each data in [MAPB 3rd-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-1-table-12-0x0c-bytes).
 
 | Offset | Size | Description |
 |-|-|-|
