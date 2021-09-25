@@ -67,7 +67,7 @@ The MAC file is divided into blocks with the following headers.
 | 0x6C | 4 | Always zero ? |
 | 0x70 | 4 | Offset to SGO that contains the string "Grass10SizeMax" (***offset from this position***). |
 | 0x74 | 4 | Always zero ? |
-| 0x78 | 4 | Offset to [MAPB's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-table)  |
+| 0x78 | 4 | Offset to [MAPB's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-table-16-0x10-bytes)  |
 | 0x7C | 4 | Offset to [MAPB's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-table-24-0x18-bytes)  |
 | 0x80 | 4 | Always zero ? |
 | 0x84 | 4 | Always zero ? |
@@ -161,11 +161,11 @@ It matches the 12 bytes from the front of each data in the [MAPB 4th-1 table](ht
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to [4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/#mapbs-4th-1-table-16-0x10-bytes) |
+| 0x00 | 4 | Offset to [4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-1-table-16-0x10-bytes) |
 | 0x04 | 4 | Count of elements in the table. 16 bytes per count. |
 | 0x08 | 4 | Unknown |
 | 0x0C | 4 | Unknown |
-| 0x10 | 4 | Offset to [4th-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format/#mapbs-4th-2-table-4-0x04-bytes) |
+| 0x10 | 4 | Offset to [4th-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-2-table-4-0x04-bytes) |
 | 0x14 | 4 | Count of elements in the table. 4 bytes per count. |
 
 ### **MAPB's 4th-1 table:** 16 (0x10) bytes
