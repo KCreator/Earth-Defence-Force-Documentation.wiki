@@ -1,4 +1,7 @@
-# Overhauls
+### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/1/)   
+### [Link to EDF4.1 nexusmods page](https://www.nexusmods.com/earthdefenseforce4.1theshadowofnewdespair/mods/categories/1/)   
+
+## Overhauls
 
 [EDF 4.1 Rebalance Mod](https://github.com/zeddidragon/sgott/releases)   
 [AUK233's EDF 4.1 "Limit Break" Mod](https://www.moddb.com/mods/earth-defense-force-41-mod)   
@@ -6,11 +9,9 @@
 
 [Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1)   
 
-
-***
-### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/1/)   
-### [Link to EDF4.1 nexusmods page](https://www.nexusmods.com/earthdefenseforce4.1theshadowofnewdespair/mods/categories/1/)   
-
+## Misc
+### Emulator stuff
+[Neoprimal's EDF2P Playable Monster Codes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF2P-Playable-Enemies)
 ### Discord links to other mods
 [Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/858615240819212318/edf5_dlc_missions_music_edits.zip)   
 "Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." "Won't change the missions in multiplayer, that'll still use the unedited missions so that it doesn't hang up on the loading screen forever (unless the x at the start of the xDLC1_MISSIONLIST.ONLINE.LIST and xDLC2_MISSIONLIST.ONLINE.LIST files in the Mission folder are removed, but in that case every player in the lobby will need the mod for it to work)."
