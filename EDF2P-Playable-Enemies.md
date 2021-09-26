@@ -16,7 +16,9 @@ _L 0X201935A0 0X3C06447A
 _L 0X20037564 0X4486B000   
 _L 0X2003756C 0X4485C000   
 ## Kaiju
-DESCRIPTION: (Swaps player control for Monsters, Make absolutely sure all 4 codes for a specific target are enabled, Else nothing will change.)
+DESCRIPTION: Swaps player control for Monsters   
+### **Make absolutely sure all 4 codes for a specific target are enabled, Else nothing will change.**
+***
 ### Baby Sauros
 _C0 Enemey Control: Baby Sauros   
 _L 0x2019D5E8 0x0A200400   
@@ -115,6 +117,7 @@ _L 0x20001110 0x03E00008
 _L 0x20001114 0x02402025   
 _L 0x20001118 0x089AF12C   
 _L 0x2000111C 0x08801094   
+***
 ### Sauros
 _C0 Enemey Control: Sauros   
 _L 0x2019D5E8 0x0A200400   
@@ -212,6 +215,7 @@ _L 0x2000110C 0x03E00008
 _L 0x20001110 0x02402025   
 _L 0x20001114 0x089AF12C   
 _L 0x20001118 0x08801094   
+***
 ### Mecha Sauros
 _C0 Enemey Control: Mecha Sauros   
 _L 0x2019D5E8 0x0A200400   
@@ -310,6 +314,7 @@ _L 0x20001110 0x03E00008
 _L 0x20001114 0x02402025   
 _L 0x20001118 0x089AF12C   
 _L 0x2000111C 0x08801094   
+***
 ### King Sauros 
 _C1 Enemey Control: King Sauros   
 _L 0x2019D5E8 0x0A200400   
