@@ -9,6 +9,7 @@ to their attacks. Some enemies will have no attacks bound to specific buttons, A
 (Input them into PPSSPP, These may work on other cheat devices, But have only been tested using PPSSPP's built-in cheat manager. Codes are reverse-endian):
 ### No Fog
 DESCRIPTION: (Lowers distance Fog, Allowing larger enemies to properly see what they are targeting, And where they are walking)
+
 _C1 Lowered Distance Fog   
 _L 0X2019359C 0X3C054120   
 _L 0X201935A0 0X3C06447A   
