@@ -48,6 +48,9 @@ This table is located at the bottom of the MAC file.
 
 
 # **Header "MAPB":** 144 (0x90) bytes
+
+The table numbers are defined in the order of appearance in the header. <br>Note that it is not the order of appearance in the file.
+
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Always 'MAPB' |
@@ -200,6 +203,9 @@ When the last 4 bytes of each data are removed, they match each data in [MAPB 3r
 | 0x00 | 4 | Offset to a string containing, for example, "elec_wire_default" |
 
 # **Header "MAPO":** 88 (0x58) bytes
+
+The table numbers are defined in the order of appearance in the header. <br>Note that it is not the order of appearance in the file.
+
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Always 'MAPO' |
