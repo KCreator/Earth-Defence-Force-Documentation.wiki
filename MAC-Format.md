@@ -28,12 +28,14 @@ The MAC file is divided into blocks with the following headers.
 | 0x08 | 4 | Offset to data start position = header size |
 | 0x0C | 4 | Unknown |
 | 0x10 | 4 | Unknown |
-| 0x14 | 4 | Offset to [MARC's table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#marcs-table-24-0x18-bytes)(***offset from this position***). |
+| 0x14 | 4 | Offset to [MARC's table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#marcs-table-24-0x18-bytes) entry (***offset from this position***). |
 | 0x18 | 4 | Count of elements in the table. 24 bytes per count. |
 | 0x1C | 4 | Offset to string table contains "elec_wire_default.erb" |
 | 0x20 | 4 | Count of elements in the table. 2 bytes per count. |
 
 ## **MARC's table:** 24 (0x18) bytes
+
+This table is located at the bottom of the MAC file.
 
 | Offset | Size | Description |
 |-|-|-|
@@ -54,21 +56,21 @@ The MAC file is divided into blocks with the following headers.
 | 0x0C | 4 | Count of elements in the table. 2 bytes per count. |
 | 0x10 | 4 | Always zero ? |
 | 0x14 | 4 | Always zero ? |
-| 0x18 | 4 | Offset to [MAPB's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-1st-table-56-0x38-bytes) |
+| 0x18 | 4 | Offset to [MAPB's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-1st-table-56-0x38-bytes) entry |
 | 0x1C | 4 | Count of elements in the table. 56 bytes per count. |
-| 0x20 | 4 | Offset to [MAPB's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-2nd-table-68-0x44-bytes) |
+| 0x20 | 4 | Offset to [MAPB's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-2nd-table-68-0x44-bytes) entry |
 | 0x24 | 4 | Count of elements in the table. 68 bytes per count. |
-| 0x28 | 4 | Offset to SGO that contains the string "Brightness" and "fine" weather(***offset from this position***). |
+| 0x28 | 4 | Offset to SGO that contains the string "Brightness" and "fine" weather (***offset from this position***). |
 | 0x2C | 4 | Always zero ? |
-| 0x20 | 4 | Offset to SGO that contains the string "Brightness" and "sunset" weather(***from this position***). |
+| 0x20 | 4 | Offset to SGO that contains the string "Brightness" and "sunset" weather (***from this position***). |
 | 0x34 | 4 | Always zero ? |
-| 0x38 | 4 | Offset to SGO that contains the string "Brightness" and "cloudy" weather(***offset from this position***). |
+| 0x38 | 4 | Offset to SGO that contains the string "Brightness" and "cloudy" weather (***offset from this position***). |
 | 0x3C | 4 | Always zero ? |
-| 0x40 | 4 | Offset to SGO that contains the string "Brightness" and "evening" weather(***offset from this position***). |
+| 0x40 | 4 | Offset to SGO that contains the string "Brightness" and "evening" weather (***offset from this position***). |
 | 0x44 | 4 | Always zero ? |
-| 0x48 | 4 | Offset to SGO that contains the string "Brightness" and "finecloud" weather(***offset from this position***). |
+| 0x48 | 4 | Offset to SGO that contains the string "Brightness" and "finecloud" weather (***offset from this position***). |
 | 0x4C | 4 | Always zero ? |
-| 0x50 | 4 | Offset to SGO that contains the string "Brightness" and "cloudy2" weather(***offset from this position***). |
+| 0x50 | 4 | Offset to SGO that contains the string "Brightness" and "cloudy2" weather (***offset from this position***). |
 | 0x54 | 4 | Always zero ? |
 | 0x58 | 4 | Always zero ? |
 | 0x5C | 4 | Always zero ? |
@@ -78,8 +80,8 @@ The MAC file is divided into blocks with the following headers.
 | 0x6C | 4 | Always zero ? |
 | 0x70 | 4 | Offset to SGO that contains the string "Grass10SizeMax" (***offset from this position***). |
 | 0x74 | 4 | Always zero ? |
-| 0x78 | 4 | Offset to [MAPB's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-table-16-0x10-bytes)  |
-| 0x7C | 4 | Offset to [MAPB's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-table-24-0x18-bytes)  |
+| 0x78 | 4 | Offset to [MAPB's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-table-16-0x10-bytes) entry  |
+| 0x7C | 4 | Offset to [MAPB's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-table-24-0x18-bytes) entry  |
 | 0x80 | 4 | Always zero ? |
 | 0x84 | 4 | Always zero ? |
 | 0x88 | 4 | Offset to SGO that contains the string "Scenetype" (***offset from this position***). |
@@ -90,7 +92,7 @@ The MAC file is divided into blocks with the following headers.
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Unknown |
+| 0x00 | 4 | Unknown int ? |
 | 0x04 | 4 | Offset to SGO that contains the string "Action_00_LOD_Level_00"  (***offset from this position***). |
 | 0x08 | 4 | Always zero ? |
 | 0x0C | 4 | Offset to string contains (.mdx) or (.mosb) or (.trb) (***offset from this position***). |
@@ -112,7 +114,7 @@ Relates to the coordinates of the map object.
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Unknown |
+| 0x00 | 4 | Offset to [MAPB's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-1st-table-56-0x38-bytes) data |
 | 0x04 | 4 | Position X |
 | 0x08 | 4 | Position Y |
 | 0x0C | 4 | Position Z |
@@ -134,9 +136,9 @@ Relates to the coordinates of the map object.
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to [3rd-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-1-table-12-0x0c-bytes) |
+| 0x00 | 4 | Offset to [3rd-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-1-table-12-0x0c-bytes) entry |
 | 0x04 | 4 | Count of elements in the table. 12 bytes per count. |
-| 0x08 | 4 | Offset to [3rd-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-2-table-12-0x0c-bytes) |
+| 0x08 | 4 | Offset to [3rd-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-3rd-2-table-12-0x0c-bytes) entry |
 | 0x0C | 4 | Count of elements in the table. 12 bytes per count. |
 
 ### **MAPB's 3rd-1 table:** 12 (0x0C) bytes
@@ -172,11 +174,11 @@ It matches the 12 bytes from the front of each data in the [MAPB 4th-1 table](ht
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to [4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-1-table-16-0x10-bytes) |
+| 0x00 | 4 | Offset to [4th-1 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-1-table-16-0x10-bytes) entry |
 | 0x04 | 4 | Count of elements in the table. 16 bytes per count. |
 | 0x08 | 4 | Unknown |
 | 0x0C | 4 | Unknown |
-| 0x10 | 4 | Offset to [4th-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-2-table-4-0x04-bytes) |
+| 0x10 | 4 | Offset to [4th-2 table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapbs-4th-2-table-4-0x04-bytes) entry |
 | 0x14 | 4 | Count of elements in the table. 4 bytes per count. |
 
 ### **MAPB's 4th-1 table:** 16 (0x10) bytes
@@ -202,21 +204,21 @@ When the last 4 bytes of each data are removed, they match each data in [MAPB 3r
 |-|-|-|
 | 0x00 | 4 | Always 'MAPO' |
 | 0x04 | 4 | Always zero ? |
-| 0x08 | 4 | Offset to [MAPO's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-1st-table-28-0x1c-bytes) |
+| 0x08 | 4 | Offset to [MAPO's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-1st-table-28-0x1c-bytes) entry |
 | 0x0C | 4 | Count of elements in the table. 28 bytes per count. |
-| 0x10 | 4 | Offset to [MAPO's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-2nd-table-12-0x0c-bytes) |
+| 0x10 | 4 | Offset to [MAPO's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-2nd-table-12-0x0c-bytes) entry |
 | 0x14 | 4 | Count of elements in the table. 12 bytes per count. |
 | 0x18 | 4 | Always zero ? |
 | 0x1C | 4 | Always zero ? |
-| 0x20 | 4 | Offset to [MAPO's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-3rd-table-56-0x38-bytes) |
+| 0x20 | 4 | Offset to [MAPO's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-3rd-table-56-0x38-bytes) entry |
 | 0x24 | 4 | Count of elements in the table. 56 bytes per count. |
-| 0x28 | 4 | Offset to [MAPO's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-4th-table-4-0x04-bytes) |
+| 0x28 | 4 | Offset to [MAPO's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-4th-table-4-0x04-bytes) entry |
 | 0x2C | 4 | Count of elements in the table. 4 bytes per count. |
-| 0x20 | 4 | Offset to [MAPO's 5th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-5th-table-12-0x0c-bytes) |
+| 0x30 | 4 | Offset to [MAPO's 5th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-5th-table-12-0x0c-bytes) entry |
 | 0x34 | 4 | Count of elements in the table. 12 bytes per count. |
-| 0x38 | 4 | Offset to [MAPO's 6th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-6th-table-16-0x10-bytes) |
+| 0x38 | 4 | Offset to [MAPO's 6th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-6th-table-16-0x10-bytes) entry |
 | 0x3C | 4 | Count of elements in the table. 16 bytes per count. |
-| 0x40 | 4 | Offset to [MAPO's 7th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-7th-table-16-0x10-bytes) |
+| 0x40 | 4 | Offset to [MAPO's 7th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-7th-table-16-0x10-bytes) entry |
 | 0x44 | 4 | Count of elements in the table. 16 bytes per count. |
 | 0x48 | 4 | Offset to string table contains (.mdb) or (.hkt) |
 | 0x4C | 4 | Count of elements in the table. 2 bytes per count. |
@@ -227,19 +229,50 @@ When the last 4 bytes of each data are removed, they match each data in [MAPB 3r
 
 ## **MAPO's 1st table:** 28 (0x1C) bytes
 
-Unknown
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Always zero ? |
+| 0x04 | 4 | Offset to [MAPO's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-4th-table-4-0x04-bytes) data<br> (Then jump from 4ht table to 3rd table) |
+| 0x08 | 4 | Unknown int ? |
+| 0x0C | 4 | Unknown float |
+| 0x10 | 4 | Offset to string contains (.mdb) |
+| 0x14 | 4 | Offset to string contains (.hkt)  |
+| 0x18 | 4 | Offset to [MAPO's 2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-2nd-table-12-0x0c-bytes) data |
 
 ## **MAPO's 2nd table:** 12 (0x0C) bytes
 
-Unknown
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Offset to [MAPO's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-4th-table-4-0x04-bytes) data<br> (Then jump from 4ht table to 3rd table) |
+| 0x04 | 4 | Unknown int ? |
+| 0x08 | 4 | Unknown float |
 
 ## **MAPO's 3rd table:** 56 (0x38) bytes
 
-Unknown. Data including offsets to (.hkt) and (.mdb) strings.
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Unknown (0 to 4 ?) |
+| 0x04 | 4 | Offset to string contains (.hkt) |
+| 0x08 | 4 | Offset to [MAPO's 6th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-6th-table-16-0x10-bytes) data |
+| 0x0C | 4 | Offset to [MAPO's 7th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-7th-table-16-0x10-bytes) data |
+| 0x10 | 4 | Offset to [MAPO's 5th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-5th-table-12-0x0c-bytes) data |
+| 0x14 | 4 | Offset to string contains (.mdb) or (_hk.mdb)  |
+| 0x18 | 4 | Offset to string contains (_hk.hkt) |
+| 0x1C | 4 | Unknown float |
+| 0x20 | 4 | Offset to string contains (.mdb) |
+| 0x24 | 4 | Unknown float |
+| 0x28 | 4 | Offset to string contains (_lod.mdb) |
+| 0x2C | 4 | Always zero ? |
+| 0x30 | 4 | Always zero ? |
+| 0x34 | 4 | Always zero ? |
 
 ## **MAPO's 4th table:** 4 (0x04) bytes
 
-Unknown
+offset table. [MAPO's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-1st-table-28-0x1c-bytes) or [2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-2nd-table-12-0x0c-bytes) will link to here, and then jump to [3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-3rd-table-56-0x38-bytes).
+
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | Offset to [MAPO's 3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-3rd-table-56-0x38-bytes) data |
 
 ## **MAPO's 5th table:** 12 (0x0C) bytes
 
