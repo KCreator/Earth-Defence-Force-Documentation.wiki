@@ -1,4 +1,4 @@
-List courtesy of Kemui
+Original list courtesy of Kemui
 
 All listed names are in EDF5.
 EDF4.1 includes everything that's not in 5.
@@ -10,7 +10,7 @@ Exceptions are noted.
 |BGM_E5S01_Title| Title theme, [in 5](https://www.youtube.com/watch?v=XwjP1xqDvJk&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=1)
 |BGM_E5S02_EDFHonbu| They finally got rid of that announcer for the offline menu, [in 5](https://www.youtube.com/watch?v=q1SJ0iL8TrU&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=3)
 |BGM_E5S03_Edit | Same as BGM_E4S03_EditGamen
-|BGM_E5S04_OnlineLobby| Lobby picker that never loops, [in 5](https://www.youtube.com/watch?v=6Vku9VWskvI&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=2)
+|BGM_E5S04_OnlineLobby| Lobby picker that you'll never hear loop, [in 5](https://www.youtube.com/watch?v=6Vku9VWskvI&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=2)
 |BGM_E5S05_Staffroll| Japanese staff roll, [in 5](https://www.youtube.com/watch?v=BOhZlVqX0jI&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=8)
 |BGM_E5S05_Staffroll_cn| Chinese staff roll
 |BGM_E5S05_Staffroll_en| English staff roll
@@ -36,7 +36,7 @@ BGM_E5M12_ShouriNoKizashi  | Triumphant music, usually plays when EDF is winning
 BGM_E5M13_KyuuhennSuruSenjou_Kouhan | Intense alien battle, [in 5](https://www.youtube.com/watch?v=V1wApEkDNjM&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=23)
 BGM_E5M14_Tutorial | Plays during Today's Schedule, [in 5](https://www.youtube.com/watch?v=g6iAlV2CnP0&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=13)
 BGM_E5M15_FinalMission | Plays during the actual Mothership fight, [in 5](https://www.youtube.com/watch?v=sjiKHwlU9QY&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=17)
-BGM_E4M16_TutorialHeiwa | Note that it's mistakenly E4, unused in 5
+BGM_E4M16_TutorialHeiwa | Note that it's mistakenly labeled E4. Unused in 5
 
 # EDF4.1 Music
 |Music Name|Notes|
@@ -54,12 +54,12 @@ BGM_E4D02_UFOShuurai | Theme associated with transport ships(?), [in 4.1](https:
 BGM_E4D03_HikouYousai | "Flying Fortress," [in 4.1](https://www.youtube.com/watch?v=88Xu0VnHZ2M&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=9)
 BGM_E4D04_KyodaiRobotYousai | Giant Robot Fortress, [in 4.1](https://www.youtube.com/watch?v=ifPyFeO2sq4&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=10)
 BGM_E4D05_ShinMotherShipToujou | Theme of the Brain, [in 4.1](https://www.youtube.com/watch?v=99B7gZn7AVE&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=11)
-BGM_E4EX0_LetsGoEDF | Let's Go EDF
+BGM_E4EX0_LetsGoEDF | Let's Go EDF! English 4.1 credits theme
 BGM_E4M01_MainBGM_A | Battle theme with the electric guitar lead, [in 4.1](https://www.youtube.com/watch?v=5CInGpix6VM&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=12)
 BGM_E4M01_MainBGM_B | Same as the above, without the electric guitar, [in 4.1](https://www.youtube.com/watch?v=0xjqZI64Wzs&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=13)
 BGM_E4M02_RyuNoMure | Plays during dragon fights, [in 4.1](https://www.youtube.com/watch?v=aI95-x7Uq8s&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=14)
-BGM_E4M03_Hoshoku | Predation, [in 4.1](https://www.youtube.com/watch?v=JzLQK7VOxvI&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=15)
-BGM_E4M04_Taigunarawaru | Battle theme with mostly string instrumentation, [in 4.1](https://www.youtube.com/watch?v=TbKg4bvrIac&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=16)
+BGM_E4M03_Hoshoku | "Predation", [in 4.1](https://www.youtube.com/watch?v=JzLQK7VOxvI&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=15)
+BGM_E4M04_Taigunarawaru | Battle theme with mostly string instrumentation with hectic beat, [in 4.1](https://www.youtube.com/watch?v=TbKg4bvrIac&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=16)
 BGM_E4M05_Totsugeki | Triumphant song, [in 4.1](https://www.youtube.com/watch?v=1O_bcU3TPrk&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=19)
 BGM_E4M05_Totsugeki_old | Plays during the red drone intro and the march into the queen's chambers, in 4.1
 BGM_E4M05_Totsugeki_v2 | BGM_E4M05_Totsugeki_old with an electric guitar, [in 4.1](https://www.youtube.com/watch?v=vtvEpH0in7Y&list=PL0bMmssrjZbmRv2P8VOSkw_LZ5IdfLtGb&index=18)
@@ -105,10 +105,10 @@ Note: Looped versions from Portable
 # Mission End Fanfares
 |Music Name|Notes|
 |---|---|
-Jingle_MissionCleared
+Jingle_MissionCleared | Standard mission clear
 Jingle_MissionCleared_EDF4 | Not in 4.1
 Jingle_MissionClearedFinal | The Nameless
-Jingle_MissionEscape | Crisis in Base 228: Part 2, and various others
+Jingle_MissionEscape | Crisis in Base 228: Part 2, and various others. Not in 4.1
 Jingle_MissionFailed
 Jingle_OnlineClearedFinal
-Jingle_TGScomingSoon
+Jingle_TGScomingSoon | TGS mission clear from the 4.1 demo
