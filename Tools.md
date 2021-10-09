@@ -3,12 +3,13 @@
 ### Weapon Editing
 * [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to SGO. Includes examples of custom and rebalanced weapons for EDF 4.1.
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/)
-A W.I.P. UI based weapon editor for EDF5
+A W.I.P. UI-based weapon editor for EDF5.
 ### Texture and model editing
-* [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and to a lesser extent, decompiling BVM scripts using a c-style syntax and extracting **RAB** & **MRAB** files. Mostly Functional.
+* [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a C-style format.
 * [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P.                
 ### Mission Editing                 
-* [Another EDF Tools](https://github.com/mp-s/edftools): Series tools of EDF's, compile/decompile **BVM** Scripts using assembly-style syntax, parse/build **RMPA** formats, or parse **AWE** etc.              
+* [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.
+* [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
 ### Other Tools
-* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio, make sure it's the same audio channel for it to work 
-* [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption tool that supports a few functions from **SGOTT** and **Unnamed EDF Tool**
+* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio, make sure it's the same audio channel for it to work. 
+* [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption tool that supports a few functions from **SGOTT** and **Unnamed EDF Tool**.
