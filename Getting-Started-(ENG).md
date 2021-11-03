@@ -10,7 +10,7 @@ Install [BlueAmulet's EDF5 ModLoader](https://github.com/BlueAmulet/EDF5ModLoade
 ### How to:
 **1. Go to [the "releases" page of EDFModloader](https://github.com/BlueAmulet/EDFModLoader/releases)**
 
-**2. Download the "EDFModLoader.zip" and the Patch.zip for your version of EDF![](https://i.imgur.com/TmSKT1j.png)**
+**2. Download the "EDFModLoader.zip" and the "PluginX.zip" for your version of EDF![](https://i.imgur.com/TmSKT1j.png)**
 
 **3. Open both ZIPs**
 
