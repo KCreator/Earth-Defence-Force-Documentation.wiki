@@ -5,7 +5,7 @@
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/):
 A W.I.P. UI-based weapon editor for EDF5.
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): A SGO editor that bypasses the need for SGOTT.
-### Texture and model editing
+### Texture and Model Editing
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a C-style format.
 * [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P.                
 ### Mission Editing                 
