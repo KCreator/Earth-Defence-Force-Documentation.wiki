@@ -221,14 +221,18 @@ Size: 2
 |float|Homing lockon radius|A higher number gives a higher lock-on radius|
 
 ## FlameBullet02
-Size: 5   
+Size: 8   
 |Type|Description|Behavour|
 |---|---|---|
 |Int|Unknown||
 |Float|Unknown||
 |Float|Unknown||
 |Int|Unknown||
-|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|Change in colour?|Float values to modify colour with over time|
+|---|---|---|
+|Float|Unknown||
+|Float|Unknown||
+|Float|Unknown||
+|Float|Unknown||
 
 ## HomingLaserBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.  
