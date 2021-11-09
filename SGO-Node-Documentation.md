@@ -225,11 +225,11 @@ Size: 8
 |Type|Description|Behavour|
 |---|---|---|
 |Int|Unknown||
-|Float|Unknown||
+|Float|Flame Size|flame get's larger with higher positive values|
 |Float|Unknown||
 |Int|Unknown||
 |---|---|---|
-|Float|Unknown||
+|Float|Negative Flame Size|Unsure, flame get's larger with higher positive values|
 |Float|Unknown||
 |Float|Unknown||
 |Float|Unknown||
