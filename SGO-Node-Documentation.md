@@ -229,8 +229,8 @@ Size: 8
 |Float|Unknown||
 |Int|Unknown||
 |---|---|---|
-|Float|Negative Flame Size|Unsure, flame get's larger with higher positive values|
-|Float|Unknown||
+|Float|Negative Flame Size|Unsure, flame get's larger with higher positive values, does NOT control minimum flame size|
+|Float|Unknown|Makes flame redder with lower value?|
 |Float|Unknown||
 |Float|Unknown||
 
