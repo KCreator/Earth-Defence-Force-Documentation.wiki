@@ -20,18 +20,18 @@ Install [BlueAmulet's EDF5 ModLoader](https://github.com/BlueAmulet/EDF5ModLoade
 
 ![](https://i.imgur.com/mEeRhKt.png)![](https://i.imgur.com/aqikIgR.png)
 
-**5. Copy both folders's contents into your EDF directory**
+**5. Copy both folders' contents into your EDF directory**
 ![](https://i.imgur.com/RvOaanP.png)
 ![](https://i.imgur.com/sn5q9X3.png)
 
 6. _You're done! Good job!_
 
 
-_To install mods just move the files from the mod's folder into your Mods folder._
+_To install mods just move the files from the mod's folder into your "Mods" folder._
 
 # Old Method
 ## Before starting
-To start modding EDF, It is recommended you have the following:
+To start modding EDF, it is recommended you have the following:
 * A hex editor
 * A CPK Extractor
 * [SGO Transformation Tool](https://github.com/zeddidragon/sgott)
