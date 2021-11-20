@@ -29,6 +29,24 @@ Install [BlueAmulet's EDF5 ModLoader](https://github.com/BlueAmulet/EDF5ModLoade
 
 _To install mods just move the files from the mod's folder into your "Mods" folder._
 
+## Recognizing which mods go where.
+Is the mod you downloaded missing a `Readme.txt` file?                              
+Are the folders not organized?                                    
+Here's how to recognize where to put each mod:                                  
+### 1. Does it come in a folder?
+If the files come in a neat package like this                                 
+![Well formatted mod.](https://media.discordapp.net/attachments/599213952865665044/911620061117173790/unknown.png)                                 
+then you don't have much to worry about,                                  
+the readme.txt should have information on where to put the files.                                 
+In this specific case, you just drag both folders into the `Mods/` folder.
+### 2. What does the mod replace?
+An easy way to see where a mod will go, is by looking at what it replaces.                                   
+If it's **a weapon**, it will go under `Mods/Weapon/`                                   
+If it's **a vehicle**, it will go under `Mods/Object/`                                   
+If it's a **texture**, it will go under `Mods/Object`                                   
+If it's a **weapon texture**, it will go under `Mods/Weapon/`                                   
+If it's a part of the **menus**, it will go under `Mods/HUD/` or `Mods/Menu/`                                   
+
 # Old Method
 ## Before starting
 To start modding EDF, it is recommended you have the following:
