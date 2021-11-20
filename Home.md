@@ -6,7 +6,7 @@ As it stands right now, this is a placeholder for some future time when we get a
 To anyone contributing: feel free to create pages and add information in your native language. Thank you in advance for your contributions.
 
 ## Pages
-[**Getting Started**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG)) 
+[**Getting Started**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))                                
 [Released Mods](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Released-Mods)     
 [Tools](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools)   
 [Modding Guides](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Modding-Guides-(ENG))     
