@@ -2,7 +2,7 @@
 ### WARNING
 Github just desired to be CASE sensitive now Ranger is fix but the other 3 classes need to be fixed if you NEED to get a weapon file
 all you have to do is edit the LAST part of the URL to be in ALL CAPS ie:
-|/sgott/tree/master/data/5/weapons/pweapon069.json| to |/sgott/tree/master/data/5/weapons/PWEAPON069.json|
+/sgott/tree/master/data/5/weapons/pweapon069.json to /sgott/tree/master/data/5/weapons/PWEAPON069.json
 
 ### Player Classes
 [Ranger](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#Ranger)  
