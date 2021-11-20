@@ -25,7 +25,7 @@
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
 |PA-11|AssultRifle01.sgo|[AssultRifle01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/assultrifle01.json)|
-|PA-11LS|AWEAPON001.sgo|[AWEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon001.json)|
+|PA-11LS|AWEAPON001.sgo|[AWEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON001.json)|
 |Minion Buster|AWEAPON002.sgo|[AWEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon002.json)|
 |Slugger NN1|AWEAPON003.sgo|[AWEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon003.json)|
 |G&M-21S|AWEAPON004.sgo|[AWEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/aweapon004.json)|
