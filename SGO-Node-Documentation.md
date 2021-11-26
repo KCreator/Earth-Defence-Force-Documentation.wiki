@@ -18,12 +18,12 @@ Size: 6
 
 |Type|Description|Behavour|
 |---|---|---|
-|int|Unknown|Unknown|
+|int|Loop|0 or 1, whether it is a loop|
 |string|Sound Name|Name of the sound that will play|
 |float|Volume(?)|Relative to a baseline of 1|
-|float|Dampening(?)|Lower values are deeper and louder|
-|float|Unknown|Unknown|
-|float|Unknown|Unknown|
+|float|Adjustment(?)|Seems to adjust main sound hz, old: Lower values are deeper and louder|
+|float|Adjustment(?)|Seems to adjust background sound hz|
+|float|Range|The sound can only be heard within the sound range.|
 
 ### Colour Parameters
 Size: 4
