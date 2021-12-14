@@ -59,7 +59,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x02 | 1 | Unknown |
 | 0x03 | 1 | Unknown |
 | 0x04 | 4 | Material name (Name table index) |
-| 0x08 | 4 | Sound name? (Offset, UTF-16) |
+| 0x08 | 4 | Shader (Offset, UTF-16) |
 | 0x0C | 4 | Material ST1 offset |
 | 0x10 | 4 | Material ST1 count |
 | 0x14 | 4 | Material textures offset |
