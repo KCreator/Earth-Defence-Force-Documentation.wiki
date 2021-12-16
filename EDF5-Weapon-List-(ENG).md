@@ -1,8 +1,8 @@
 # Contents:
 ### WARNING
 Github just desired to be CASE sensitive now Ranger, and Wingdiver is fixed but the other 2 classes have yet to be fixed if you NEED to get a weapon file
-all you have to do is edit the LAST part of the URL to be in ALL CAPS ie:
-/sgott/tree/master/data/5/weapons/pweapon069.json to /sgott/tree/master/data/5/weapons/PWEAPON069.json
+all you have to do is edit the LAST part of the URL to be in ALL CAPS, and remove the s in weapons ie:
+/sgott/tree/master/data/5/weapons/pweapon069.json to /sgott/tree/master/data/5/weapon/PWEAPON069.json
 
 ### Player Classes
 [Ranger](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#Ranger)  
@@ -29,54 +29,54 @@ all you have to do is edit the LAST part of the URL to be in ALL CAPS ie:
 ### Assault Rifles
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|PA-11|AssultRifle01.sgo|[AssultRifle01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ASSULTRIFLE01.json)|
-|PA-11LS|AWEAPON001.sgo|[AWEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON001.json)|
-|Minion Buster|AWEAPON002.sgo|[AWEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON002.json)|
-|Slugger NN1|AWEAPON003.sgo|[AWEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON003.json)|
-|G&M-21S|AWEAPON004.sgo|[AWEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON004.json)|
-|M1 Raven|AWEAPON005.sgo|[AWEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON005.json)|
-|PA-11SLS|AWEAPON006.sgo|[AWEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON006.json)|
-|T1 Stork|AWEAPON007.sgo|[AWEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON007.json)|
-|G&M-22S|AWEAPON008.sgo|[AWEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON008.json)|
-|Minion Buster Burst|AWEAPON009.sgo|[AWEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON009.json)|
-|M1 Raven LS|AWEAPON010.sgo|[AWEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON010.json)|
-|T1 Stork S|AWEAPON011.sgo|[AWEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON011.json)|
-|G&M-A23|AWEAPON012.sgo|[AWEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON012.json)|
-|T1 Stork LS|AWEAPON013.sgo|[AWEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON013.json)|
-|Minion Buster MK2|AWEAPON014.sgo|[AWEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON014.json)|
-|M2 Raven|AWEAPON015.sgo|[AWEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON015.json)|
-|T2 Stork|AWEAPON016.sgo|[AWEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON016.json)|
-|Slugger NN2|AWEAPON017.sgo|[AWEAPON017.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON017.json)|
-|T2 Stork KF|AWEAPON018.sgo|[AWEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON018.json)|
-|M2R Raven|AWEAPON019.sgo|[AWEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON019.json)|
-|G&M-A23 LS|AWEAPON020.sgo|[AWEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON020.json)|
-|M2RER Raven|AWEAPON021.sgo|[AWEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON021.json)|
-|T3 Stork|AWEAPON022.sgo|[AWEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON022.json)|
-|Slugger NN3|AWEAPON023.sgo|[AWEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON023.json)|
-|T3 Stork Burst|AWEAPON024.sgo|[AWEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON024.json)|
-|Minion Buster MK3|AWEAPON025.sgo|[AWEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON025.json)|
-|MXR Sirius|AWEAPON026.sgo|[AWEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON026.json)|
-|G&M-24S|AWEAPON027.sgo|[AWEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON027.json)|
-|Slugger NN3 SLS|AWEAPON028.sgo|[AWEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON028.json)|
-|Minion Blast|AWEAPON029.sgo|[AWEAPON029.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON029.json)|
-|T4 Stork|AWEAPON030.sgo|[AWEAPON030.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON030.json)|
-|M3 Raven|AWEAPON031.sgo|[AWEAPON031.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON031.json)|
-|X400-Orchid|AWEAPON032.sgo|[AWEAPON032.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON032.json)|
-|T4 Stork AE|AWEAPON033.sgo|[AWEAPON033.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON033.json)|
-|Slugger NN4|AWEAPON034.sgo|[AWEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON034.json)|
-|M4 Raven|AWEAPON035.sgo|[AWEAPON035.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON035.json)|
-|G&M-A25|AWEAPON036.sgo|[AWEAPON036.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON036.json)|
-|T4 Stork MK2|AWEAPON037.sgo|[AWEAPON037.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON037.json)|
-|X500-Orchid|AWEAPON038.sgo|[AWEAPON038.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON038.json)|
-|M3 Raven SLS|AWEAPON039.sgo|[AWEAPON039.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON.json)|
-|T5 Stork|AWEAPON040.sgo|[AWEAPON040.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON.json)|
-|Minion Buster MKX|AWEAPON041.sgo|[AWEAPON041.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON041.json)|
-|G&M-A29|AWEAPON042.sgo|[AWEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON042.json)|
-|M5 Raven|AWEAPON043.sgo|[AWEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON043.json)|
-|TZ Stork|AWEAPON044.sgo|[AWEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON044.json)|
-|MA 9 Slade|EX_A_WEAPON001.sgo|[EX_A_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON001.json)|
-|Blazer|EX_B_WEAPON001.sgo|[EX_B_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON001.json)|
-|MA 10 Slade|EX_B_WEAPON002.sgo|[EX_B_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON002.json)|
+|PA-11|AssultRifle01.sgo|[AssultRifle01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/ASSULTRIFLE01.json)|
+|PA-11LS|AWEAPON001.sgo|[AWEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON001.json)|
+|Minion Buster|AWEAPON002.sgo|[AWEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON002.json)|
+|Slugger NN1|AWEAPON003.sgo|[AWEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON003.json)|
+|G&M-21S|AWEAPON004.sgo|[AWEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON004.json)|
+|M1 Raven|AWEAPON005.sgo|[AWEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON005.json)|
+|PA-11SLS|AWEAPON006.sgo|[AWEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON006.json)|
+|T1 Stork|AWEAPON007.sgo|[AWEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON007.json)|
+|G&M-22S|AWEAPON008.sgo|[AWEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON008.json)|
+|Minion Buster Burst|AWEAPON009.sgo|[AWEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON009.json)|
+|M1 Raven LS|AWEAPON010.sgo|[AWEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON010.json)|
+|T1 Stork S|AWEAPON011.sgo|[AWEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON011.json)|
+|G&M-A23|AWEAPON012.sgo|[AWEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON012.json)|
+|T1 Stork LS|AWEAPON013.sgo|[AWEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON013.json)|
+|Minion Buster MK2|AWEAPON014.sgo|[AWEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON014.json)|
+|M2 Raven|AWEAPON015.sgo|[AWEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON015.json)|
+|T2 Stork|AWEAPON016.sgo|[AWEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON016.json)|
+|Slugger NN2|AWEAPON017.sgo|[AWEAPON017.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON017.json)|
+|T2 Stork KF|AWEAPON018.sgo|[AWEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON018.json)|
+|M2R Raven|AWEAPON019.sgo|[AWEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON019.json)|
+|G&M-A23 LS|AWEAPON020.sgo|[AWEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON020.json)|
+|M2RER Raven|AWEAPON021.sgo|[AWEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON021.json)|
+|T3 Stork|AWEAPON022.sgo|[AWEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON022.json)|
+|Slugger NN3|AWEAPON023.sgo|[AWEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON023.json)|
+|T3 Stork Burst|AWEAPON024.sgo|[AWEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON024.json)|
+|Minion Buster MK3|AWEAPON025.sgo|[AWEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON025.json)|
+|MXR Sirius|AWEAPON026.sgo|[AWEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON026.json)|
+|G&M-24S|AWEAPON027.sgo|[AWEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON027.json)|
+|Slugger NN3 SLS|AWEAPON028.sgo|[AWEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON028.json)|
+|Minion Blast|AWEAPON029.sgo|[AWEAPON029.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON029.json)|
+|T4 Stork|AWEAPON030.sgo|[AWEAPON030.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON030.json)|
+|M3 Raven|AWEAPON031.sgo|[AWEAPON031.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON031.json)|
+|X400-Orchid|AWEAPON032.sgo|[AWEAPON032.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON032.json)|
+|T4 Stork AE|AWEAPON033.sgo|[AWEAPON033.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON033.json)|
+|Slugger NN4|AWEAPON034.sgo|[AWEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON034.json)|
+|M4 Raven|AWEAPON035.sgo|[AWEAPON035.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON035.json)|
+|G&M-A25|AWEAPON036.sgo|[AWEAPON036.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON036.json)|
+|T4 Stork MK2|AWEAPON037.sgo|[AWEAPON037.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON037.json)|
+|X500-Orchid|AWEAPON038.sgo|[AWEAPON038.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON038.json)|
+|M3 Raven SLS|AWEAPON039.sgo|[AWEAPON039.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON.json)|
+|T5 Stork|AWEAPON040.sgo|[AWEAPON040.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON.json)|
+|Minion Buster MKX|AWEAPON041.sgo|[AWEAPON041.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON041.json)|
+|G&M-A29|AWEAPON042.sgo|[AWEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON042.json)|
+|M5 Raven|AWEAPON043.sgo|[AWEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON043.json)|
+|TZ Stork|AWEAPON044.sgo|[AWEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON044.json)|
+|MA 9 Slade|EX_A_WEAPON001.sgo|[EX_A_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON001.json)|
+|Blazer|EX_B_WEAPON001.sgo|[EX_B_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON001.json)|
+|MA 10 Slade|EX_B_WEAPON002.sgo|[EX_B_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON002.json)|
 
 ### Shotguns
 |Weapon Name|SGO Path|Link to JSON
