@@ -81,326 +81,326 @@ all you have to do is edit the LAST part of the URL to be in ALL CAPS, and remov
 ### Shotguns
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|Slaughter E20|AWEAPON045.sgo|[AWEAPON045.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON045.json)|
-|SGN-7|AWEAPON046.sgo|[AWEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON046.json)|
-|Slaughter E20 LS|AWEAPON047.sgo|[AWEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON047.json)|
-|G1 Herring|AWEAPON048.sgo|[AWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON048.json)|
-|Slaughter E21 LS|AWEAPON049.sgo|[AWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON049.json)|
-|D35 Breacher|AWEAPON050.sgo|[AWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON050.json)|
-|Slaughter E22|AWEAPON051.sgo|[AWEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON051.json)|
-|SGN-8|AWEAPON052.sgo|[AWEAPON052.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON052.json)|
-|Slaughter E22 GA|AWEAPON053.sgo|[AWEAPON053.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON053.json)|
-|Monsoon|AWEAPON054.sgo|[AWEAPON054.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON054.json)|
-|D55 Breacher|AWEAPON055.sgo|[AWEAPON055.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON055.json)|
-|Slaughter E22 TS|AWEAPON056.sgo|[AWEAPON056.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON056.json)|
-|Slugger Shot 1|AWEAPON057.sgo|[AWEAPON057.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON057.json)|
-|Slaughter E23|AWEAPON058.sgo|[AWEAPON058.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON058.json)|
-|SGN-K9|AWEAPON059.sgo|[AWEAPON059.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON059.json)|
-|Monsoon M2|AWEAPON060.sgo|[AWEAPON060.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON060.json)|
-|Slaughter E23 DA|AWEAPON061.sgo|[AWEAPON061.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON061.json)|
-|SGN-10A|AWEAPON062.sgo|[AWEAPON062.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON062.json)|
-|Slugger Shot 2|AWEAPON063.sgo|[AWEAPON063.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON063.json)|
-|Monsoon M3|AWEAPON064.sgo|[AWEAPON064.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON064.json)|
-|SGN-11A|AWEAPON065.sgo|[AWEAPON065.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON065.json)|
-|Slaughter E23 SAS|AWEAPON066.sgo|[AWEAPON066.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON066.json)|
-|D79 Breacher|AWEAPON067.sgo|[AWEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON067.json)|
-|Slugger Shot 3|AWEAPON068.sgo|[AWEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON068.json)|
-|Monsoon MZ|AWEAPON069.sgo|[AWEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON069.json)|
-|D110 Breacher|AWEAPON070.sgo|[AWEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON070.json)|
-|SGN-K12|AWEAPON071.sgo|[AWEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON071.json)|
-|Slaughter EZ|AWEAPON072.sgo|[AWEAPON072.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON072.json)|
-|Buster Shot|EX_A_WEAPON002.sgo|[EX_A_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON002.json)|
-|Fracture|EX_B_WEAPON003.sgo|[EX_B_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON003.json)|
+|Slaughter E20|AWEAPON045.sgo|[AWEAPON045.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON045.json)|
+|SGN-7|AWEAPON046.sgo|[AWEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON046.json)|
+|Slaughter E20 LS|AWEAPON047.sgo|[AWEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON047.json)|
+|G1 Herring|AWEAPON048.sgo|[AWEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON048.json)|
+|Slaughter E21 LS|AWEAPON049.sgo|[AWEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON049.json)|
+|D35 Breacher|AWEAPON050.sgo|[AWEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON050.json)|
+|Slaughter E22|AWEAPON051.sgo|[AWEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON051.json)|
+|SGN-8|AWEAPON052.sgo|[AWEAPON052.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON052.json)|
+|Slaughter E22 GA|AWEAPON053.sgo|[AWEAPON053.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON053.json)|
+|Monsoon|AWEAPON054.sgo|[AWEAPON054.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON054.json)|
+|D55 Breacher|AWEAPON055.sgo|[AWEAPON055.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON055.json)|
+|Slaughter E22 TS|AWEAPON056.sgo|[AWEAPON056.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON056.json)|
+|Slugger Shot 1|AWEAPON057.sgo|[AWEAPON057.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON057.json)|
+|Slaughter E23|AWEAPON058.sgo|[AWEAPON058.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON058.json)|
+|SGN-K9|AWEAPON059.sgo|[AWEAPON059.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON059.json)|
+|Monsoon M2|AWEAPON060.sgo|[AWEAPON060.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON060.json)|
+|Slaughter E23 DA|AWEAPON061.sgo|[AWEAPON061.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON061.json)|
+|SGN-10A|AWEAPON062.sgo|[AWEAPON062.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON062.json)|
+|Slugger Shot 2|AWEAPON063.sgo|[AWEAPON063.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON063.json)|
+|Monsoon M3|AWEAPON064.sgo|[AWEAPON064.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON064.json)|
+|SGN-11A|AWEAPON065.sgo|[AWEAPON065.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON065.json)|
+|Slaughter E23 SAS|AWEAPON066.sgo|[AWEAPON066.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON066.json)|
+|D79 Breacher|AWEAPON067.sgo|[AWEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON067.json)|
+|Slugger Shot 3|AWEAPON068.sgo|[AWEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON068.json)|
+|Monsoon MZ|AWEAPON069.sgo|[AWEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON069.json)|
+|D110 Breacher|AWEAPON070.sgo|[AWEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON070.json)|
+|SGN-K12|AWEAPON071.sgo|[AWEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON071.json)|
+|Slaughter EZ|AWEAPON072.sgo|[AWEAPON072.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON072.json)|
+|Buster Shot|EX_A_WEAPON002.sgo|[EX_A_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON002.json)|
+|Fracture|EX_B_WEAPON003.sgo|[EX_B_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON003.json)|
 
 ### Sniper Rifles
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|KFF 50|AWEAPON073.sgo|[AWEAPON073.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON073.json)|
-|NP3-A|AWEAPON074.sgo|[AWEAPON074.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON074.json)|
-|Prototype Lysander|AWEAPON075.sgo|[AWEAPON075.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON075.json)|
-|KFF 50 LS|AWEAPON076.sgo|[AWEAPON076.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON076.json)|
-|MR98 Fang|AWEAPON077.sgo|[AWEAPON077.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON077.json)|
-|Dunkel N202|AWEAPON078.sgo|[AWEAPON078.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON078.json)|
-|Eagle G1|AWEAPON079.sgo|[AWEAPON079.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON079.json)|
-|NP3-B|AWEAPON080.sgo|[AWEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON080.json)|
-|Lysander|AWEAPON081.sgo|[AWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON081.json)|
-|KFF 51 LS|AWEAPON082.sgo|[AWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON082.json)|
-|Flounder|AWEAPON083.sgo|[AWEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON083.json)|
-|Dunkel N213|AWEAPON084.sgo|[AWEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON084.json)|
-|Eagle G2|AWEAPON085.sgo|[AWEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON085.json)|
-|KFF60 LS|AWEAPON086.sgo|[AWEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON086.json)|
-|MR99 Fang|AWEAPON087.sgo|[AWEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON087.json)|
-|Ptarmigan HA1|AWEAPON088.sgo|[AWEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON088.json)|
-|KFF60 RE|AWEAPON089.sgo|[AWEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON089.json)|
-|Pylon A1|AWEAPON090.sgo|[AWEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON090.json)|
-|Dunkel N224|AWEAPON091.sgo|[AWEAPON091.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON091.json)|
-|NP3-C|AWEAPON092.sgo|[AWEAPON092.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON092.json)|
-|Penetrator|AWEAPON093.sgo|[AWEAPON093.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON093.json)|
-|Dunkel N235|AWEAPON094.sgo|[AWEAPON094.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON094.json)|
-|Lysander F|AWEAPON095.sgo|[AWEAPON095.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON095.json)|
-|Ptarmigan HA2|AWEAPON096.sgo|[AWEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON096.json)|
-|Flounders FS|AWEAPON097.sgo|[AWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON097.json)|
-|NP4-SA|AWEAPON098.sgo|[AWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON098.json)|
-|Penetrator F|AWEAPON099.sgo|[AWEAPON099.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON099.json)|
-|KFF 70|AWEAPON100.sgo|[AWEAPON100.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON100.json)|
-|Lysander Z|AWEAPON101.sgo|[AWEAPON101.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON101.json)|
-|Ptarmigan HAZ|AWEAPON102.sgo|[AWEAPON102.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON102.json)|
-|MR100 Fang|AWEAPON103.sgo|[AWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON103.json)|
-|MR100 Fang|AWEAPON103.sgo|[AWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON103.json)|
-|Dunkel N236R|EX_A_WEAPON003.sgo|[EX_A_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON003.json)|
-|KFF71 S|EX_A_WEAPON004.sgo|[EX_A_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON004.json)|
-|Lysander ZF|EX_B_WEAPON004.sgo|[EX_B_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON004.json)|
+|KFF 50|AWEAPON073.sgo|[AWEAPON073.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON073.json)|
+|NP3-A|AWEAPON074.sgo|[AWEAPON074.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON074.json)|
+|Prototype Lysander|AWEAPON075.sgo|[AWEAPON075.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON075.json)|
+|KFF 50 LS|AWEAPON076.sgo|[AWEAPON076.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON076.json)|
+|MR98 Fang|AWEAPON077.sgo|[AWEAPON077.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON077.json)|
+|Dunkel N202|AWEAPON078.sgo|[AWEAPON078.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON078.json)|
+|Eagle G1|AWEAPON079.sgo|[AWEAPON079.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON079.json)|
+|NP3-B|AWEAPON080.sgo|[AWEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON080.json)|
+|Lysander|AWEAPON081.sgo|[AWEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON081.json)|
+|KFF 51 LS|AWEAPON082.sgo|[AWEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON082.json)|
+|Flounder|AWEAPON083.sgo|[AWEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON083.json)|
+|Dunkel N213|AWEAPON084.sgo|[AWEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON084.json)|
+|Eagle G2|AWEAPON085.sgo|[AWEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON085.json)|
+|KFF60 LS|AWEAPON086.sgo|[AWEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON086.json)|
+|MR99 Fang|AWEAPON087.sgo|[AWEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON087.json)|
+|Ptarmigan HA1|AWEAPON088.sgo|[AWEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON088.json)|
+|KFF60 RE|AWEAPON089.sgo|[AWEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON089.json)|
+|Pylon A1|AWEAPON090.sgo|[AWEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON090.json)|
+|Dunkel N224|AWEAPON091.sgo|[AWEAPON091.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON091.json)|
+|NP3-C|AWEAPON092.sgo|[AWEAPON092.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON092.json)|
+|Penetrator|AWEAPON093.sgo|[AWEAPON093.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON093.json)|
+|Dunkel N235|AWEAPON094.sgo|[AWEAPON094.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON094.json)|
+|Lysander F|AWEAPON095.sgo|[AWEAPON095.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON095.json)|
+|Ptarmigan HA2|AWEAPON096.sgo|[AWEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON096.json)|
+|Flounders FS|AWEAPON097.sgo|[AWEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON097.json)|
+|NP4-SA|AWEAPON098.sgo|[AWEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON098.json)|
+|Penetrator F|AWEAPON099.sgo|[AWEAPON099.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON099.json)|
+|KFF 70|AWEAPON100.sgo|[AWEAPON100.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON100.json)|
+|Lysander Z|AWEAPON101.sgo|[AWEAPON101.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON101.json)|
+|Ptarmigan HAZ|AWEAPON102.sgo|[AWEAPON102.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON102.json)|
+|MR100 Fang|AWEAPON103.sgo|[AWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON103.json)|
+|MR100 Fang|AWEAPON103.sgo|[AWEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON103.json)|
+|Dunkel N236R|EX_A_WEAPON003.sgo|[EX_A_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON003.json)|
+|KFF71 S|EX_A_WEAPON004.sgo|[EX_A_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON004.json)|
+|Lysander ZF|EX_B_WEAPON004.sgo|[EX_B_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON004.json)|
 
 ### Rocket Launchers
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|Grant M31|rocketlauncher01.sgo|[rocketlauncher01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/ROCKETLAUNCHER01.json)|
-|Leopard Guided Rocket Launcher|AWEAPON104.sgo|[AWEAPON104.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON104.json)|
-|Goliath D1|AWEAPON105.sgo|[AWEAPON105.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON105.json)|
-|Grant M32|AWEAPON106.sgo|[AWEAPON106.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON106.json)|
-|Cascade 1|AWEAPON107.sgo|[AWEAPON107.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON107.json)|
-|Grant M33|AWEAPON108.sgo|[AWEAPON108.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON108.json)|
-|E9 Hornet|AWEAPON109.sgo|[AWEAPON109.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON109.json)|
-|Volcano 6|AWEAPON110.sgo|[AWEAPON110.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON110.json)|
+|Grant M31|rocketlauncher01.sgo|[rocketlauncher01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/ROCKETLAUNCHER01.json)|
+|Leopard Guided Rocket Launcher|AWEAPON104.sgo|[AWEAPON104.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON104.json)|
+|Goliath D1|AWEAPON105.sgo|[AWEAPON105.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON105.json)|
+|Grant M32|AWEAPON106.sgo|[AWEAPON106.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON106.json)|
+|Cascade 1|AWEAPON107.sgo|[AWEAPON107.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON107.json)|
+|Grant M33|AWEAPON108.sgo|[AWEAPON108.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON108.json)|
+|E9 Hornet|AWEAPON109.sgo|[AWEAPON109.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON109.json)|
+|Volcano 6|AWEAPON110.sgo|[AWEAPON110.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON110.json)|
 |Leopard Guided Rocket Launcher M2|AWEAPON111.sgo|[AWEAPON111.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON111.json)|
-|Grant M40|AWEAPON112.sgo|[AWEAPON112.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON112.json)|
-|Goliath D2|AWEAPON113.sgo|[AWEAPON113.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON113.json)|
-|E10 Hornet|AWEAPON114.sgo|[AWEAPON114.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON114.json)|
-|Volcano V12|AWEAPON115.sgo|[AWEAPON115.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON115.json)|
-|Leopard Guided Rocket Launcher M3|AWEAPON116.sgo|[AWEAPON116.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON116.json)|
-|Cascade 2|AWEAPON117.sgo|[AWEAPON117.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON117.json)|
-|Grant M41|AWEAPON118.sgo|[AWEAPON118.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON118.json)|
-|Goliath D3|AWEAPON119.sgo|[AWEAPON119.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON119.json)|
-|Ibis Guided Rocket|AWEAPON120.sgo|[AWEAPON120.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON120.json)|
-|E11 Hornet|AWEAPON121.sgo|[AWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON121.json)|
-|Grant MA50|AWEAPON122.sgo|[AWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON122.json)|
-|Leopard Guided Rocket Launcher M4|AWEAPON123.sgo|[AWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON123.json)|
-|Cascade 3|AWEAPON124.sgo|[AWEAPON124.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON124.json)|
-|Grant M42S|AWEAPON125.sgo|[AWEAPON125.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON125.json)|
-|Volcano W20|AWEAPON126.sgo|[AWEAPON126.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON126.json)|
-|E12 Hornet|AWEAPON127.sgo|[AWEAPON127.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON127.json)|
-|Leopard Guided Rocket Launcher M9|AWEAPON128.sgo|[AWEAPON128.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON128.json)|
-|Goliath DMX|AWEAPON129.sgo|[AWEAPON129.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON129.json)|
-|Grant MT51|AWEAPON130.sgo|[AWEAPON130.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON130.json)|
-|Cascade FA|AWEAPON131.sgo|[AWEAPON131.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON131.json)|
-|Leopard Guided Rocket Launcher Model 0|AWEAPON132.sgo|[AWEAPON132.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON132.json)|
-|E20 Hornet|AWEAPON133.sgo|[AWEAPON133.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON133.json)|
-|Volcano W30|AWEAPON134.sgo|[AWEAPON134.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON134.json)|
-|Goliath ZD|AWEAPON135.sgo|[AWEAPON135.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON135.json)|
-|Grant MTX|AWEAPON136.sgo|[AWEAPON136.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON136.json)|
-|Goliath ZDXE|EX_A_WEAPON005.sgo|[EX_A_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON005.json)|
-|E21 Hornet|EX_B_WEAPON005.sgo|[EX_B_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON005.json)|
+|Grant M40|AWEAPON112.sgo|[AWEAPON112.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON112.json)|
+|Goliath D2|AWEAPON113.sgo|[AWEAPON113.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON113.json)|
+|E10 Hornet|AWEAPON114.sgo|[AWEAPON114.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON114.json)|
+|Volcano V12|AWEAPON115.sgo|[AWEAPON115.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON115.json)|
+|Leopard Guided Rocket Launcher M3|AWEAPON116.sgo|[AWEAPON116.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON116.json)|
+|Cascade 2|AWEAPON117.sgo|[AWEAPON117.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON117.json)|
+|Grant M41|AWEAPON118.sgo|[AWEAPON118.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON118.json)|
+|Goliath D3|AWEAPON119.sgo|[AWEAPON119.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON119.json)|
+|Ibis Guided Rocket|AWEAPON120.sgo|[AWEAPON120.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON120.json)|
+|E11 Hornet|AWEAPON121.sgo|[AWEAPON121.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON121.json)|
+|Grant MA50|AWEAPON122.sgo|[AWEAPON122.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON122.json)|
+|Leopard Guided Rocket Launcher M4|AWEAPON123.sgo|[AWEAPON123.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON123.json)|
+|Cascade 3|AWEAPON124.sgo|[AWEAPON124.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON124.json)|
+|Grant M42S|AWEAPON125.sgo|[AWEAPON125.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON125.json)|
+|Volcano W20|AWEAPON126.sgo|[AWEAPON126.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON126.json)|
+|E12 Hornet|AWEAPON127.sgo|[AWEAPON127.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON127.json)|
+|Leopard Guided Rocket Launcher M9|AWEAPON128.sgo|[AWEAPON128.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON128.json)|
+|Goliath DMX|AWEAPON129.sgo|[AWEAPON129.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON129.json)|
+|Grant MT51|AWEAPON130.sgo|[AWEAPON130.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON130.json)|
+|Cascade FA|AWEAPON131.sgo|[AWEAPON131.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON131.json)|
+|Leopard Guided Rocket Launcher Model 0|AWEAPON132.sgo|[AWEAPON132.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON132.json)|
+|E20 Hornet|AWEAPON133.sgo|[AWEAPON133.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON133.json)|
+|Volcano W30|AWEAPON134.sgo|[AWEAPON134.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON134.json)|
+|Goliath ZD|AWEAPON135.sgo|[AWEAPON135.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON135.json)|
+|Grant MTX|AWEAPON136.sgo|[AWEAPON136.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON136.json)|
+|Goliath ZDXE|EX_A_WEAPON005.sgo|[EX_A_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON005.json)|
+|E21 Hornet|EX_B_WEAPON005.sgo|[EX_B_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON005.json)|
 
 ### Missile Launchers
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|ME1 Emerald|missile_em0.sgo|[missile_em0.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/MISSILE_EM0.json)|
-|Air Tortoise 01|missile_skytt.sgo|[missile_skytt.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/MISSILE_SKYTT.json)|
-|MLRA|AWEAPON137.sgo|[AWEAPON137.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON137.json)|
-|ME2 Emerald|AWEAPON138.sgo|[AWEAPON138.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON138.json)|
-|FORK-A15|AWEAPON139.sgo|[AWEAPON139.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON139.json)|
-|Air Tortoise 02|AWEAPON140.sgo|[AWEAPON140.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON140.json)|
-|MLRA-2|AWEAPON141.sgo|[AWEAPON141.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON141.json)|
-|ME3 Emerald|AWEAPON142.sgo|[AWEAPON142.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON142.json)|
-|MLRA-30|AWEAPON143.sgo|[AWEAPON143.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON143.json)|
-|Prominence M1|AWEAPON144.sgo|[AWEAPON144.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON144.json)|
-|FORK-A20|AWEAPON145.sgo|[AWEAPON145.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON145.json)|
-|ME4 Emerald|AWEAPON146.sgo|[AWEAPON146.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON146.json)|
-|Air Tortoise ME|AWEAPON147.sgo|[AWEAPON147.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON147.json)|
-|MLRA-TW|AWEAPON148.sgo|[AWEAPON148.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON148.json)|
-|ME4R Emerald S|AWEAPON149.sgo|[AWEAPON149.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON149.json)|
-|Prominence M2|AWEAPON150.sgo|[AWEAPON150.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON150.json)|
-|FORK-X20|AWEAPON151.sgo|[AWEAPON151.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON151.json)|
-|MLRA-TF|AWEAPON152.sgo|[AWEAPON152.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON152.json)|
-|MEX5 Emerald|AWEAPON153.sgo|[AWEAPON153.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON153.json)|
-|Prominence MA|AWEAPON154.sgo|[AWEAPON154.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON154.json)|
-|MS Falcon|EX_B_WEAPON007.sgo|[EX_B_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON007.json)|
+|ME1 Emerald|missile_em0.sgo|[missile_em0.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/MISSILE_EM0.json)|
+|Air Tortoise 01|missile_skytt.sgo|[missile_skytt.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/MISSILE_SKYTT.json)|
+|MLRA|AWEAPON137.sgo|[AWEAPON137.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON137.json)|
+|ME2 Emerald|AWEAPON138.sgo|[AWEAPON138.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON138.json)|
+|FORK-A15|AWEAPON139.sgo|[AWEAPON139.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON139.json)|
+|Air Tortoise 02|AWEAPON140.sgo|[AWEAPON140.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON140.json)|
+|MLRA-2|AWEAPON141.sgo|[AWEAPON141.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON141.json)|
+|ME3 Emerald|AWEAPON142.sgo|[AWEAPON142.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON142.json)|
+|MLRA-30|AWEAPON143.sgo|[AWEAPON143.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON143.json)|
+|Prominence M1|AWEAPON144.sgo|[AWEAPON144.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON144.json)|
+|FORK-A20|AWEAPON145.sgo|[AWEAPON145.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON145.json)|
+|ME4 Emerald|AWEAPON146.sgo|[AWEAPON146.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON146.json)|
+|Air Tortoise ME|AWEAPON147.sgo|[AWEAPON147.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON147.json)|
+|MLRA-TW|AWEAPON148.sgo|[AWEAPON148.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON148.json)|
+|ME4R Emerald S|AWEAPON149.sgo|[AWEAPON149.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON149.json)|
+|Prominence M2|AWEAPON150.sgo|[AWEAPON150.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON150.json)|
+|FORK-X20|AWEAPON151.sgo|[AWEAPON151.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON151.json)|
+|MLRA-TF|AWEAPON152.sgo|[AWEAPON152.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON152.json)|
+|MEX5 Emerald|AWEAPON153.sgo|[AWEAPON153.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON153.json)|
+|Prominence MA|AWEAPON154.sgo|[AWEAPON154.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON154.json)|
+|MS Falcon|EX_B_WEAPON007.sgo|[EX_B_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON007.json)|
 
 ### Grenades
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|MG11|handgrenade01.sgo|[handgrenade01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/HANDGRENADE01.json)|
-|MG11J|handgrenade01j.sgo|[handgrenade01j.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/HANDGRENADE01J.json)|
-|DNG1|AWEAPON155.sgo|[AWEAPON155.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON155.json)|
-|MG12|AWEAPON156.sgo|[AWEAPON156.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON156.json)|
-|MG13|AWEAPON157.sgo|[AWEAPON157.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON157.json)|
-|MG13J|AWEAPON158.sgo|[AWEAPON158.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON158.json)|
-|MG14|AWEAPON159.sgo|[AWEAPON159.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON159.json)|
-|MG14J|AWEAPON160.sgo|[AWEAPON160.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON160.json)|
-|DNG2|AWEAPON161.sgo|[AWEAPON161.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON161.json)|
-|MG20|AWEAPON162.sgo|[AWEAPON162.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON162.json)|
-|MG21J|AWEAPON163.sgo|[AWEAPON163.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON163.json)|
-|DNG3|AWEAPON164.sgo|[AWEAPON164.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON164.json)|
-|Bound Grenade|AWEAPON165.sgo|[AWEAPON165.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON165.json)|
-|DNG9|AWEAPON166.sgo|[AWEAPON166.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON166.json)|
-|Grenade Launcher UM1|AWEAPON167.sgo|[AWEAPON167.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON167.json)|
-|Grenade Launcher UM1-J|AWEAPON168.sgo|[AWEAPON168.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON168.json)|
-|Stampede M1|AWEAPON169.sgo|[AWEAPON169.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON169.json)|
-|Grenade Launcher UM2|AWEAPON170.sgo|[AWEAPON170.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON170.json)|
-|Grenade Launcher UM2-J|AWEAPON171.sgo|[AWEAPON171.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON171.json)|
-|Grenade Launcher UMRA|AWEAPON172.sgo|[AWEAPON172.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON172.json)|
-|Grenade Launcher UM3-J|AWEAPON173.sgo|[AWEAPON173.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON173.json)|
-|Splash Grenade|AWEAPON174.sgo|[AWEAPON174.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON174.json)|
-|Sticky Grenade Prototype|AWEAPON175.sgo|[AWEAPON175.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON175.json)|
-|Grenade Launcher UM4|AWEAPON176.sgo|[AWEAPON176.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON176.json)|
-|BRUTE-J Triple Grenade Launcher|AWEAPON177.sgo|[AWEAPON177.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON177.json)|
-|Flame Geyser|AWEAPON178.sgo|[AWEAPON178.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON178.json)|
-|Splash Grenade α|AWEAPON179.sgo|[AWEAPON179.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON179.json)|
-|Volatile Napalm D|AWEAPON180.sgo|[AWEAPON180.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON180.json)|
-|Triple Grenade Launcher BRUTE|AWEAPON181.sgo|[AWEAPON181.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON181.json)|
-|Sticky Grenade|AWEAPON182.sgo|[AWEAPON182.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON182.json)|
-|Grenade Launcher UM5|AWEAPON183.sgo|[AWEAPON183.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON183.json)|
-|Stampede M2|AWEAPON184.sgo|[AWEAPON184.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON184.json)|
-|Twin Grenade Launcher CRUMBLE|AWEAPON185.sgo|[AWEAPON185.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON185.json)|
-|Volcanic Napalm|AWEAPON186.sgo|[AWEAPON186.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON186.json)|
-|Sticky Grenade α|AWEAPON187.sgo|[AWEAPON187.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON187.json)|
-|Grenade Launcher UMAX|AWEAPON188.sgo|[AWEAPON188.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON188.json)|
-|Flame Geyser DA|AWEAPON189.sgo|[AWEAPON189.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON189.json)|
-|Stampede XM|AWEAPON190.sgo|[AWEAPON190.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON190.json)|
-|Volatile Napalm ZD|AWEAPON191.sgo|[AWEAPON191.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON191.json)|
-|Grenade Launcher UMAZ|AWEAPON192.sgo|[AWEAPON192.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON192.json)|
-|Flame Geyser F|EX_A_WEAPON006.sgo|[EX_A_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON006.json)|
-|Stampede XAM|EX_B_WEAPON006.sgo|[EX_B_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON006.json)|
+|MG11|handgrenade01.sgo|[handgrenade01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/HANDGRENADE01.json)|
+|MG11J|handgrenade01j.sgo|[handgrenade01j.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/HANDGRENADE01J.json)|
+|DNG1|AWEAPON155.sgo|[AWEAPON155.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON155.json)|
+|MG12|AWEAPON156.sgo|[AWEAPON156.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON156.json)|
+|MG13|AWEAPON157.sgo|[AWEAPON157.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON157.json)|
+|MG13J|AWEAPON158.sgo|[AWEAPON158.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON158.json)|
+|MG14|AWEAPON159.sgo|[AWEAPON159.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON159.json)|
+|MG14J|AWEAPON160.sgo|[AWEAPON160.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON160.json)|
+|DNG2|AWEAPON161.sgo|[AWEAPON161.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON161.json)|
+|MG20|AWEAPON162.sgo|[AWEAPON162.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON162.json)|
+|MG21J|AWEAPON163.sgo|[AWEAPON163.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON163.json)|
+|DNG3|AWEAPON164.sgo|[AWEAPON164.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON164.json)|
+|Bound Grenade|AWEAPON165.sgo|[AWEAPON165.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON165.json)|
+|DNG9|AWEAPON166.sgo|[AWEAPON166.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON166.json)|
+|Grenade Launcher UM1|AWEAPON167.sgo|[AWEAPON167.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON167.json)|
+|Grenade Launcher UM1-J|AWEAPON168.sgo|[AWEAPON168.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON168.json)|
+|Stampede M1|AWEAPON169.sgo|[AWEAPON169.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON169.json)|
+|Grenade Launcher UM2|AWEAPON170.sgo|[AWEAPON170.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON170.json)|
+|Grenade Launcher UM2-J|AWEAPON171.sgo|[AWEAPON171.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON171.json)|
+|Grenade Launcher UMRA|AWEAPON172.sgo|[AWEAPON172.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON172.json)|
+|Grenade Launcher UM3-J|AWEAPON173.sgo|[AWEAPON173.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON173.json)|
+|Splash Grenade|AWEAPON174.sgo|[AWEAPON174.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON174.json)|
+|Sticky Grenade Prototype|AWEAPON175.sgo|[AWEAPON175.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON175.json)|
+|Grenade Launcher UM4|AWEAPON176.sgo|[AWEAPON176.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON176.json)|
+|BRUTE-J Triple Grenade Launcher|AWEAPON177.sgo|[AWEAPON177.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON177.json)|
+|Flame Geyser|AWEAPON178.sgo|[AWEAPON178.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON178.json)|
+|Splash Grenade α|AWEAPON179.sgo|[AWEAPON179.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON179.json)|
+|Volatile Napalm D|AWEAPON180.sgo|[AWEAPON180.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON180.json)|
+|Triple Grenade Launcher BRUTE|AWEAPON181.sgo|[AWEAPON181.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON181.json)|
+|Sticky Grenade|AWEAPON182.sgo|[AWEAPON182.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON182.json)|
+|Grenade Launcher UM5|AWEAPON183.sgo|[AWEAPON183.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON183.json)|
+|Stampede M2|AWEAPON184.sgo|[AWEAPON184.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON184.json)|
+|Twin Grenade Launcher CRUMBLE|AWEAPON185.sgo|[AWEAPON185.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON185.json)|
+|Volcanic Napalm|AWEAPON186.sgo|[AWEAPON186.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON186.json)|
+|Sticky Grenade α|AWEAPON187.sgo|[AWEAPON187.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON187.json)|
+|Grenade Launcher UMAX|AWEAPON188.sgo|[AWEAPON188.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON188.json)|
+|Flame Geyser DA|AWEAPON189.sgo|[AWEAPON189.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON189.json)|
+|Stampede XM|AWEAPON190.sgo|[AWEAPON190.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON190.json)|
+|Volatile Napalm ZD|AWEAPON191.sgo|[AWEAPON191.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON191.json)|
+|Grenade Launcher UMAZ|AWEAPON192.sgo|[AWEAPON192.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON192.json)|
+|Flame Geyser F|EX_A_WEAPON006.sgo|[EX_A_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON006.json)|
+|Stampede XAM|EX_B_WEAPON006.sgo|[EX_B_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON006.json)|
 
 ### Special Weapons
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|Acid Shower Prototype|AWEAPON193.sgo|[AWEAPON193.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON193.json)|
-|Acid Gun|AWEAPON194.sgo|[AWEAPON194.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON194.json)|
-|Acid Shower|AWEAPON195.sgo|[AWEAPON195.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON195.json)|
-|Wide Acid Gun|AWEAPON196.sgo|[AWEAPON196.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON196.json)|
-|Super Acid Gun|AWEAPON197.sgo|[AWEAPON197.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON197.json)|
-|Burner|AWEAPON198.sgo|[AWEAPON198.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON198.json)|
-|Flamethrower|AWEAPON199.sgo|[AWEAPON199.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON199.json)|
-|Flamethrower α|AWEAPON200.sgo|[AWEAPON200.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON200.json)|
-|Flame Cannon|AWEAPON201.sgo|[AWEAPON201.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON201.json)|
-|Magma Cannon|AWEAPON202.sgo|[AWEAPON202.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON202.json)|
-|Firecracker 1|AWEAPON203.sgo|[AWEAPON203.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON203.json)|
-|Firecracker 2|AWEAPON204.sgo|[AWEAPON204.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON204.json)|
-|Firecracker 3|AWEAPON205.sgo|[AWEAPON205.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON205.json)|
-|Firecracker 4|AWEAPON206.sgo|[AWEAPON206.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON206.json)|
-|Firecracker 0|AWEAPON207.sgo|[AWEAPON207.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON207.json)|
-|H88 Bound Gun|AWEAPON208.sgo|[AWEAPON208.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON208.json)|
-|HR89 Bound Gun|AWEAPON209.sgo|[AWEAPON209.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON209.json)|
-|HL90 Bound Gun|AWEAPON210.sgo|[AWEAPON210.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON210.json)|
-|HS99  Bound Gun|AWEAPON211.sgo|[AWEAPON211.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON211.json)|
-|HX50 Bound Shotgun|AWEAPON212.sgo|[AWEAPON212.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON212.json)|
-|C20 Bomb|AWEAPON213.sgo|[AWEAPON213.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON213.json)|
-|C21 Bomb|AWEAPON214.sgo|[AWEAPON214.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON214.json)|
-|CX Special Bomb|AWEAPON215.sgo|[AWEAPON215.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON215.json)|
-|C30 Bomb|AWEAPON216.sgo|[AWEAPON216.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON216.json)|
-|C70 Bomb|AWEAPON217.sgo|[AWEAPON217.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON217.json)|
-|Impulse Y8|AWEAPON218.sgo|[AWEAPON218.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON218.json)|
-|Y9 Anti-Aircraft Impulse|AWEAPON219.sgo|[AWEAPON219.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON219.json)|
-|Y10 Impulse|AWEAPON220.sgo|[AWEAPON220.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON220.json)|
-|Y10 Anti-Aircraft Impulse|AWEAPON221.sgo|[AWEAPON221.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON221.json)|
-|Y10 Wide Impulse|AWEAPON222.sgo|[AWEAPON222.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON222.json)|
-|Y11 Impulse|AWEAPON223.sgo|[AWEAPON223.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON223.json)|
-|Y11 Anti-Aircraft Impulse|AWEAPON224.sgo|[AWEAPON224.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON224.json)|
-|Y20 Impulse|AWEAPON225.sgo|[AWEAPON225.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON225.json)|
-|YDX Anti-Aircraft Impulse|AWEAPON226.sgo|[AWEAPON226.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON226.json)|
-|YDX Strike Impulse|AWEAPON227.sgo|[AWEAPON227.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON227.json)|
-|Y21 Impulse|AWEAPON228.sgo|[AWEAPON228.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON228.json)|
-|Proto Reverser|AWEAPON229.sgo|[AWEAPON229.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON229.json)|
-|Reverser|AWEAPON230.sgo|[AWEAPON230.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON230.json)|
-|Reverse Gun|AWEAPON231.sgo|[AWEAPON231.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON231.json)|
-|High Cycle Reverser|AWEAPON232.sgo|[AWEAPON232.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON232.json)|
-|Reverser M2|AWEAPON233.sgo|[AWEAPON233.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON233.json)|
-|Reverse Shooter T1|AWEAPON234.sgo|[AWEAPON234.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON234.json)|
-|Reverser M3|AWEAPON235.sgo|[AWEAPON235.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON235.json)|
-|Reverse Bomber|AWEAPON236.sgo|[AWEAPON236.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON236.json)|
-|High Cycle Reverser D|AWEAPON237.sgo|[AWEAPON237.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON237.json)|
-|Reverse Shooter T2|AWEAPON238.sgo|[AWEAPON238.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON238.json)|
-|Reverser X|AWEAPON239.sgo|[AWEAPON239.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON239.json)|
-|Reverse Shooter X|AWEAPON240.sgo|[AWEAPON240.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON240.json)|
-|High Cycle Reverser ZD|AWEAPON241.sgo|[AWEAPON241.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON241.json)|
+|Acid Shower Prototype|AWEAPON193.sgo|[AWEAPON193.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON193.json)|
+|Acid Gun|AWEAPON194.sgo|[AWEAPON194.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON194.json)|
+|Acid Shower|AWEAPON195.sgo|[AWEAPON195.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON195.json)|
+|Wide Acid Gun|AWEAPON196.sgo|[AWEAPON196.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON196.json)|
+|Super Acid Gun|AWEAPON197.sgo|[AWEAPON197.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON197.json)|
+|Burner|AWEAPON198.sgo|[AWEAPON198.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON198.json)|
+|Flamethrower|AWEAPON199.sgo|[AWEAPON199.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON199.json)|
+|Flamethrower α|AWEAPON200.sgo|[AWEAPON200.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON200.json)|
+|Flame Cannon|AWEAPON201.sgo|[AWEAPON201.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON201.json)|
+|Magma Cannon|AWEAPON202.sgo|[AWEAPON202.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON202.json)|
+|Firecracker 1|AWEAPON203.sgo|[AWEAPON203.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON203.json)|
+|Firecracker 2|AWEAPON204.sgo|[AWEAPON204.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON204.json)|
+|Firecracker 3|AWEAPON205.sgo|[AWEAPON205.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON205.json)|
+|Firecracker 4|AWEAPON206.sgo|[AWEAPON206.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON206.json)|
+|Firecracker 0|AWEAPON207.sgo|[AWEAPON207.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON207.json)|
+|H88 Bound Gun|AWEAPON208.sgo|[AWEAPON208.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON208.json)|
+|HR89 Bound Gun|AWEAPON209.sgo|[AWEAPON209.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON209.json)|
+|HL90 Bound Gun|AWEAPON210.sgo|[AWEAPON210.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON210.json)|
+|HS99  Bound Gun|AWEAPON211.sgo|[AWEAPON211.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON211.json)|
+|HX50 Bound Shotgun|AWEAPON212.sgo|[AWEAPON212.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON212.json)|
+|C20 Bomb|AWEAPON213.sgo|[AWEAPON213.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON213.json)|
+|C21 Bomb|AWEAPON214.sgo|[AWEAPON214.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON214.json)|
+|CX Special Bomb|AWEAPON215.sgo|[AWEAPON215.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON215.json)|
+|C30 Bomb|AWEAPON216.sgo|[AWEAPON216.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON216.json)|
+|C70 Bomb|AWEAPON217.sgo|[AWEAPON217.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON217.json)|
+|Impulse Y8|AWEAPON218.sgo|[AWEAPON218.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON218.json)|
+|Y9 Anti-Aircraft Impulse|AWEAPON219.sgo|[AWEAPON219.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON219.json)|
+|Y10 Impulse|AWEAPON220.sgo|[AWEAPON220.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON220.json)|
+|Y10 Anti-Aircraft Impulse|AWEAPON221.sgo|[AWEAPON221.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON221.json)|
+|Y10 Wide Impulse|AWEAPON222.sgo|[AWEAPON222.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON222.json)|
+|Y11 Impulse|AWEAPON223.sgo|[AWEAPON223.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON223.json)|
+|Y11 Anti-Aircraft Impulse|AWEAPON224.sgo|[AWEAPON224.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON224.json)|
+|Y20 Impulse|AWEAPON225.sgo|[AWEAPON225.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON225.json)|
+|YDX Anti-Aircraft Impulse|AWEAPON226.sgo|[AWEAPON226.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON226.json)|
+|YDX Strike Impulse|AWEAPON227.sgo|[AWEAPON227.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON227.json)|
+|Y21 Impulse|AWEAPON228.sgo|[AWEAPON228.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON228.json)|
+|Proto Reverser|AWEAPON229.sgo|[AWEAPON229.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON229.json)|
+|Reverser|AWEAPON230.sgo|[AWEAPON230.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON230.json)|
+|Reverse Gun|AWEAPON231.sgo|[AWEAPON231.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON231.json)|
+|High Cycle Reverser|AWEAPON232.sgo|[AWEAPON232.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON232.json)|
+|Reverser M2|AWEAPON233.sgo|[AWEAPON233.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON233.json)|
+|Reverse Shooter T1|AWEAPON234.sgo|[AWEAPON234.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON234.json)|
+|Reverser M3|AWEAPON235.sgo|[AWEAPON235.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON235.json)|
+|Reverse Bomber|AWEAPON236.sgo|[AWEAPON236.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON236.json)|
+|High Cycle Reverser D|AWEAPON237.sgo|[AWEAPON237.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON237.json)|
+|Reverse Shooter T2|AWEAPON238.sgo|[AWEAPON238.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON238.json)|
+|Reverser X|AWEAPON239.sgo|[AWEAPON239.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON239.json)|
+|Reverse Shooter X|AWEAPON240.sgo|[AWEAPON240.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON240.json)|
+|High Cycle Reverser ZD|AWEAPON241.sgo|[AWEAPON241.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON241.json)|
 
 ### Support Equipment
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|Lightweight Protector|AWEAPON242.sgo|[AWEAPON242.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON242.json)|
-|Liquid Armor|AWEAPON243.sgo|[AWEAPON243.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON243.json)|
-|Solid Protector|AWEAPON244.sgo|[AWEAPON244.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON244.json)|
-|Hybrid Protector|AWEAPON245.sgo|[AWEAPON245.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON245.json)|
-|Lightweight Liquid Armor|AWEAPON246.sgo|[AWEAPON246.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON246.json)|
-|Under Assist|AWEAPON247.sgo|[AWEAPON247.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON247.json)|
-|Lightweight Protector E2|AWEAPON248.sgo|[AWEAPON248.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON248.json)|
-|Perfect Liquid Armor|AWEAPON249.sgo|[AWEAPON249.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON249.json)|
-|Hybrid Liquid Armor|AWEAPON250.sgo|[AWEAPON250.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON250.json)|
-|Explosion-proof Suit|AWEAPON251.sgo|[AWEAPON251.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON251.json)|
-|Hybrid Protector E2|AWEAPON252.sgo|[AWEAPON252.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON252.json)|
-|Under Assist E2|AWEAPON253.sgo|[AWEAPON253.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON253.json)|
-|Lightweight Liquid Armor E2|AWEAPON254.sgo|[AWEAPON254.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON254.json)|
-|Lightweight Protector E3|AWEAPON255.sgo|[AWEAPON255.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON255.json)|
-|Hybrid Explosion-proof Suit|AWEAPON256.sgo|[AWEAPON256.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON256.json)|
-|Under Assist E3|AWEAPON257.sgo|[AWEAPON257.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON257.json)|
-|Lightweight Liquid Armor E3|AWEAPON258.sgo|[AWEAPON258.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON258.json)|
-|Hybrid Protector E9|AWEAPON259.sgo|[AWEAPON259.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON259.json)|
-|Multiple Lock-on Device L1|AWEAPON260.sgo|[AWEAPON260.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON260.json)|
-|Radar Support System|AWEAPON261.sgo|[AWEAPON261.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON261.json)|
-|Multiple Lock-on Device L2|AWEAPON262.sgo|[AWEAPON262.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON262.json)|
-|E2 Radar Support System|AWEAPON263.sgo|[AWEAPON263.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON263.json)|
-|Multiple Lock-on Device L3|AWEAPON264.sgo|[AWEAPON264.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON264.json)|
-|E3 Radar Support System|AWEAPON265.sgo|[AWEAPON265.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON265.json)|
-|Multiple Lock-on Device LX|AWEAPON266.sgo|[AWEAPON266.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON266.json)|
-|EX Radar Support System|AWEAPON267.sgo|[AWEAPON267.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON267.json)|
-|Relief Assistance Equipment1|AWEAPON268.sgo|[AWEAPON268.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON268.json)|
-|Relief Assistance Equipment2|AWEAPON269.sgo|[AWEAPON269.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON269.json)|
-|Relief Assistance Equipment3|AWEAPON270.sgo|[AWEAPON270.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON270.json)|
-|Relief Assistance Equipment4|AWEAPON271.sgo|[AWEAPON271.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON271.json)|
-|Relief Assistance Equipment5|AWEAPON272.sgo|[AWEAPON272.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON272.json)|
-|Probe Type S|DLC_ASUPPORT_PICKUP.sgo|[DLC_ASUPPORT_PICKUP.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_ASUPPORT_PICKUP.json)|
-|Probe Type 1|AWEAPON273.sgo|[AWEAPON273.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON273.json)|
-|Probe Type 2|AWEAPON274.sgo|[AWEAPON274.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON274.json)|
-|Probe Type 3|AWEAPON275.sgo|[AWEAPON275.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON275.json)|
-|Probe Type 4|AWEAPON276.sgo|[AWEAPON276.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON276.json)|
-|Probe Type 5|AWEAPON277.sgo|[AWEAPON277.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON277.json)|
-|Lightweight Liquid Armor E9|EX_A_WEAPON007.sgo|[EX_A_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_A_WEAPON007.json)|
-|Special Recovery Device|EX_B_WEAPON008.sgo|[EX_B_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON008.json)|
-|Hybrid Protector XE|EX_B_WEAPON009.sgo|[EX_B_WEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/EX_B_WEAPON009.json)|
+|Lightweight Protector|AWEAPON242.sgo|[AWEAPON242.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON242.json)|
+|Liquid Armor|AWEAPON243.sgo|[AWEAPON243.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON243.json)|
+|Solid Protector|AWEAPON244.sgo|[AWEAPON244.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON244.json)|
+|Hybrid Protector|AWEAPON245.sgo|[AWEAPON245.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON245.json)|
+|Lightweight Liquid Armor|AWEAPON246.sgo|[AWEAPON246.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON246.json)|
+|Under Assist|AWEAPON247.sgo|[AWEAPON247.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON247.json)|
+|Lightweight Protector E2|AWEAPON248.sgo|[AWEAPON248.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON248.json)|
+|Perfect Liquid Armor|AWEAPON249.sgo|[AWEAPON249.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON249.json)|
+|Hybrid Liquid Armor|AWEAPON250.sgo|[AWEAPON250.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON250.json)|
+|Explosion-proof Suit|AWEAPON251.sgo|[AWEAPON251.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON251.json)|
+|Hybrid Protector E2|AWEAPON252.sgo|[AWEAPON252.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON252.json)|
+|Under Assist E2|AWEAPON253.sgo|[AWEAPON253.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON253.json)|
+|Lightweight Liquid Armor E2|AWEAPON254.sgo|[AWEAPON254.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON254.json)|
+|Lightweight Protector E3|AWEAPON255.sgo|[AWEAPON255.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON255.json)|
+|Hybrid Explosion-proof Suit|AWEAPON256.sgo|[AWEAPON256.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON256.json)|
+|Under Assist E3|AWEAPON257.sgo|[AWEAPON257.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON257.json)|
+|Lightweight Liquid Armor E3|AWEAPON258.sgo|[AWEAPON258.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON258.json)|
+|Hybrid Protector E9|AWEAPON259.sgo|[AWEAPON259.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON259.json)|
+|Multiple Lock-on Device L1|AWEAPON260.sgo|[AWEAPON260.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON260.json)|
+|Radar Support System|AWEAPON261.sgo|[AWEAPON261.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON261.json)|
+|Multiple Lock-on Device L2|AWEAPON262.sgo|[AWEAPON262.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON262.json)|
+|E2 Radar Support System|AWEAPON263.sgo|[AWEAPON263.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON263.json)|
+|Multiple Lock-on Device L3|AWEAPON264.sgo|[AWEAPON264.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON264.json)|
+|E3 Radar Support System|AWEAPON265.sgo|[AWEAPON265.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON265.json)|
+|Multiple Lock-on Device LX|AWEAPON266.sgo|[AWEAPON266.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON266.json)|
+|EX Radar Support System|AWEAPON267.sgo|[AWEAPON267.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON267.json)|
+|Relief Assistance Equipment1|AWEAPON268.sgo|[AWEAPON268.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON268.json)|
+|Relief Assistance Equipment2|AWEAPON269.sgo|[AWEAPON269.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON269.json)|
+|Relief Assistance Equipment3|AWEAPON270.sgo|[AWEAPON270.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON270.json)|
+|Relief Assistance Equipment4|AWEAPON271.sgo|[AWEAPON271.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON271.json)|
+|Relief Assistance Equipment5|AWEAPON272.sgo|[AWEAPON272.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON272.json)|
+|Probe Type S|DLC_ASUPPORT_PICKUP.sgo|[DLC_ASUPPORT_PICKUP.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/DLC_ASUPPORT_PICKUP.json)|
+|Probe Type 1|AWEAPON273.sgo|[AWEAPON273.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON273.json)|
+|Probe Type 2|AWEAPON274.sgo|[AWEAPON274.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON274.json)|
+|Probe Type 3|AWEAPON275.sgo|[AWEAPON275.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON275.json)|
+|Probe Type 4|AWEAPON276.sgo|[AWEAPON276.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON276.json)|
+|Probe Type 5|AWEAPON277.sgo|[AWEAPON277.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON277.json)|
+|Lightweight Liquid Armor E9|EX_A_WEAPON007.sgo|[EX_A_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_A_WEAPON007.json)|
+|Special Recovery Device|EX_B_WEAPON008.sgo|[EX_B_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON008.json)|
+|Hybrid Protector XE|EX_B_WEAPON009.sgo|[EX_B_WEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EX_B_WEAPON009.json)|
 
 ### Bikes
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|OMEGA Free Bike|DLC_VEHICLE_BIKE.SGO|[DLC_VEHICLE_BIKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_VEHICLE_BIKE.json)|
-|Free Bike 1|AWEAPON278.sgo|[AWEAPON278.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON278.json)|
-|Free Bike G1|AWEAPON279.sgo|[AWEAPON279.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON279.json)|
-|Free Bike Mad Custom|AWEAPON280.sgo|[AWEAPON280.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON280.json)|
-|Free Bike 2|AWEAPON281.sgo|[AWEAPON281.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON281.json)|
-|Free Bike War Custom|AWEAPON282.sgo|[AWEAPON282.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON282.json)|
-|Type-X Free Bike|AWEAPON283.sgo|[AWEAPON283.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON283.json)|
-|Free Bike Hell Custom|AWEAPON284.sgo|[AWEAPON284.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON284.json)|
-|Type-Z Free Bike|AWEAPON285.sgo|[AWEAPON285.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON285.json)|
+|OMEGA Free Bike|DLC_VEHICLE_BIKE.SGO|[DLC_VEHICLE_BIKE.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/DLC_VEHICLE_BIKE.json)|
+|Free Bike 1|AWEAPON278.sgo|[AWEAPON278.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON278.json)|
+|Free Bike G1|AWEAPON279.sgo|[AWEAPON279.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON279.json)|
+|Free Bike Mad Custom|AWEAPON280.sgo|[AWEAPON280.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON280.json)|
+|Free Bike 2|AWEAPON281.sgo|[AWEAPON281.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON281.json)|
+|Free Bike War Custom|AWEAPON282.sgo|[AWEAPON282.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON282.json)|
+|Type-X Free Bike|AWEAPON283.sgo|[AWEAPON283.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON283.json)|
+|Free Bike Hell Custom|AWEAPON284.sgo|[AWEAPON284.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON284.json)|
+|Type-Z Free Bike|AWEAPON285.sgo|[AWEAPON285.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON285.json)|
 
 ### Tanks (Ranger)
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|Light Truck|DLC_VEHICLE_TRUK.sgo|[DLC_VEHICLE_TRUK.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_VEHICLE_TRUK.json)|
-|Blacker 4.1|DLC_VEHICLE_TANK41.sgo|[DLC_VEHICLE_TANK41.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/DLC_VEHICLE_TANK41.json)|
-|Epsilon Self-Propelled Railgun|AWEAPON286.sgo|[AWEAPON286.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON286.json)|
-|EMC|AWEAPON287.sgo|[AWEAPON287.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON287.json)|
-|Epsilon Self-Propelled Railgun M2|AWEAPON288.sgo|[AWEAPON288.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON288.json)|
-|Menace Self-Propelled Railgun|AWEAPON289.sgo|[AWEAPON289.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON289.json)|
-|Menace Self-Propelled Railgun M2|AWEAPON290.sgo|[AWEAPON290.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON290.json)|
-|Menace 4D Self-Propelled Railgun|AWEAPON291.sgo|[AWEAPON291.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON291.json)|
-|EMCS|AWEAPON292.sgo|[AWEAPON292.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON292.json)|
-|Epsilon Blast Proto Railgun|AWEAPON293.sgo|[AWEAPON293.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON293.json)|
-|Epsilon Blast Self-Propelled Railgun|AWEAPON294.sgo|[AWEAPON294.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON294.json)|
-|EMCX|AWEAPON295.sgo|[AWEAPON295.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON295.json)|
+|Light Truck|DLC_VEHICLE_TRUK.sgo|[DLC_VEHICLE_TRUK.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/DLC_VEHICLE_TRUK.json)|
+|Blacker 4.1|DLC_VEHICLE_TANK41.sgo|[DLC_VEHICLE_TANK41.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/DLC_VEHICLE_TANK41.json)|
+|Epsilon Self-Propelled Railgun|AWEAPON286.sgo|[AWEAPON286.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON286.json)|
+|EMC|AWEAPON287.sgo|[AWEAPON287.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON287.json)|
+|Epsilon Self-Propelled Railgun M2|AWEAPON288.sgo|[AWEAPON288.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON288.json)|
+|Menace Self-Propelled Railgun|AWEAPON289.sgo|[AWEAPON289.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON289.json)|
+|Menace Self-Propelled Railgun M2|AWEAPON290.sgo|[AWEAPON290.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON290.json)|
+|Menace 4D Self-Propelled Railgun|AWEAPON291.sgo|[AWEAPON291.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON291.json)|
+|EMCS|AWEAPON292.sgo|[AWEAPON292.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON292.json)|
+|Epsilon Blast Proto Railgun|AWEAPON293.sgo|[AWEAPON293.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON293.json)|
+|Epsilon Blast Self-Propelled Railgun|AWEAPON294.sgo|[AWEAPON294.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON294.json)|
+|EMCX|AWEAPON295.sgo|[AWEAPON295.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON295.json)|
 
 ### Helicopters (Ranger)
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-|N9 Eros|AWEAPON296.sgo|[AWEAPON296.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON296.json)|
-|EF31 Nereid|AWEAPON297.sgo|[AWEAPON297.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON297.json)|
-|HU04 Brute|AWEAPON298.sgo|[AWEAPON298.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON298.json)|
-|EF31 Nereid 2|AWEAPON299.sgo|[AWEAPON299.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON299.json)|
-|HU04 Brute Hell Flame|AWEAPON300.sgo|[AWEAPON300.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON300.json)|
-|EF31 Fire Nereid|AWEAPON301.sgo|[AWEAPON301.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON301.json)|
-|HU04 Brute D7|AWEAPON302.sgo|[AWEAPON302.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON302.json)|
-|EF31 Nereid S|AWEAPON303.sgo|[AWEAPON303.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON303.json)|
-|HU04 Brute SA9|AWEAPON304.sgo|[AWEAPON304.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON304.json)|
-|EF31 Nereid Angel|AWEAPON305.sgo|[AWEAPON305.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapons/AWEAPON305.json)|
+|N9 Eros|AWEAPON296.sgo|[AWEAPON296.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON296.json)|
+|EF31 Nereid|AWEAPON297.sgo|[AWEAPON297.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON297.json)|
+|HU04 Brute|AWEAPON298.sgo|[AWEAPON298.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON298.json)|
+|EF31 Nereid 2|AWEAPON299.sgo|[AWEAPON299.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON299.json)|
+|HU04 Brute Hell Flame|AWEAPON300.sgo|[AWEAPON300.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON300.json)|
+|EF31 Fire Nereid|AWEAPON301.sgo|[AWEAPON301.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON301.json)|
+|HU04 Brute D7|AWEAPON302.sgo|[AWEAPON302.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON302.json)|
+|EF31 Nereid S|AWEAPON303.sgo|[AWEAPON303.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON303.json)|
+|HU04 Brute SA9|AWEAPON304.sgo|[AWEAPON304.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON304.json)|
+|EF31 Nereid Angel|AWEAPON305.sgo|[AWEAPON305.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/AWEAPON305.json)|
 
 ## Wing Diver
 [Short Range](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#short-range)   
