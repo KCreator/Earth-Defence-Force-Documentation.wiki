@@ -1434,46 +1434,46 @@ all you have to do is remove the s in weapons ie:
 ## Vehicle Weapons
 |Weapon Name|SGO Path|Link to JSON|
 |---|---|---|
-|Fuel|v_fuel01.sgo|[v_fuel01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_fuel01.json)|
-|Meltgun|v_505tank_puke.sgo|[v_505tank_puke.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_505tank_puke.json)|
-|Unguided Bomb|v_409heli_bomb01.sgo|[v_409heli_bomb01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_409heli_bomb01.json)|
-|Helicopter Gatling Gun (Right)|v_506heli_gatling01_r.sgo|[v_506heli_gatling01_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_506heli_gatling01_r.sgo)|
-|Helicopter Gatling Gun (Left)|v_506heli_gatling01_l.sgo|[v_506heli_gatling01_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_506heli_gatling01_l.sgo)|
-|Light Machine Gun (Left)|v_503_bike_gun_l.sgo|[v_503_bike_gun_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_l.json)|
-|Light Machine Gun (Right)|v_503_bike_gun_r.sgo|[v_503_bike_gun_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_gun_r.json)|
+|Fuel|V_FUEL01.sgo|[V_FUEL01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_FUEL01.json)|
+|Meltgun|V_505TANK_PUKE.sgo|[V_505TANK_PUKE.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_505TANK_PUKE.json)|
+|Unguided Bomb|V_409HELI_BOMB01.sgo|[V_409HELI_BOMB01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_409HELI_BOMB01.json)|
+|Helicopter Gatling Gun (Right)|V_506HELI_GATLING01_R.sgo|[V_506HELI_GATLING01_R.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_506HELI_GATLING01_R.sgo)|
+|Helicopter Gatling Gun (Left)|V_506HELI_GATLING01_L.sgo|[V_506HELI_GATLING01_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_506HELI_GATLING01_L.sgo)|
+|Light Machine Gun (Left)|V_503_BIKE_GUN_L.sgo|[V_503_BIKE_GUN_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_GUN_L.json)|
+|Light Machine Gun (Right)|V_503_BIKE_GUN_R.sgo|[V_503_BIKE_GUN_R.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_GUN_R.json)|
 |OMEGA Bike Lazer (Left)|V_503_BIKE_LASER_L.SGO|[V_503_BIKE_LASER_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_LASER_L.json)|
 |OMEGA Bike Lazer (Right)|V_503_BIKE_LASER_R.SGO|[V_503_BIKE_LASER_R.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_LASER_R.json)|
-|Railgun|v_403tank_cannon01.sgo|[v_403tank_cannon01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon01.json)
-|B651 Main Cannon|v_404bigtank_mainCannon.sgo|[v_404bigtank_mainCannon.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_404bigtank_mainCannon.sgo)
-|Menace Electromagnetic Launcher|v_403tank_cannon02.sgo|[v_403tank_cannon02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon02.json)
-|Epsilon Blast|v_403tank_cannon03.sgo|[v_403tank_cannon03.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_403tank_cannon03.json)
-|Force Saber (Left)|v_503_bike_laser_l.sgo|[v_503_bike_laser_l.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_laser_l.json)
-|Force Saber (Right)|v_503_bike_laser_r.sgo|[v_503_bike_laser_r.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/v_503_bike_laser_r.json)
+|Railgun|V_403TANK_CANNON01.sgo|[V_403TANK_CANNON01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_403TANK_CANNON01.json)
+|B651 Main Cannon|V_404BIGTANK_MAINCANNON.sgo|[V_404BIGTANK_MAINCANNON.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_404BIGTANK_MAINCANNON.sgo)
+|Menace Electromagnetic Launcher|V_403TANK_CANNON02.sgo|[V_403TANK_CANNON02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_403TANK_CANNON02.json)
+|Epsilon Blast|V_403TANK_CANNON03.sgo|[V_403TANK_CANNON03.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_403TANK_CANNON03.json)
+|Force Saber (Left)|V_503_BIKE_LASER_L.sgo|[V_503_BIKE_LASER_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_LASER_L.json)
+|Force Saber (Right)|V_503_BIKE_LASER_R.sgo|[V_503_BIKE_LASER_R.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/V_503_BIKE_LASER_R.json)
 
 ## AI Soldier Weapons
 |Weapon Name|Translated Weapon Name|SGO Path|Link to JSON|
 |---|---|---|---|
-|AI重装兵軽量機関砲０１|AI Heavy Armor Lightweight Cannon 01|AIHEABYMIDDLECANNON01.sgo|[aiheabymiddlecannon01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheabymiddlecannon01.json)|
-|AI重装兵オートキャノン０１|AI Heavy Armor Auto Cannon 01|AIHEAVYCANNON01.sgo|[aiheavycannon01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheavycannon01.json)|
-|AI重装兵ダッシュスラスター|AI Heavy Armor Dash Thruster|AIHEAVYDASH01.sgo|[aiheavydash01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheavydash01.json)|
-|AI重装兵パイルバンカー０１|AI Heavy Armor Pile Bunker 01|AIHEAVYPILEBANKER01.sgo|[aiheavypilebanker01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheavypilebanker01.json)|
-|?|AI Heavy Armor Shield 01|AIHEAVYSHIELD01.sgo|[aiheavyshield01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheavyshield01.json)|
-|?|AI Heavy Armor Shield-Grim Reaper|AIHEAVYSHIELD01ELITE.sgo|[aiheavyshield01elite.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheavyshield01elite.json)|
-|AI重装兵散弾銃０１|AI Heavy Armor Shotgun 01|AIHEAVYSHOTGUN01.sgo|[aiheavyshotgun01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiheavyshotgun01.json)|
-|AI兵士用イズナ－01|AI Soldier Izuna(Idunn)-01|AIIZNR01.sgo|[aiiznr01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiiznr01.json)|
-|AI兵士用イズナ－02|AI Soldier Izuna(Idunn)-02|AIIZNR02.sgo|[aiiznr02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aiiznr02.json)|
-|兵士用レーザーランス|Soldier Laser lance|AILASERLANCE01.sgo|[ailaserlance01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/ailaserlance01.json)|
-|AI兵士用レーザーライフル|AI Soldier Laser Rifle|AILAZR01.sgo|[ailazr01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/ailazr01.json)|
-|AI兵士用レーザーライフル2|AI Soldier Laser rifle 2|AILAZR02.sgo|[ailazr02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/ailazr02.json)|
-|Ai兵士用モンスター|AI Soldier Monster|AIMNS01.sgo|[aimns01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aimns01.json)|
-|兵士用火炎放射器０１|Soldier Flamethrower 01|AISOLDIERFLAMETHROWER01.sgo|[aisoldierflamethrower01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldierflamethrower01.json)|
-|兵士用レーザーライフル０１|Soldier Laser Rifle 01|AISOLDIERLASERRIFLE01.sgo|[aisoldierlaserrifle01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldierlaserrifle01.json)|
-|兵士用レーザーライフル０２|Soldier Laser Rifle 02|AISOLDIERLASERRIFLE02.sgo|[aisoldierlaserrifle02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldierlaserrifle02.json)|
-|兵士用レーザーライフル０２（短距離）|Soldier Laser Rifle 02 (Short Range)|AISOLDIERLASERRIFLE02_SRANGE.sgo|[aisoldierlaserrifle02_srange.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldierlaserrifle02_srange.json)|
-|兵士用ライフル|Soldier rifle|AISOLDIERRIFLE01.sgo|[aisoldierrifle01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldierrifle01.json)|
-|兵士用ロケットランチャー０１|Soldier Rocket Launcher 01|AISOLDIERROCKETLAUNCHER01.sgo|[aisoldierrocketlauncher01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldierrocketlauncher01.json)|
-|兵士用ショットガン０１|Soldier Shotgun 01|AISOLDIERSHOTGUN01.sgo|[aisoldiershotgun01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldiershotgun01.json)|
-|兵士用スナイパーライフル０１|Soldier Sniper Rifle 01|AISOLDIERSNIPERRIFLE01.sgo|[aisoldiersniperrifle01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldiersniperrifle01.json)|
-|兵士用スナイパーライフル０２|Soldier Sniper Rifle 02|AISOLDIERSNIPERRIFLE02.sgo|[aisoldiersniperrifle02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aisoldiersniperrifle02.json)|
-|AI兵士用サンダーボウ|AI Soldier Thunder Bow|AITB01.sgo|[aitb01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aitb01.json)|
-|AI兵士用サンダーボウ02|AI Soldier Thunder Bow 02|AITB02.sgo|[aitb02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/aitb02.json)|
+|AI重装兵軽量機関砲０１|AI Heavy Armor Lightweight Cannon 01|AIHEABYMIDDLECANNON01.sgo|[AIHEABYMIDDLECANNON01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEABYMIDDLECANNON01.json)|
+|AI重装兵オートキャノン０１|AI Heavy Armor Auto Cannon 01|AIHEAVYCANNON01.sgo|[AIHEAVYCANNON01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEAVYCANNON01.json)|
+|AI重装兵ダッシュスラスター|AI Heavy Armor Dash Thruster|AIHEAVYDASH01.sgo|[AIHEAVYDASH01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEAVYDASH01.json)|
+|AI重装兵パイルバンカー０１|AI Heavy Armor Pile Bunker 01|AIHEAVYPILEBANKER01.sgo|[AIHEAVYPILEBANKER01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEAVYPILEBANKER01.json)|
+|?|AI Heavy Armor Shield 01|AIHEAVYSHIELD01.sgo|[AIHEAVYSHIELD01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEAVYSHIELD01.json)|
+|?|AI Heavy Armor Shield-Grim Reaper|AIHEAVYSHIELD01ELITE.sgo|[AIHEAVYSHIELD01ELITE.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEAVYSHIELD01ELITE.json)|
+|AI重装兵散弾銃０１|AI Heavy Armor Shotgun 01|AIHEAVYSHOTGUN01.sgo|[AIHEAVYSHOTGUN01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIHEAVYSHOTGUN01.json)|
+|AI兵士用イズナ－01|AI Soldier Izuna(Idunn)-01|AIIZNR01.sgo|[AIIZNR01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIIZNR01.json)|
+|AI兵士用イズナ－02|AI Soldier Izuna(Idunn)-02|AIIZNR02.sgo|[AIIZNR02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIIZNR02.json)|
+|兵士用レーザーランス|Soldier Laser lance|AILASERLANCE01.sgo|[AILASERLANCE01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AILASERLANCE01.json)|
+|AI兵士用レーザーライフル|AI Soldier Laser Rifle|AILAZR01.sgo|[AILAZR01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AILAZR01.json)|
+|AI兵士用レーザーライフル2|AI Soldier Laser rifle 2|AILAZR02.sgo|[AILAZR02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AILAZR02.json)|
+|Ai兵士用モンスター|AI Soldier Monster|AIMNS01.sgo|[AIMNS01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AIMNS01.json)|
+|兵士用火炎放射器０１|Soldier Flamethrower 01|AISOLDIERFLAMETHROWER01.sgo|[AISOLDIERFLAMETHROWER01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERFLAMETHROWER01.json)|
+|兵士用レーザーライフル０１|Soldier Laser Rifle 01|AISOLDIERLASERRIFLE01.sgo|[AISOLDIERLASERRIFLE01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERLASERRIFLE01.json)|
+|兵士用レーザーライフル０２|Soldier Laser Rifle 02|AISOLDIERLASERRIFLE02.sgo|[AISOLDIERLASERRIFLE02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERLASERRIFLE02.json)|
+|兵士用レーザーライフル０２（短距離）|Soldier Laser Rifle 02 (Short Range)|AISOLDIERLASERRIFLE02_SRANGE.sgo|[AISOLDIERLASERRIFLE02_SRANGE.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERLASERRIFLE02_SRANGE.json)|
+|兵士用ライフル|Soldier rifle|AISOLDIERRIFLE01.sgo|[AISOLDIERRIFLE01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERRIFLE01.json)|
+|兵士用ロケットランチャー０１|Soldier Rocket Launcher 01|AISOLDIERROCKETLAUNCHER01.sgo|[AISOLDIERROCKETLAUNCHER01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERROCKETLAUNCHER01.json)|
+|兵士用ショットガン０１|Soldier Shotgun 01|AISOLDIERSHOTGUN01.sgo|[AISOLDIERSHOTGUN01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERSHOTGUN01.json)|
+|兵士用スナイパーライフル０１|Soldier Sniper Rifle 01|AISOLDIERSNIPERRIFLE01.sgo|[AISOLDIERSNIPERRIFLE01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERSNIPERRIFLE01.json)|
+|兵士用スナイパーライフル０２|Soldier Sniper Rifle 02|AISOLDIERSNIPERRIFLE02.sgo|[AISOLDIERSNIPERRIFLE02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AISOLDIERSNIPERRIFLE02.json)|
+|AI兵士用サンダーボウ|AI Soldier Thunder Bow|AITB01.sgo|[AITB01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AITB01.json)|
+|AI兵士用サンダーボウ02|AI Soldier Thunder Bow 02|AITB02.sgo|[AITB02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapons/AITB02.json)|
