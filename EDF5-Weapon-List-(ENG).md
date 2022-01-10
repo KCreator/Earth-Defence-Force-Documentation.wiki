@@ -1,8 +1,4 @@
 # Contents:
-### WARNING
-Github just desired to be CASE sensitive now Ranger, and Wingdiver is fixed but the other 2 classes have yet to be fixed if you NEED to get a weapon file
-all you have to do is remove the s in weapons ie:
-/sgott/tree/master/data/5/weapons/PWEAPON069.json to /sgott/tree/master/data/5/weapon/PWEAPON069.json
 
 ### Player Classes
 [Ranger](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Weapon-List-(ENG)#Ranger)  
