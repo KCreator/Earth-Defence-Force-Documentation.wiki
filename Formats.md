@@ -1,4 +1,5 @@
 # Known formats
+* [AWE](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AWE-Format)
 * [BVM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)
 * [MAC](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format)
 * [MBD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)
@@ -7,7 +8,6 @@
 * [SGO](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))
 
 # Unknown Formats
-* [AWE](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AWE-Format)
 * [CAS](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CAS-Format)
 * [CANM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format)
 * [FMB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/FMB-Format)
