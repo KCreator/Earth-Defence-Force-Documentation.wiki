@@ -14,5 +14,5 @@
 * [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/HKT-Format)
 * [MAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAB-Format)
 * [MAD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAD-Format)
-* [SHKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SHKT-Format)
 * [NVMD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/NVMD-Format)
+* [SHKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SHKT-Format)
