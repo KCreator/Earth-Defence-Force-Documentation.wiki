@@ -293,15 +293,18 @@ Size:
 
 |Type|Description|Behavour|
 |---|---|---|
-|Int|||
-|Int|||
-|Int|||
-|Struct|Unknown structure with a size of 3||
+|Int|Missile Type?|0 cannot be guided. 1 and 2 have different FX.|
+|Int|5 may be used for laser guidance|0 or 1|
+|Int|Tail smoke length||
+|Struct|Seems to be the tail flame position|[Vector](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#vector-3)|
 |Float|Acceleration Rate||
 |Float|Turning Rate||
 |Float|Top Speed||
-|Struct|Unknown structure with a size of 2||
-|Int|Homing Delay||
+|Struct|Ignition delay|int0 is delay, float1 is unknown.|
+|Int|Unable to guide time||
+|Int|Unknown||
+|Struct|Speed delta|null or. float0 and float1.|
+|Struct|Ignition sound|null or. [Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)|
 
 ## MissileBullet02
 NOTE 4.1 behavour. 5 May have changed it slightly.   
@@ -309,15 +312,15 @@ Size:
 
 |Type|Description|Behavour|
 |---|---|---|
-|Int|||
-|Int|||
-|Int|||
-|Struct|Unknown structure with a size of 3||
+|Int|Missile Type?|0 cannot be guided. 1 and 2 have different FX.|
+|Int|5 may be used for laser guidance|0 or 1|
+|Int|Tail smoke length||
+|Struct|Seems to be the tail flame position|[Vector](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#vector-3)|
 |Float|Acceleration Rate||
 |Float|Turning Rate||
 |Float|Top Speed||
-|Struct|Unknown structure with a size of 2||
-|Int|Homing Delay||
+|Struct|Ignition delay|int0 is delay, float1 is unknown.|
+|Int|Unable to guide time||
 |Int|||
 |Sound|||
 |Struct|||
@@ -336,6 +339,16 @@ Size:
 |Int|Trail lifetime?|How long the trail lasts?|
 |struct|Napalm Emitter Parameters|The parameters of the napalm emitter itself.|
 |[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)|Napalm Sound Effect|The sound to play during emission|
+
+## RocketBullet01
+Size:   
+
+|Type|Description|Behavour|
+|---|---|---|
+|Int|Explosion FX type|0, 1, 2. 2 is the genocide explosion.|
+|Int|Tail flame length||
+|Int|Tail smoke length||
+|Float|Acceleration|Can only be used as acceleration, not as deceleration.|
 
 ## SentryGunBullet01
 NOTE 4.1 behavour. 5 May have changed it slightly.  
