@@ -78,6 +78,31 @@ Size:
 |[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)?|Unknown|Unknown|
 |[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)?|Unknown|Unknown|
 
+### Sub Projectile Struct 1
+Size: 
+
+|Type|Description|Behavour|
+|---|---|---|
+|struct|Fire angle, use radians|float0 is vertical angle, float1 is horizontal angle.|
+|struct|Firepoint offset|float0 is distance from firepoint, float1 is firepoint height.|
+|Int|= AmmoCount|Total shot count|
+|int|= FireInterval|Interval between shots|
+|string|= AmmoClass|Type of ammo|
+|float|= AmmoSpeed||
+|float|= AmmoGravityFactor||
+|float|= AmmoSize||
+|float|= AmmoHitSizeAdjust|Adjust ammo's hitbox|
+|float|= AmmoExplosion||
+|int|= AmmoAlive||
+|int|= AmmoIsPenetration|0 or 1, 1 is penetrate.|
+|struct|= AmmoColor|[Color](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|
+|Struct|= Ammo_CustomParameter||
+|String or Int|= AmmoModel|Some kinds of ammo require a model, otherwise 0.|
+|Int|Unknown||
+|Int|Unknown||
+|struct|= FireSe|null or [Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters), Int is 0 can work.|
+|struct|= AmmoHitSe|[Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters), Int is 0 can work.|
+
 ### Summon customparameters
 Size: 4
 |Type|Description|Behavour|
