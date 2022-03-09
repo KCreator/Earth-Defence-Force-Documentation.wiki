@@ -51,7 +51,7 @@ If it's a part of the **menus**, it will go under `Mods/HUD/` or `Mods/Menu/`
 ## Before starting
 To start modding EDF, it is recommended you have the following:
 * A hex editor
-* A CPK Extractor
+* [A CPK Extractor](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Tools#cpk-extractor)
 * [SGO Transformation Tool](https://github.com/zeddidragon/sgott)
 
 ## Step 1
