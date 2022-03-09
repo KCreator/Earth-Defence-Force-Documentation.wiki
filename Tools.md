@@ -1,3 +1,6 @@
+### CPK Crackers
+* [CriPakTools](https://github.com/esperknight/CriPakTools): Cracker with a GUI
+* [YACPKTool](https://github.com/Brolijah/YACpkTool): Drag and drop CPK cracker
 ### Mod Loader
 * [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1 & EDF5 that supports a variety of functions.
 ### Weapon/Object Editing
