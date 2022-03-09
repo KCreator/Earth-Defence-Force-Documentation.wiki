@@ -1,4 +1,4 @@
-### CPK Crackers
+### CPK Extractor
 * [CriPakTools](https://github.com/wmltogether/CriPakTools): CPK extractor with a GUI
 * [YACPKTool](https://github.com/Brolijah/YACpkTool): Drag and drop CPK extractor
 ### Mod Loader
