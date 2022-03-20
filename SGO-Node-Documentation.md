@@ -348,10 +348,24 @@ Size:
 |Int|Unable to guide time||
 |Int|||
 |Sound|||
-|Struct|||
-|Struct|||
+|Struct|Submunition launch method|see below|
+|Struct|Launch direction|see below|
 |Struct|||
 |Sub Projectile Structure|Sub projectile parameters||
+
+Submunition launch method
+|Type|Description|Behavour|
+|---|---|---|
+|Int|trigger type|0 is distance， 1 is time|
+|Float or Int|determined by the previous|when int0 is 0, it is distance to target. when int0 is 1, it is how long after ignition.|
+|Float|Only int0 is 0|should be 1|
+
+Launch direction
+|Type|Description|Behavour|
+|---|---|---|
+|Int|launch direction|0 is move direction, 1 is Down, 2 is Up|
+|Float|Min hit point|Minimum hit radius of ammo.|
+|Float|Max hit point|Maximum hit radius of ammo.|
 
 ## NapalmBullet01
 Size:   
