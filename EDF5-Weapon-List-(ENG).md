@@ -1062,6 +1062,7 @@
 ### Special Vehicles
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
+|Depth Crawler I|GROUNDROBO01.sgo|[GROUNDROBO01.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/GROUNDROBO01.json)|
 |Depth Crawler Flame|EWEAPON251.sgo|[EWEAPON251.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EWEAPON251.json)|
 |Depth Crawler II|EWEAPON252.sgo|[EWEAPON252.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EWEAPON252.json)|
 |Depth Crawler Heavy Custom|EWEAPON253.sgo|[EWEAPON253.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/EWEAPON253.json)|
