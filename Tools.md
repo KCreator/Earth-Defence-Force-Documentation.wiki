@@ -17,6 +17,6 @@ A W.I.P. UI-based weapon editor for EDF5.
 * [Stafern's Map modification tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): able to edit maps for the MAC files.
 ### Audio tools
 * [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio streams, make sure it's the same audio channel for it to work. this cant do voice lines
-* ["s." person's .AWE and .AWB](https://github.com/mp-s/edftools): corrects the names for extracted voices files.
+* ["s." person's awe_parser.py](https://github.com/mp-s/edftools): corrects the names for extracted voices files.
 ### Other Tools
 * [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption tool that supports a few functions from **SGOTT** and **Unnamed EDF Tool**.
