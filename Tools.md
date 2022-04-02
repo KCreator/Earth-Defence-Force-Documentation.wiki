@@ -15,6 +15,7 @@ A W.I.P. UI-based weapon editor for EDF5.
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
 * [Stafern's Map modification tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): able to edit maps for the MAC files.
+### Audio tools
+* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio streams, make sure it's the same audio channel for it to work. this cant do voice lines
 ### Other Tools
-* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio, make sure it's the same audio channel for it to work. 
 * [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption tool that supports a few functions from **SGOTT** and **Unnamed EDF Tool**.
