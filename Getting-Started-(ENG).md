@@ -43,7 +43,7 @@ In this specific case, you just drag both folders into the `Mods/` folder.
 An easy way to see where a mod will go, is by looking at what it replaces.                                   
 If it's **a weapon**, it will go under `Mods/Weapon/`                                   
 If it's **a vehicle**, it will go under `Mods/Object/`                                   
-If it's a **texture**, it will go under `Mods/Object`                                   
+If it's a **texture**, it will go under `Mods/Object/`                                   
 If it's a **weapon texture**, it will go under `Mods/Weapon/`                                   
 If it's a part of the **menus**, it will go under `Mods/HUD/` or `Mods/Menu/`                                   
 
