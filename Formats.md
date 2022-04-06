@@ -11,6 +11,7 @@
 * [CAS](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CAS-Format)
 * [CANM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format)
 * [FMB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/FMB-Format)
+* [SHKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SHKT-Format)
 * [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/HKT-Format)
 * [MAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAB-Format)
 * [MAD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAD-Format)
