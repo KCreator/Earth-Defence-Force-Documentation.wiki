@@ -15,7 +15,7 @@
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
 * [Stafern's Map Modification Tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): Able to edit MAC files for the maps.
 ### Audio tools
-* [Eternity Audio Tool](https://animegamemods.net/thread/618/): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
+* [Eternity Audio Tool](https://animegamemods.freeforums.net/thread/618/eternity-audio-tool-link-tutorial): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
 ### Other Tools
 * [FevGrave's SGO-M-RAB--Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption tool that supports a few functions from **SGOTT** and **Unnamed EDF Tool**.
