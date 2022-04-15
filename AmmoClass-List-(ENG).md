@@ -4,6 +4,7 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |Name|Notes|See Also|
 |---|---|---|
 |AcidBullet01|Acid projectile||
+|AirSupportParams|||
 |BarrierBullet01|Electromagnetic Bunkers||
 |BeamBullet01|Energy pulse, used by ixion weapons in EDF 4||
 |BombBullet01|Used in C20, Impulse, and Robot Bombs|[Custom Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bombbullet01)|
@@ -46,5 +47,6 @@ AmmoClass defines what projectile a weapon emits. This is a list of valid Bullet
 |SolidPelletBullet01|||
 |SpiderStringBullet01|Spider web, does damage per impact over its entire lifetime, thread sticks to objects||
 |SpiderStringBullet02|Retarius/Aranea web, similar to 01, but applies a pulling force towards the shooter||
+|SubProjectile|||
 |SupportUnitBullet01|Used by Guard Posts, Life Vendors, Assist Guns, etc. Plasma Chargers are still possible in 5|[Settings](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)|
 |TargetMarkerBullet01|Used by guide beacons.||
