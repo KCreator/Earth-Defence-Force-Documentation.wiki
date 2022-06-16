@@ -32,18 +32,18 @@ Usually controlled by the node xgs_scene_object_class
 # Vehicle Classes
 |Class Name|Notes|See Also|
 |---|---|---|
-|SmokeCandleBullet01|||
-|Tank|||
-|Caliban|||
-|Car|||
-|Bike|||
-|Nix|||
-|Barga|||
-|Proteus|||
-|Heli|||
-|Nereid|||
-|Crawler|||
-|VehicleWeaponChoice|||
+|Vehicle402_Rocket|||
+|Transporter508|||
+|Vehicle404_Tank|||
+|Vehicle505_Tank|||
+|Vehicle507_Rescuetank||Caliban|
+|Vehicle_Car|||
+|Vehicle503_Bike|||
+|Vehicle501_FortressRobo||Barga|
+|Vehicle506_Helicopter|||
+|VehicleBegaruta||Proteus and Nix|
+|Vehicle502_GroundRobo||Crawler|
+|Vehicle510_Maser|||
 
 
 # Object Classes
