@@ -1,4 +1,4 @@
-All offsets are relative to the beginning of their table entries.  little endian
+All offsets are relative to the beginning of their table entries.  little endian  
 Since the header is always at the beginning of the file, the offsets there are also absolute file offsets.  
 
 **Header:** 48 (0x30) bytes
