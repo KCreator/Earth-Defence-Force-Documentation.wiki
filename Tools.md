@@ -9,7 +9,7 @@
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): An SGO editor that incorporates SGOTT to skip the conversion process.
 ### Texture and Model Editing
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a c-style format.
-* [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P.                
+* [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Rigging is not possible atm . . . If needed, Manual rigging work has to be done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)                
 ### Mission Editing                 
 * [BVM Builder](https://www.moddb.com/downloads/bvm-builder-22h101): 
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.
