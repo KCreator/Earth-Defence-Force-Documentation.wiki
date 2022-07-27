@@ -11,7 +11,6 @@
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a c-style format.
 * [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Rigging is not possible atm . . . If needed, Manual rigging work has to be done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)                
 ### Mission Editing                 
-* [BVM Builder](https://www.moddb.com/downloads/bvm-builder-22h101): 
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
 * [Stafern's Map Modification Tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): Able to edit MAC files for the maps.
