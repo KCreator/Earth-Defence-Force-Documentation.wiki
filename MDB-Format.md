@@ -29,8 +29,8 @@ Since the header is always at the beginning of the file, the offsets there are a
 |-|-|-|
 | 0x00 | 4 | Bone index (Also name table index?) |
 | 0x04 | 4 | Bone parent (-1 for no parent) |
-| 0x08 | 4 | Unknown |
-| 0x0C | 4 | Unknown |
+| 0x08 | 4 | Like bone index (Maybe ik or weights) |
+| 0x0C | 4 | Like bone index (Same as above) |
 | 0x10 | 4 | Bone index? (Same as above index, unused?) |
 | 0x14 | 4 | Unknown |
 | 0x18 | 1 | Unknown |
@@ -41,6 +41,8 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x20 | 4 | Unknown (Likely floats) |
 | ... | ... | ... |
 | 0xBC | 4 | Unknown (Likely floats) |
+
+The bones should have a 4x4 matrix, try to find the starting position.
 
 
 **Texture table:** 16 (0x10) bytes
@@ -141,6 +143,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 |-|-|-|
 | 0x00 | 2 | Vertex index |
 
+It should be an unsigned int16, since vertices cannot be negative.
 
 **Vertex data:** Variable length  
 Format of data depends on the vertex layout info
