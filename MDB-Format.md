@@ -32,17 +32,11 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x08 | 4 | Like bone index (Maybe ik or weights) |
 | 0x0C | 4 | Like bone index (Same as above) |
 | 0x10 | 4 | Bone index? (Same as above index, unused?) |
-| 0x14 | 4 | Unknown |
-| 0x18 | 1 | Unknown |
-| 0x19 | 1 | Unknown |
-| 0x1A | 1 | Unknown bool (value == 1) |
-| 0x1B | 1 | Always zero (Unused?) |
-| 0x1C | 4 | Always zero (Unused?) |
-| 0x20 | 4 | Unknown (Likely floats) |
-| ... | ... | ... |
-| 0xBC | 4 | Unknown (Likely floats) |
-
-The bones should have a 4x4 matrix, try to find the starting position.
+| 0x14 | 12 | Bone weights, ubyte4x3. maybe.|
+| 0x20 | 64 (0x40) | transformation matrix 4x4. Unknown use.|
+| 0x60 | 64 (0x40) | transformation matrix 4x4. Unknown use.|
+| 0xA0 | 16 (0x10) | float4, Unknown use. |
+| 0xB0 | 16 (0x10) | float4, Unknown use. |
 
 
 **Texture table:** 16 (0x10) bytes
