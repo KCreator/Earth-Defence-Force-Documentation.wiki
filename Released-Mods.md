@@ -11,7 +11,11 @@
 
 ## Misc
 ### Emulator stuff
-[Neoprimal's EDF2P Playable Monster Codes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF2P-Playable-Enemies)
+[Neoprimal's EDF2P Playable Monster Codes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF2P-Playable-Enemies)   
+
+[Luke S.'s EDF2P PS2 and English Texture Pack](https://www.mediafire.com/file/v41ahrvvkbh6vzx/ULJS00374_EN.zip/file)   
+([Spanish Version](https://www.mediafire.com/file/gxekhb85m5v3y52/ULJS00374_ES.zip/file))   
+"Hi, I made a texture pack for EDF 2 Portable (PSP) to use PS2 textures and some AI upscale, it's not perfect, but does the job, also translated the critical menus to english and spanish, unfortunately this is the only release I'll make as I can't devote more time to it."
 ### Discord links to other mods
 [Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/858615240819212318/edf5_dlc_missions_music_edits.zip)   
 "Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." "Won't change the missions in multiplayer, that'll still use the unedited missions so that it doesn't hang up on the loading screen forever (unless the x at the start of the xDLC1_MISSIONLIST.ONLINE.LIST and xDLC2_MISSIONLIST.ONLINE.LIST files in the Mission folder are removed, but in that case every player in the lobby will need the mod for it to work)."
