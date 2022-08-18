@@ -33,9 +33,9 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x0C | 4 | Like bone index (Same as above) |
 | 0x10 | 4 | Bone index? (Same as above index, unused?) |
 | 0x14 | 12 | Bone weights, ubyte4x3. maybe.|
-| 0x20 | 64 (0x40) | transformation matrix 4x4. Unknown use.|
-| 0x60 | 64 (0x40) | transformation matrix 4x4. Unknown use.|
-| 0xA0 | 16 (0x10) | float4, Unknown use. |
+| 0x20 | 64 (0x40) | transformation matrix 4x4. maybe the initial TM.|
+| 0x60 | 64 (0x40) | transformation matrix 4x4. maybe the skin TM.|
+| 0xA0 | 16 (0x10) | float4, real position of the bone. should be equal to coordinate after transformation matrix. |
 | 0xB0 | 16 (0x10) | float4, Unknown use. |
 
 
@@ -137,7 +137,6 @@ Since the header is always at the beginning of the file, the offsets there are a
 |-|-|-|
 | 0x00 | 2 | Vertex index |
 
-It should be an unsigned int16, since vertices cannot be negative.
 
 **Vertex data:** Variable length  
 Format of data depends on the vertex layout info
