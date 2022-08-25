@@ -100,7 +100,8 @@ Since the header is always at the beginning of the file, the offsets there are a
 **Mesh info:** 40 (0x28) bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Unknown |
+| 0x00 | 2 | When there is no skin, it is 0. When there is skin, it has hex value of 0001.|
+| 0x00 | 2 | Maybe a kind of skin modifier, usually 1,2,4. 0 for no skin.|
 | 0x04 | 4 | Material |
 | 0x08 | 4 | Always zero |
 | 0x0C | 4 | Vertex layout info (Offset) |
