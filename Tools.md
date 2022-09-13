@@ -17,5 +17,5 @@
 ### Audio tools
 * [Eternity Audio Tool](https://animegamemods.freeforums.net/thread/618/eternity-audio-tool-link-tutorial): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
-### Other Tools
-* [FevGrave's A-Master-Printer](https://github.com/FevGrave/SGO-M-RAB--Printer): A mass encryption/decryption tool that supports a few functions from **SGOTT**, **Unnamed EDF Tool**, **Stafern's Map Modification Tool**, **Another EDF Tools**, and **Aelbannan's Direct SGO Editor**.
+### The EVERYTHING MODDING PACKAGE
+* [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage.
