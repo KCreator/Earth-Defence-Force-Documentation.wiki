@@ -1,6 +1,72 @@
 ### ENG
 File type is unknown. Please place any further research on CAS here.
 
+header is 43415300, length is 0x30
+- 0x04 - : version, 4.1 is 00020000, 5 is 03020000.
+- 0x08 - : UInt32, start offset of CANM data.
+- 0x0C - : UInt32, TControl amount
+- 0x10 - : UInt32, start offset of TControl block.
+- 0x14 - : UInt32, VControl amount
+- 0x18 - : UInt32, start offset of VControl block.
+- 0x1C - : UInt32, AnmGroup amount
+- 0x20 - : UInt32, start offset of AnmGroup block.
+- 0x24 - : UInt32, Bone amount
+- 0x28 - : UInt32, start offset of Bone block.
+- 0x2C - : UInt32, start offset of UnnamedC block. note: structure is CasDataGroup.
+
+TControl, length is 0x0C
+- 0x00 - : UInt32, start offset of string.
+- 0x04 - : UInt32, Number amount.
+- 0x08 - : UInt32, start offset of Number.
+Number is Int32.
+
+VControl, length is 0x14
+- 0x00 - : UInt32, start offset of string.
+- 0x04 - : Int32
+- 0x08 - : Int32
+- 0x0C - : Float
+- 0x10 - : Int32
+
+AnmGroup, length is 0x0C
+- 0x00 - : UInt32, start offset of string.
+- 0x04 - : UInt32, MCAnm amount.
+- 0x08 - : UInt32, start offset of MCAnm.
+
+MCAnm, length is 0x24
+- 0x00 - : UInt32, start offset of string.
+- 0x04 - : UInt32, start offset of AnmData1.
+- 0x08 - : UInt32, AnmData2 amount.
+- 0x0C - : UInt32, start offset of AnmData2.
+- 0x10 - : UInt32, start offset of OF1. note: structure is CasDataGroup.
+- 0x14 - : UInt32, start offset of OF2. note: structure is CasDataGroup.
+- 0x18 - : UInt32, start offset of OF3. note: structure is CasDataGroup.
+- 0x1C - : Int32
+- 0x20 - : Int32
+
+AnmData1, length is 0x1C
+- 0x00 - : Int32
+six 4-bytes data, mixed Int32 and Float.
+
+AnmData2, length is 0x20
+- 0x00 - : Int32
+six 4-bytes data, mixed Int32 and Float.
+- 0x1C - : Unknown.
+
+CasDataGroup, length is 0x08
+- 0x00 - : UInt32, CasDataCommon amount.
+- 0x04 - : UInt32, start offset of CasDataCommon.
+
+CasDataCommon, length is 0x24
+- 0x00 - : Int32
+eight 4-bytes data, mixed Int32 and Float.
+
+Bone, length is 0x04
+- 0x00 - : UInt32, start offset of string.
+
+Note: 5's CasDataCommon has more data.
+
+
+
 AUK233 notes:
 header is 4341 5300
 
