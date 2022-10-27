@@ -27,11 +27,11 @@ Since the header is always at the beginning of the file, the offsets there are a
 **Bone table:** 192 (0xC0) bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Bone index (Also name table index?) |
+| 0x00 | 4 | Bone index |
 | 0x04 | 4 | Bone parent (-1 for no parent) |
 | 0x08 | 4 | Like bone index (Maybe ik or weights) |
 | 0x0C | 4 | Like bone index (Same as above) |
-| 0x10 | 4 | Bone index? (Same as above index, unused?) |
+| 0x10 | 4 | Bone name (Name table index) |
 | 0x14 | 4 | Unknown |
 | 0x18 | 1 | Unknown |
 | 0x19 | 1 | Unknown |
@@ -106,8 +106,10 @@ Since the header is always at the beginning of the file, the offsets there are a
 **Mesh info:** 40 (0x28) bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 2 | When there is no skin, it is 0. When there is skin, it has hex value of 0001.|
-| 0x00 | 2 | Maybe a kind of skin modifier, usually 1,2,4. 0 for no skin.|
+| 0x00 | 1 | Unknown bool (value != 0, always zero) |
+| 0x01 | 1 | Boolean, is skinned mesh (value == 1) |
+| 0x02 | 1 | Number of bones per vertex, from 0 to 4 |
+| 0x03 | 1 | Always zero (Unused, alignment) |
 | 0x04 | 4 | Material |
 | 0x08 | 4 | Always zero |
 | 0x0C | 4 | Vertex layout info (Offset) |
