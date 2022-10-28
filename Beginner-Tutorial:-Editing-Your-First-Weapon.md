@@ -38,7 +38,7 @@ The way the ModLoader works for the user is relatively simple. The ModLoader rep
 
 In your extracted Root.cpk directory, open the WEAPON folder. This folder is going to look extremely intimidating but don't worry! There will be helpful links at the end of the guide for finding specific weapons. For now, find the aforementioned ASSULTRIFLE01.SGO (no that is not a typo) and copy it to somewhere convenient for you. This is the .SGO file for the assault rifle that rangers start with, the PA-11. 
 
-Next, move sgott.exe to that same convenient folder. Drag the .SGO file onto sgott.exe and a blank window should appear briefly before closing itself, spitting out ASSULTRIFLE01.json. json files are, at the most basic of understanding, a list of values. Right click the file and open it in your text editor or programming tool of choice. (i personally use visual studio code)
+Next, move sgott.exe to that same convenient folder. To start, you can simply drag the .SGO file onto sgott.exe and a blank window should appear briefly before closing itself, spitting out ASSULTRIFLE01.json. json files are, at the most basic of understanding, a list of values. Right click the file and open it in your text editor or programming tool of choice. (i personally use visual studio code)
 
 ![](https://github.com/KCreator/Earth-Defence-Force-Documentation/blob/master/Documents/code_1.png)
 
@@ -57,7 +57,11 @@ We'll change more values soon, but first we're going to learn how to apply our c
 
 # Installing Our Mod
 
-Great news, installing our modified gun is really easy! Make sure to save your changes to the .json file. Now, drag the .json file onto sgott.exe and it will overwrite the existing .SGO file with our changes. Navigate to your EDF5 root directory, open your Mods folder, and create a folder named WEAPON. Inside your Mods/WEAPON folder, place your ASSULTRIFLE01.SGO. Now, assuming your ModLoader is installed correctly and you followed the steps up to this point correctly, you just need to launch the game, select the PA-11, and load into a mission. Empty your clip and you should see some very pretty blue bullets! Congrats, that's more or less the full process for SGO editing existing weapons. We'll make some more meaningful changes next, as well as go over useful resources for more involved SGO editing.
+Great news, installing our modified gun is really easy! Make sure to save your changes to the .json file. Now you have a few options for how to convert the .json file back into .SGO, and the approach you go with will depend on your personal preferences and how you want your general workflow to be. You can simply drag the .json file back onto sgott.exe and it will overwrite the existing .SGO file with our changes. If you'd like to avoid overwriting the original .SGO file for convenience sake, you can rename the original .SGO file to something indicating it's the vanilla version. 
+
+You can also run sgott.exe in a command line window of your choice if you know what you're doing, using the command ./sgott.exe [input filename here] [output filename here] As an example, ./sgott.exe ASSULTRIFLE01.JSON MODDEDASSULTRIFLE01.SGO 
+
+Once you've got your new .SGO, navigate to your EDF5 root directory, open your Mods folder, and create a folder named WEAPON. Inside your Mods/WEAPON folder, place your modified .SGO and, if you've renamed it, for the sake of this example name it back to ASSULTRIFLE01.SGO. Now, assuming your ModLoader is installed correctly and you followed the steps up to this point correctly, you just need to launch the game, select the PA-11, and load into a mission. Empty your clip and you should see some very pretty blue bullets! Congrats, that's more or less the full process for SGO editing existing weapons. We'll make some more meaningful changes next, as well as go over useful resources for more involved SGO editing.
 
 
 # To Go Even Further Beyond
@@ -66,13 +70,15 @@ Okay so changing the projectile colors is fun, but it's unlikely you looked up a
 
 Back in the .json file, we're going to make a quick change at the very top, AmmoAlive. This is the number of frames that a bullet travels for before disappearing. Set this to 200.
 
-Continuing from AmmoColor, the next section is AmmoCount. This is the weapon stat that dictates the weapon's clip size. Weapon stats are significantly more complicated than the ammo color is, due to the level up system, however luckily the bulk of the values can be ignored and even outright removed. When you're looking at AmmoCount you'll see 6 values, 4 ints (integers) and two floats. The first value is the base stat before any level-ups. The remainder values primarily impact the scaling of the level-up system. For simplicities sake we're going to remove the level-up functionality from this weapon's stats.
+Continuing from AmmoColor, the next section is AmmoCount. This is the weapon stat that dictates the weapon's clip size. Weapon stats are significantly more complicated than the ammo color is, due to the level up system, however luckily the bulk of the values can be ignored and even outright removed. When you're looking at AmmoCount you'll see 6 values, 4 ints (integers) and two floats. The first value is the base stat (the most important one) before any level-ups. The remainder values primarily impact the scaling of the level-up system. For simplicities sake we're going to remove the level-up functionality from this weapon's stats.
 
-At the top of the AmmoCount section you'll see "type": "ptr". You'll actually see this at the top of most sections of this file. When you see ptr like this, it means that the values listed afterwards are packaged together, basically. If you're familiar with arrays or dicts, it's a similar concept. If you change the ptr for AmmoCount to "int", you can then delete everything between the [] brackets, then enter whatever numeric value you want. now that stat will be static.
+At the top of the AmmoCount section you'll see "type": "ptr". You'll actually see this at the top of most sections of this file. When you see ptr like this, it means that the values listed afterwards are packaged together, basically. If you're familiar with arrays or dicts, it's a similar concept. If you change the ptr for AmmoCount to "int", you can then delete everything between the [] brackets, then enter whatever int value you want, and now that stat will be static.
 
 ![](https://github.com/KCreator/Earth-Defence-Force-Documentation/blob/master/Documents/code_4.png)
 
-Do note that for other stats you can change this type to "float" if you need more precision, however that doesn't do us much good when editing clip size. Speaking of editing clip size, we're going to take the original clip of 120 and lower it down to 12, a more fitting clip size for the new shape our gun is taking.
+Do note that for other stats the base value may be a "float" instead of an int. It's critical that you take note of the base stat's value "type" before you change "ptr", and that value type you convert "ptr" to matches the base stat.
+
+With that important information out of the way, we're going to be editing the clip size, we're going to take the original clip of 120 and lower it down to 12, a more fitting clip size for the new shape our gun is taking.
 
 Next is AmmoDamage, controlling the damage our gun does. Yes, this can be a very exciting stat, but control yourself just for the sake of this example. We're going to this time set the ptr "type" to "float", remove the unneeded lines, and change the remaining line from 15 to 8.
 
