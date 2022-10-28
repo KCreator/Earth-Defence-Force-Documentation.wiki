@@ -18,7 +18,7 @@ In order to edit an existing weapon in the game, we're going to need access to t
 
 ![screenshot of steam, visually detailing where to find Browse Local Files](https://github.com/KCreator/Earth-Defence-Force-Documentation/blob/master/Documents/local_files.png)
 
-The file you're looking for is Root.cpk, this is where most of the files that are relevant for editing are stored, packed into a single file. We want to extract it, which is what we'll use CriPakTools for. Launch CriPakGUI.exe, 
+The file you're looking for is Root.cpk, this is where most of the files that are relevant for editing are stored, packed into a single file. We want to extract it, which is what we'll use CriPakTools for.
 
 Launch CriPakGUI.exe, click File, Open CPK, navigate to and select Root.cpk. Note, if you don't mind using the hard drive space you can make a copy of Root.cpk and move it somewhere convenient for this step, but using the one in your Steam root directory is totally fine. 
 
