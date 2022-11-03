@@ -101,8 +101,8 @@ The table numbers are defined in the order of appearance in the header. <br>Note
 | 0x0C | 4 | Offset to string contains (.mdx) or (.mosb) or (.trb) (***offset from this position***). |
 | 0x10 | 4 | Unknown (always FF FF FF FF ?) |
 | 0x14 | 4 | Always zero ? |
-| 0x18 | 4 | Unknown float value |
-| 0x1C | 4 | Unknown float value |
+| 0x18 | 4 | Unknown float value(maybe related to LOD?) |
+| 0x1C | 4 | Unknown float value(maybe related to LOD?) |
 | 0x20 | 4 | Always zero ? |
 | 0x24 | 4 | Unknown (always 00 00 80 BF ?) |
 | 0x28 | 4 | Always zero ? |
@@ -234,6 +234,8 @@ The table numbers are defined in the order of appearance in the header. <br>Note
 
 
 ## **MAPO's 1st table:** 28 (0x1C) bytes
+
+In MAPO's 1st table data, data that does not follow the rules, such as 3F800000 at the beginning, may appear, but I am not sure about this, so I ignore it.
 
 | Offset | Size | Description |
 |-|-|-|
