@@ -144,7 +144,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 **Indice data:** 2 bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 2 | Vertex index |
+| 0x00 | 2 | Vertex index, it is an unsigned value |
 
 
 **Vertex data:** Variable length  
