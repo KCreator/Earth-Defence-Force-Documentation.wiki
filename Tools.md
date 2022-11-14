@@ -1,19 +1,21 @@
-### CPK Extractor
+### CPK Extraction Tools
 * [CriPakTools](https://github.com/wmltogether/CriPakTools): CPK extractor with a GUI.
-* [YACPKTool](https://github.com/Brolijah/YACpkTool): Drag and drop CPK extractor.
+* [YACPKTool](https://github.com/Brolijah/YACpkTool): 'Yet Another CPK Tool', Non-GUI but reliable and may have success in repacking CPK files.
 ### Mod Loader
 * [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1 & EDF5 that supports a variety of functions.
-### Weapon/Object Editing
+### Weapon/Object Tools
 * [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1.
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/): A W.I.P. UI-based weapon editor for EDF5.
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): An SGO editor that incorporates SGOTT to skip the conversion process.
-### Texture and Model Editing
+### Texture and Model Tools
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a c-style format.
 * [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Rigging is not possible atm . . . If needed, Manual rigging work has to be done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)                
-### Mission Editing & Map Editing                 
+* [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defence Force models directly.
+### Mission Editing & Map Editing Tools                
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
-* [Stafern's Map Modification Tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): Able to edit MAC files for the maps.
+* [Stafern's Map Modification Tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): Able to edit the 'MAC' files, allowing for custom map edits.
+* [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defence Force 'MAC' files visually, while also visually displaying information about the 'RMPA' waypoints.
 ### Audio tools
 * [Eternity Audio Tool](https://animegamemods.freeforums.net/thread/618/eternity-audio-tool-link-tutorial): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
