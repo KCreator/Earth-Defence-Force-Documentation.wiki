@@ -15,9 +15,13 @@
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
 * [Stafern's Map Modification Tool](https://www.moddb.com/mods/edf41-mod-map-modification-sample-mission): Able to edit the 'MAC' files, allowing for custom map edits.
-* [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defence Force 'MAC' files visually, while also visually displaying information about the 'RMPA' waypoints.
+* [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defense Force 'MAC' files visually, while also visually displaying information about the 'RMPA' waypoints.
 ### Audio tools
+* [AWB Unpacker/Repacker](https://steamcommunity.com/sharedfiles/filedetails/?id=632355452): A tool for Unpacking & Packing AWB audio packages 
 * [Eternity Audio Tool](https://animegamemods.freeforums.net/thread/618/eternity-audio-tool-link-tutorial): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
 ### The EVERYTHING MODDING PACKAGE (Every single EDF modding tool is in this package)
 * [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage.
+### WIP tools
+* [EDF MAC Tools](https://github.com/KCreator/EDF-MDB-Viewer): View maps in 3D using OpenGL
+* [EDF Mission Builder Tools](https://github.com/ItsKaceyTime/EDF5-Debug-Room-Tool): A room that you can shoot any enemy that you programed
