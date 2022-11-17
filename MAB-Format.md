@@ -44,7 +44,6 @@ if 0x08 = 3, maybe the float was used as the int
 - 0x10 - : Float
 - 0x14 - : Displacement. UInt32, start offset of FloatGroup.
 |-------------------------------------------------------------|
-|-------------------------------------------------------------|
 if 0x08 = 4
 - 0x0C - : Displacement. UInt32, start offset of FloatGroup.
 - 0x10 - : Float
@@ -63,9 +62,9 @@ AnimationAdjust, length is 0x10
 
 OFGroup1, length is 0x10
 - 0x00 - : UInt32, start offset of string.
-- 0x04 - : Float
+- 0x04 - : Float, playback time, cannot exceed the maximum animation time.
 - 0x08 - : Unknown
-- 0x0C - : UInt32, start offset of SGO data
+- 0x0C - : UInt32, start offset of SGO data.
 
 ------------------
 Coordinate System
