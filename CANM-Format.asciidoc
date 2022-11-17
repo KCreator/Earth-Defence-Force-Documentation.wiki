@@ -1,0 +1,32 @@
+header is 43414E4D 00020000, length is 0x20
+- 0x08 - : UInt32, AnmData amount
+- 0x0C - : UInt32, start offset of AnmData block.
+- 0x10 - : UInt32, AnmPoint amount
+- 0x14 - : UInt32, start offset of AnmPoint block.
+- 0x18 - : UInt32, BoneName amount
+- 0x1C - : UInt32, start offset of BoneName block.
+
+AnmData, length is 0x1C
+- 0x00 - : Int32
+- 0x04 - : UInt32, start offset of string.
+- 0x08 - : Float, 
+- 0x0C - : Float
+- 0x10 - : Int32
+- 0x14 - : UInt32, DataGroup amount
+- 0x18 - : UInt32, start offset of DataGroup block.
+
+DataGroup, length is 0x08
+- 0x00 - : Int16, Bone number.
+- 0x02 - : Int16, may AnmPoint number.
+- 0x04 - : Int16, may AnmPoint number.
+- 0x06 - : Int16, may AnmPoint number.
+
+AnmPoint, length is 0x20
+- 0x00 - : Int16
+- 0x02 - : Int16, may AnmData number.
+three half float 4? It need to confirm their type.
+- 0x18 - : Int32?
+- 0x1C - : Int32?
+
+BoneName, length is 0x04
+- 0x00 - : UInt32, start offset of string.
