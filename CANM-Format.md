@@ -17,18 +17,25 @@ AnmData, length is 0x1C
 
 DataGroup, length is 0x08
 - 0x00 - : Int16, Bone Index.
-- 0x02 - : Int16, may AnmPoint Index.
-- 0x04 - : Int16, may AnmPoint Index.
-- 0x06 - : Int16, always  -1.
+- 0x02 - : Int16, transform AnmPoint Index
+- 0x04 - : Int16, rotation AnmPoint Index
+- 0x06 - : Int16, transparency AnmPoint Index?
 
 AnmPoint, length is 0x20
-- 0x00 - : Int16, start keyframe?
+- 0x00 - : Int16, Animation type? 0 is default, 1 has keyframe?
 - 0x02 - : Int16, keyframe amount.
-float6?
+- 0x04 - : Float, initial transformation axis x.
+- 0x08 - : Float, initial transformation axis y.
+- 0x0C - : Float, initial transformation axis z.
+- 0x10 - : Float, x axis transformation speed.
+- 0x14 - : Float, y axis transformation speed.
+- 0x18 - : Float, z axis transformation speed.
 - 0x1C - : Int32, keyframe offset.
 
-Keyframe, length is 0x6
-Unknown value type.
+Keyframe, length is 0x6, now as half.
+- 0x00 - : x axis maximum transformation at the current frame.
+- 0x02 - : y axis maximum transformation at the current frame.
+- 0x04 - : z axis maximum transformation at the current frame.
 
 BoneName, length is 0x04
 - 0x00 - : UInt32, start offset of string.
