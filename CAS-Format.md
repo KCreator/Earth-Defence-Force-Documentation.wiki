@@ -18,7 +18,7 @@ TControl, length is 0x0C
 - 0x00 - : UInt32, start offset of string.
 - 0x04 - : UInt32, Number amount.
 - 0x08 - : UInt32, start offset of Number.
-Number is Int32.
+Number is Int32. Index of animation name in CANM.
 
 VControl, length is 0x14
 - 0x00 - : UInt32, start offset of string.
@@ -41,9 +41,9 @@ MCAnm, length is 0x24
 - 0x14 - : UInt32, start offset of OF2. note: structure is CasDataGroup.
 - 0x18 - : UInt32, start offset of OF3. note: structure is CasDataGroup.
 - 0x1C - : Int32, determines the type of the next value.
-- 0x20 - : 0x1C = 0, it is Float. 0x1C = 2, it is Int32, Like a TControl index.
+- 0x20 - : 0x1C = 0, it is Float. 0x1C = 2, it is Int32, Like a TControl index. 0x1C = 1, it is Int32?
 
-AnmData1, length is 0x1C
+AnmData1, length is 0x20?
 - 0x00 - : Int32
 - 0x04 - : Float, it seems to be action time.
 - 0x08 - : Int32? it feels like it should be float, but currently there are only 0.
@@ -51,6 +51,7 @@ AnmData1, length is 0x1C
 - 0x10 - : Float
 - 0x14 - : Int32?
 - 0x18 - : Int32?
+- 0x1C - : Unknown.
 
 AnmData2, length is 0x20
 - 0x00 - : Int32
