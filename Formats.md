@@ -2,8 +2,9 @@
 * [AWE](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AWE-Format)
 * [AWB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/AWB-Format)
 * [ACB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/ACB-Format)
-* [CAS](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CAS-Format)
 * [BVM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)
+* [CAS](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CAS-Format)
+* [CANM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format)
 * [MAC](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format)
 * [MAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAB-Format)
 * [MBD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)
@@ -12,7 +13,6 @@
 * [SGO](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))
 
 # Unknown Formats
-* [CANM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format)
 * [FMB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/FMB-Format)
 * [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/HKT-Format)
 * [MAD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAD-Format)
