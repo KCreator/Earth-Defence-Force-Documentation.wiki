@@ -274,6 +274,10 @@ In MAPO's 1st table data, data that does not follow the rules, such as 3F800000 
 | 0x30 | 4 | Always zero ? |
 | 0x34 | 4 | Always zero ? |
 
+I noticed in my recent research that 0x3C may be the correct data size.<br>
+Also, there may be an offset in 0x30 and 0x3C depending on the data.<br>
+I'll do some more research and fix it.<br>
+
 ## **MAPO's 4th table:** 4 (0x04) bytes
 
 offset table. [MAPO's 1st table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-1st-table-28-0x1c-bytes) or [2nd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-2nd-table-12-0x0c-bytes) will link to here, and then jump to [3rd table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-3rd-table-56-0x38-bytes).
@@ -315,3 +319,11 @@ Related to deformation and expansion of map objects ?
 | 0x08 | 4 | Emission color of the map object (B) |
 | 0x0C | 4 | Emission color of the map object (A) ? |
 
+# Adding or Deleting Map Objects
+
+The tool is currently being created and includes hypotheticals.<br>
+The number of pieces of data in "MAPB 2nd" and "MAPO 1st" appears to be the same.<br>
+This means that the X'th data in "MAPB 2nd" and the X'th data in "MAPO 1st" are a set, and they must be added or deleted at the same time.<br>
+(In some cases, adding only "MAPB 2nd" may not cause a crash, but it can slip through without making contact, or it may crash if destroyed by explosives.)<br>
+After adding or deleting the sets, each offset is shifted by the addition or deletion.<br>
+Then, in theory, you should be able to add or delete map objects.<br>
