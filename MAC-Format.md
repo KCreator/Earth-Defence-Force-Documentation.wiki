@@ -275,7 +275,7 @@ In MAPO's 1st table data, data that does not follow the rules, such as 3F800000 
 | 0x34 | 4 | Always zero ? |
 
 I noticed in my recent research that 0x3C may be the correct data size.<br>
-Also, there may be an offset in 0x30 and 0x3C depending on the data.<br>
+Also, there may be an offset in 0x30 and 0x38 depending on the data.<br>
 I'll do some more research and fix it.<br>
 
 ## **MAPO's 4th table:** 4 (0x04) bytes
