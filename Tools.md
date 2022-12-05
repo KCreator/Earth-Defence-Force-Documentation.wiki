@@ -21,6 +21,6 @@
 * [AWB Unpacker/Repacker](https://steamcommunity.com/sharedfiles/filedetails/?id=632355452): A tool for Unpacking & Packing AWB audio packages 
 * [Eternity Audio Tool](https://animegamemods.freeforums.net/thread/618/eternity-audio-tool-link-tutorial): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
-* [BroGamer4256's Subtitles](https://github.com/BroGamer4256/subtitles): this addeds a subtitle window on top of the game, can be use to translate any EDF game to any language (Supports EDF 5 atm)
+* [BroGamer4256's Subtitles](https://github.com/BroGamer4256/subtitles): this addeds a subtitle window on top of the game when in mission, can be use to translate any EDF game to any language (Supports EDF 5 atm)
 ### The EVERYTHING MODDING PACKAGE (Every single EDF modding tool is in this package)
 * [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage.
