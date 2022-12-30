@@ -26,8 +26,8 @@ The MAC file is divided into blocks with the following headers.
 | 0x00 | 4 | Always 'MARC' |
 | 0x04 | 4 | Always 05 00 00 00 |
 | 0x08 | 4 | Offset to data start position = header size |
-| 0x0C | 4 | Unknown |
-| 0x10 | 4 | Unknown |
+| 0x0C | 4 | Unknown(Same value as 0x10, related to file size) |
+| 0x10 | 4 | Unknown(Same value as 0x0C, related to file size) |
 | 0x14 | 4 | Offset to [MARC's table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#marcs-table-24-0x18-bytes) entry (***offset from this position***). |
 | 0x18 | 4 | Count of elements in the table. 24 bytes per count. |
 | 0x1C | 4 | Offset to string table contains "elec_wire_default.erb" |
@@ -75,7 +75,7 @@ The table numbers are defined in the order of appearance in the header. <br>Note
 | 0x4C | 4 | Always zero ? |
 | 0x50 | 4 | Offset to SGO that contains the string "Brightness" and "cloudy2" weather (***offset from this position***). |
 | 0x54 | 4 | Always zero ? |
-| 0x58 | 4 | Always zero ? |
+| 0x58 | 4 | Offset to SGO that contains the string "Brightness" and "night" weather (***offset from this position***). |
 | 0x5C | 4 | Always zero ? |
 | 0x60 | 4 | Always zero ? |
 | 0x64 | 4 | Always zero ? |
@@ -100,14 +100,14 @@ The table numbers are defined in the order of appearance in the header. <br>Note
 | 0x08 | 4 | Always zero ? |
 | 0x0C | 4 | Offset to string contains (.mdx) or (.mosb) or (.trb) (***offset from this position***). |
 | 0x10 | 4 | Unknown (always FF FF FF FF ?) |
-| 0x14 | 4 | Always zero ? |
+| 0x14 | 4 | Unknown Offset(zero in most cases) |
 | 0x18 | 4 | Unknown float value(maybe related to LOD?) |
 | 0x1C | 4 | Unknown float value(maybe related to LOD?) |
-| 0x20 | 4 | Always zero ? |
+| 0x20 | 4 | Unknown Offset(zero in most cases)  |
 | 0x24 | 4 | Unknown (always 00 00 80 BF ?) |
-| 0x28 | 4 | Always zero ? |
+| 0x28 | 4 | Unknown Offset(zero in most cases)  |
 | 0x2C | 4 | Unknown (always 00 00 80 BF ?) |
-| 0x20 | 4 | Always zero ? |
+| 0x30 | 4 | Always zero ? |
 | 0x34 | 4 | Always zero ? |
 
 
@@ -128,12 +128,12 @@ Relates to the coordinates of the map object.
 | 0x20 | 4 | Always zero ? |
 | 0x24 | 4 | Always zero ? |
 | 0x28 | 4 | Always zero ? |
-| 0x2C | 4 | Always zero ? |
-| 0x20 | 4 | Always zero ? |
-| 0x34 | 4 | Unknown |
-| 0x38 | 4 | Unknown |
-| 0x3C | 4 | Unknown |
-| 0x40 | 4 | Unknown |
+| 0x2C | 4 | Unknown Offset<br>Seen with objects that have another object on top <br>(e.g. a train station building with a car in NW_KITAGUNICITY.MAC) |
+| 0x30 | 4 | Always zero ? |
+| 0x34 | 4 | Unknown value |
+| 0x38 | 4 | Unknown value |
+| 0x3C | 4 | Unknown value |
+| 0x40 | 4 | Unknown value |
 
 ## **MAPB's 3rd table:** 16 (0x10) bytes
 
@@ -239,7 +239,7 @@ In MAPO's 1st table data, data that does not follow the rules, such as 3F800000 
 
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Always zero ? |
+| 0x00 | 4 | Basically zero, but may have an offset. |
 | 0x04 | 4 | Offset to [MAPO's 4th table](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format#mapos-4th-table-4-0x04-bytes) data<br> (Then jump from 4ht table to 3rd table) |
 | 0x08 | 4 | Unknown int ? |
 | 0x0C | 4 | Unknown float |
@@ -255,7 +255,7 @@ In MAPO's 1st table data, data that does not follow the rules, such as 3F800000 
 | 0x04 | 4 | Unknown int ? |
 | 0x08 | 4 | Unknown float |
 
-## **MAPO's 3rd table:** 56 (0x38) bytes
+## **MAPO's 3rd table:** 60 (0x3C) bytes
 
 | Offset | Size | Description |
 |-|-|-|
@@ -271,12 +271,9 @@ In MAPO's 1st table data, data that does not follow the rules, such as 3F800000 
 | 0x24 | 4 | Unknown float |
 | 0x28 | 4 | Offset to string contains (_lod.mdb) |
 | 0x2C | 4 | Always zero ? |
-| 0x30 | 4 | Always zero ? |
+| 0x30 | 4 | Unknown Offset |
 | 0x34 | 4 | Always zero ? |
-
-I noticed in my recent research that 0x3C may be the correct data size.<br>
-Also, there may be an offset in 0x30 and 0x38 depending on the data.<br>
-I'll do some more research and fix it.<br>
+| 0x38 | 4 | Unknown Offset |
 
 ## **MAPO's 4th table:** 4 (0x04) bytes
 
