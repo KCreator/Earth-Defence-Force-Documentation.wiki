@@ -11,7 +11,7 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 =====================================================
 
 TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will have GameMode_Scenario & GameMode_DescScenario to change or add text
-Anything in this () can be changed to anything within this ==== bracket
+() anything in this bellow can be changed to anything
 
 {
   "type": "ptr",
@@ -86,7 +86,7 @@ Anything in this () can be changed to anything within this ==== bracket
           ]
         },
         {
-          Repeted 4 more times for the 4 other difficultys
+          Repeted 4 more times
         }
       ]
     },
@@ -198,7 +198,12 @@ Divided by 10 to get the actual multiplier
 
 {"type": "float", "value": Minimum value of the upper limit of the LV to be produced (actually +0.1)},
 {"type": "float", "value": Maximum value of the upper limit of the LV to be produced (actually +0.1)},
-{"type": "float", "value": Range of falling levels}
+{"type": "float", "value": Range of falling levels
+                           0.20000000298023224}       0-5
+                           0.25}                      0-10
+                           0.30000001192092896}       5-15
+                           1}                         10-35
+}
 
 
 {"type": "float", "value": 0},                        OFF|ON
@@ -258,7 +263,7 @@ Divided by 10 to get the actual multiplier
 
 {"type": "float", "value": Durability},
 {"type": "float", "value": Firepower},
-{"type": "float", "value": 1}
+{"type": "float", "value": Allways 1?} 
 
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
@@ -339,8 +344,8 @@ Divided by 10 to get the actual multiplier
 ====================================================={{{Weapon limit}}}
 
 
-Top value is is the weapon level limit at the start of the game mode
-Bottom value is is the weapon level limit at the end of the game mode
+{"type": "float", "value": weapon level limit at the start of the mission play list},
+{"type": "float", "value": weapon level limit at the end of the mission play list}
 The level cap will be times by 25. TO DISABLE -1
 
 
@@ -382,9 +387,9 @@ The level cap will be times by 25. TO DISABLE -1
 ====================================================={{{Online Armor Limit}}}
 
 
-Armor limit at the start of the game mode 
-Armor limit at the end of the game mode 
-with a set negitive percentage
+{"type": "int", "value": Armor limit at the start of the game mode},
+{"type": "int", "value": Armor limit at the end of the game mode}
+The values are set with a negitive percentage to each class
 Fencer     = -19.975%
 AirRaider  = -35.98%
 Ranger     = -35.98%
@@ -428,6 +433,12 @@ Wing Diver = -59.985%
 {"type": "int", "value": 25000}                        5
 
 ====================================================={{{OVERALL}}}
+
+{"type": "int", "value": Is online?},
+{"type": "int", "value": Menu Mission pack?},
+{"type": "int", "value": Is online?},
+{"type": "int", "value": Unknown but allways 0?},
+
 
 {"type": "int", "value": 0},                          OFF
 {"type": "int", "value": 0},
