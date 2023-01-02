@@ -1,5 +1,8 @@
-### The hud is connected to many files
+# The Hud/Menu system for EDF 5 is connected to many files this is meant to be a guide on helping changing the major part of the menu system
 
+### Shortcuts
+[Mission config](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#defaultpackageconfig)  
+[Loading Screen tips](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#LOADING-SCREEN)  
 
 ## DEFAULTPACKAGE\CONFIG 
 ```
@@ -477,3 +480,9 @@ Wing Diver = -59.985%
 
 {"type": "int", "value": 1}                           ON|DLCON1|DLCON2
 ```
+
+## LOADING-SCREEN
+The images for the loading screen tips information is stored in 2 different locations, The text description per image is found in the ```TEXTTABLE_XBOX.(language).TXT.SGO``` and find the ```Loading_Desc_0**``` string to add/remove/edit the text as needed. 
+while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear on the tips_max_number integer (Default is 24), also images can have alt forms if layed out as  ```LOADINGIMAGEXX.(language).DDS```
+
+
