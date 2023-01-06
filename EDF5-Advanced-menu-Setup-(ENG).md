@@ -238,7 +238,7 @@ Divided by 10 to get the actual multiplier
 {"type": "float", "value": 0.30000001192092896}
 
 {"type": "float", "value": 1.774999976158142},        DLCOFF2|DLCON2
-{"type": "float", "value": 2.5},                      2      |3
+{"type": "float", "value": 2.5},                      2,3    |3
 {"type": "float", "value": 0.25}
 
 {"type": "float", "value": 2},                        OFF|ON
@@ -253,12 +253,12 @@ Divided by 10 to get the actual multiplier
 {"type": "float", "value": 3.5},                      4      |4
 {"type": "float", "value": 0.30000001192092896}
 
-{"type": "float", "value": 4},                        DLCON1
-{"type": "float", "value": 4.5},                      5
+{"type": "float", "value": 4},                        DLCOFF1|DLCON1
+{"type": "float", "value": 4.5},                      5      |5
 {"type": "float", "value": 1}
 
-{"type": "float", "value": 4.25},                     DLCON2
-{"type": "float", "value": 4.75},                     5
+{"type": "float", "value": 4.25},                     DLCOFF2|DLCON2
+{"type": "float", "value": 4.75},                     5      |5
 {"type": "float", "value": 1}
 
 ====================================================={{{OnlineCorrection}}}
