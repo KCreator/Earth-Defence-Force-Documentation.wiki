@@ -106,8 +106,8 @@ TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will have GameMode_Scenario & GameMode_DescScena
 ====================================================={{{missionDifficultyScale}}}
 
 
-{"type": "float", "value": Difficulty at the start of the game mode},
-{"type": "float", "value": Difficulty at the end of the game mode}
+{"type": "float", "value": Difficulty at the start of the game mission pack mode},
+{"type": "float", "value": Difficulty at the end of the game mission pack mode}
 Divided by 10 to get the actual multiplier
 
 
@@ -199,7 +199,7 @@ Divided by 10 to get the actual multiplier
 ====================================================={{{WeaponDrops}}}
 
 
-{"type": "float", "value": Minimum value of the upper limit of the LV to be produced},  1==25Levels
+{"type": "float", "value": Minimum value of the upper limit of the LV to be produced},
 {"type": "float", "value": Maximum value of the upper limit of the LV to be produced},
 {"type": "float", "value": Range of falling levels
                            0.20000000298023224}       0-5
@@ -207,6 +207,7 @@ Divided by 10 to get the actual multiplier
                            0.30000001192092896}       5-15
                            1}                         10-35
 }
+The level cap will be times by 25.
 
 
 {"type": "float", "value": 0},                        OFF|ON
@@ -347,8 +348,8 @@ Divided by 10 to get the actual multiplier
 ====================================================={{{Weapon limit}}}
 
 
-{"type": "float", "value": weapon level limit at the start of the mission play list},
-{"type": "float", "value": weapon level limit at the end of the mission play list}
+{"type": "float", "value": weapon level limit at the start of the mission pack list},
+{"type": "float", "value": weapon level limit at the end of the mission pack list}
 The level cap will be times by 25. TO DISABLE -1
 
 
@@ -390,8 +391,8 @@ The level cap will be times by 25. TO DISABLE -1
 ====================================================={{{Online Armor Limit}}}
 
 
-{"type": "int", "value": Armor limit at the start of the game mode},
-{"type": "int", "value": Armor limit at the end of the game mode}
+{"type": "int", "value": Armor limit at the start of the game mission pack mode},
+{"type": "int", "value": Armor limit at the end of the game mission pack mode}
 The values are set with a negitive percentage to each class
 Fencer     = -19.975%
 AirRaider  = -35.98%
