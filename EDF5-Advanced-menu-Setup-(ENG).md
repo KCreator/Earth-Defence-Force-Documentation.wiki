@@ -142,7 +142,7 @@ Divided by 10 to get the actual multiplier
 {"type": "float", "value": 60}                        3      |3
 
 {"type": "float", "value": 60},                       DLCOFF2|DLCON2
-{"type": "float", "value": 110}                       2      |3
+{"type": "float", "value": 110}                       3      |3
 
 {"type": "float", "value": 70},                       OFF|ON
 {"type": "float", "value": 150}                       4  |4
