@@ -226,7 +226,7 @@ Divided by 10 to get the actual multiplier
 {"type": "float", "value": 0.20000000298023224}
 
 {"type": "float", "value": 1},                        DLCOFF2|DLCON2
-{"type": "float", "value": 1.5},                      1      |1
+{"type": "float", "value": 1.5},                      1,2    |1
 {"type": "float", "value": 0.20000000298023224}
 
 {"type": "float", "value": 1},                        DLCOFF1|DLCON1
