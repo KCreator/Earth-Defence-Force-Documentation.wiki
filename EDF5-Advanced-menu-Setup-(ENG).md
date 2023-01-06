@@ -89,7 +89,7 @@ TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will have GameMode_Scenario & GameMode_DescScena
           ]
         },
         {
-          Repeted 4 more times
+          Repeated 4 more times to set Normal, Hard, Hardest, Inferno Difficultys
         }
       ]
     },
@@ -199,8 +199,8 @@ Divided by 10 to get the actual multiplier
 ====================================================={{{WeaponDrops}}}
 
 
-{"type": "float", "value": Minimum value of the upper limit of the LV to be produced (actually +0.1)},
-{"type": "float", "value": Maximum value of the upper limit of the LV to be produced (actually +0.1)},
+{"type": "float", "value": Minimum value of the upper limit of the LV to be produced},  1==25Levels
+{"type": "float", "value": Maximum value of the upper limit of the LV to be produced},
 {"type": "float", "value": Range of falling levels
                            0.20000000298023224}       0-5
                            0.25}                      0-10
