@@ -313,11 +313,11 @@ Divided by 10 to get the actual multiplier
 {"type": "float", "value": 0.75},                     OFF|DLCOFF1|DLCOFF2
 {"type": "float", "value": 0.5}                       3  |3      |3
 
-{"type": "float", "value": 1},                        OFF|ON|DLCOFF1|DLCON1|DLCOFF2|DLCON2
-{"type": "float", "value": 0.5}                       4  |2 |4      |4     |4      |2
+{"type": "float", "value": 1},                        OFF|ON|DLCON1|DLCON1|DLCOFF2|DLCON2
+{"type": "float", "value": 0.5}                       4  |2 |4     |2     |4      |2
 
-{"type": "float", "value": 1.25},                     OFF|ON|DLCOFF1|DLCON1|DLCON2
-{"type": "float", "value": 0.5}                       5  |3 |5      |3     |3
+{"type": "float", "value": 1.25},                     OFF|ON|DLCOFF1|DLCON1|DLCOFF2|DLCON2
+{"type": "float", "value": 0.5}                       5  |3 |5      |3     |5      |3
 
 {"type": "float", "value": 1.5},                      ON |DLCOFF1|DLCON2
 {"type": "float", "value": 0.5}                       4,5|4,5    |4,5
