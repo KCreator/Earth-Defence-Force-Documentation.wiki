@@ -10,7 +10,8 @@ Documentation of various SGO nodes.
 [customparameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#CustomParameter)   
 [WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)                           
 [Equipment-Effects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Equipment-Effects)                
-[bike_control](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bike_control)
+[bike_control](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bike_control)   
+[game_object_camera_setting](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#game_object_camera_setting)            
 
 # Special Types
 ### Sound Parameters
@@ -613,6 +614,17 @@ Size: 10
 |Float|unknown|unknown|
 |Float|unknown|unknown|
 |Float|unknown|unknown|
+
+# game_object_camera_settings node
+
+Size: 4
+
+|Type|Description|Behavour|
+|---|---|---|
+|Struct|Orientation 1||
+|Struct|Orientation 2||
+|Float|Unknown||
+|Float|Follow Speed||
 
 ## zonbi711 note
 ### メモ書き
