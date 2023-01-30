@@ -1,5 +1,5 @@
-### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/categories/1/)   
-### [Link to EDF4.1 nexusmods page](https://www.nexusmods.com/earthdefenseforce4.1theshadowofnewdespair/mods/categories/1/)   
+### [Link to EDF5 nexusmods page](https://www.nexusmods.com/earthdefenseforce5/mods/)   
+### [Link to EDF4.1 nexusmods page](https://www.nexusmods.com/earthdefenseforce41theshadowofnewdespair/mods/)   
 
 ## Overhauls
 
