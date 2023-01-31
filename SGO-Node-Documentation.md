@@ -136,11 +136,11 @@ Size: 4
 Size: 6   
 |Type|Description|Behavour|
 |---|---|---|
-|Float|Body Turning Speed| ? |
-|Float|MAX SPEED| ? |
+|Float|Gravity| ? |
+|Float|Max Speed| ? |
 |Float|Breaks|How fast do you want it to stop, float on 1 to stop on a dime|
 |Float| ? | ? |
-|Float| ? | ? |
+|Float|Body Turning Speed| ? |
 |Float|Acceleration| ? |
 
 ***Jumping***  
