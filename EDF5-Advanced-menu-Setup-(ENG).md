@@ -1,35 +1,37 @@
-# The Hud/Menu system for EDF 5 is connected to many files this is meant to be a guide on helping changing the major part of the menu system
+The menu system for EDF 5 is connected to many files. This is meant to be a guide on helping changing the major part of the menu system.
 
-### Shortcuts
-[Mission config](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#defaultpackageconfig)  
-[Loading Screen tips](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#LOADING-SCREEN)  
+**Shortcuts**
 
-## DEFAULTPACKAGE\CONFIG 
+[Mission config](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#configsgo-gamemodes)  
+[Loading Screen tips](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#LOADINGSCREEN)  
+
+# CONFIG.SGO Gamemodes
+
+Located in the DEFAULTPACKAGE folder, this file sets up the gamemodes and DLC mission packs. The following is an annotated excerpt to explain what each node does and what its intended order is; it cannot be used directly as a file.
+
+## Overall Layout
+
+TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will contain mode titles and descriptions. %LOCALE% is a variable for the two-letter language indicator. EN is for English, JA is for Japanese, etc.
+
+Detailed structs inside {{{}}} are explained in further detail in their own sections below.
+
 ```
-OFF = Offline,                  ON = Online,
-DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
-DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
-
 =====================================================
-
-TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will have GameMode_Scenario & GameMode_DescScenario to change or add text
-() anything in this bellow can be changed to anything
 
 {
   "type": "ptr",
   "value": [
-    {"type": "string", "value": "(GameMode_Scenario)"},
-    {"type": "string", "value": "(GameMode_DescScenario)"},
-    {"type": "string", "value": "(UseScenarioImage).dds"},
-    {"type": "string", "value": "(Song to use in the music files)"},
-    {"type": "string", "value": "MAIN.GST"},
+    {"type": "string", "value": "GameMode_Scenario"},           --The title on the mode selection screen
+    {"type": "string", "value": "GameMode_DescScenario"},       --The mode's description
+    {"type": "string", "value": "off_scenario.%LOCALE%.dds"},   --The preview image, located inside UI/MODESELECTIMG.RAB
+    {"type": "string", "value": "BGM_E5S02_EDFHonbu"},          --Song to play inside the menu
+    {"type": "string", "value": "MAIN.GST"},                    --A save filename. Leave alone unless you know what you're doing
     {
       "type": "ptr",
       "value": [
-        {"type": "string", "value": "app:/Mission/(MissionList).sgo"},
-        {"type": "string", "value": "app:/Mission/(MissionText).sgo"},
-        {"type": "string", "value": "app:/Mission/(MissionImage).rab"}
+        {"type": "string", "value": "app:/Mission/MissionList.offline.list.sgo"},   --The mission list the mode will use
+        {"type": "string", "value": "app:/Mission/MissionList.offline.txt.%LOCALE%.sgo"},   --The mission text list
+        {"type": "string", "value": "app:/Mission/MissionList.offline.image.rab"}   --The RAB that will contain preview images
       ]
     },
     {
@@ -89,11 +91,11 @@ TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will have GameMode_Scenario & GameMode_DescScena
           ]
         },
         {
-          Repeated 4 more times to set Normal, Hard, Hardest, Inferno Difficultys
+          Repeated 4 more times to set Normal, Hard, Hardest, Inferno difficulties
         }
       ]
     },
-    {{{OVERALL}}}
+    {{{Miscellaneous}}}
     {
       "type": "ptr",
       "value": [
@@ -102,14 +104,23 @@ TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will have GameMode_Scenario & GameMode_DescScena
     }
   ]
 },
+```
 
+## Mission Difficulty Scale
+
+These values set the entity health and damage progression throughout the missions in each difficulty. The value is **divided by 10** to get the actual multiplier.
+
+```
 ====================================================={{{missionDifficultyScale}}}
 
+{"type": "float", "value": Difficulty scalar for the first mission in the list},
+{"type": "float", "value": Difficulty scalar for the last mission in the list}
 
-{"type": "float", "value": Difficulty at the start of the game mission pack mode},
-{"type": "float", "value": Difficulty at the end of the game mission pack mode}
-Divided by 10 to get the actual multiplier
-
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 5},                        OFF|ON
 {"type": "float", "value": 15}                        1  |1
@@ -161,15 +172,27 @@ Divided by 10 to get the actual multiplier
 
 {"type": "float", "value": 250},                      DLCOFF2|DLCON2
 {"type": "float", "value": 330}                       5      |5
+```
 
+## Player Count Difficulty Scale
+
+This determines the extra enemy scaling based on how many players are present.
+
+((TODO: Does splitscreen count as two players?))
+
+```
 ====================================================={{{PlayerCountDiffScale}}}
-
 
 {"type": "float", "value": 1 Player Diff Scale},
 {"type": "float", "value": 2 Players Diff Scale},
 {"type": "float", "value": 3 Players Diff Scale},
 {"type": "float", "value": 4 Players Diff Scale}
 
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
 {"type": "float", "value": 1},                        1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
@@ -195,20 +218,29 @@ Divided by 10 to get the actual multiplier
 {"type": "float", "value": 1.100000023841858},        5 |5     |5
 {"type": "float", "value": 1.149999976158142},
 {"type": "float", "value": 1.2000000476837158}
+```
 
+## Weapon Drop Rate
+
+The range of levels that weapons will drop at from the first to last mission. The level cap will be multiplied by 25.
+
+```
 ====================================================={{{WeaponDrops}}}
-
 
 {"type": "float", "value": Minimum value of the upper limit of the LV to be produced},
 {"type": "float", "value": Maximum value of the upper limit of the LV to be produced},
-{"type": "float", "value": Range of falling levels
+{"type": "float", "value": Range of falling levels ((psssst, what's this mean, FevDuck?))
                            0.20000000298023224}       0-5
                            0.25}                      0-10
                            0.30000001192092896}       5-15
                            1}                         10-35
 }
-The level cap will be times by 25.
 
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 0},                        OFF|ON
 {"type": "float", "value": 0.949999988079071},        1  |1
@@ -261,14 +293,24 @@ The level cap will be times by 25.
 {"type": "float", "value": 4.25},                     DLCOFF2|DLCON2
 {"type": "float", "value": 4.75},                     5      |5
 {"type": "float", "value": 1}
+```
 
+## Online Correction
+
+Another layer of multipliers intended for online tuning. (This section affects enemies only?)
+
+```
 ====================================================={{{OnlineCorrection}}}
-
 
 {"type": "float", "value": Durability},
 {"type": "float", "value": Firepower},
-{"type": "float", "value": Allways 1?} 
+{"type": "float", "value": Always 1?} 
 
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
 {"type": "float", "value": 1},                        1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
@@ -297,13 +339,23 @@ The level cap will be times by 25.
 {"type": "float", "value": 2},                        DLCON2
 {"type": "float", "value": 2},                        5
 {"type": "float", "value": 1}
+```
 
+## Infantry Correction
+
+These multipliers affect on-foot AI soldiers.
+
+```
 ====================================================={{{InfantryCorrection}}}
-
 
 {"type": "float", "value": Durability},
 {"type": "float", "value": Firepower} 
 
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF|ON|DLCOFF1|DLCON1|DLCOFF2|DLCON2
 {"type": "float", "value": 0.75}                      1  |1 |1      |1     |1      |1
@@ -322,13 +374,23 @@ The level cap will be times by 25.
 
 {"type": "float", "value": 1.5},                      ON |DLCOFF1|DLCON2
 {"type": "float", "value": 0.5}                       4,5|4,5    |4,5
+```
 
+## Vehicle Correction
+
+This changes the scaling on vehicles.
+
+```
 ====================================================={{{VehicleCorrection}}}
-
 
 {"type": "float", "value": Durability},
 {"type": "float", "value": Firepower} 
 
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
 {"type": "float", "value": 1}                         1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
@@ -344,20 +406,29 @@ The level cap will be times by 25.
 
 {"type": "float", "value": 1.5},                      ON|DLCON1|DLCON2
 {"type": "float", "value": 1.5}                       5 |5     |5
+```
 
+## Weapon Limit
+
+This controls the level limits on weapons. The level cap will be **multiplied by 25**. -1 means no limit.
+
+```
 ====================================================={{{Weapon limit}}}
 
+{"type": "float", "value": Weapon level limit on the first mission},
+{"type": "float", "value": Weapon level limit on the last mission}
 
-{"type": "float", "value": weapon level limit at the start of the mission pack list},
-{"type": "float", "value": weapon level limit at the end of the mission pack list}
-The level cap will be times by 25. TO DISABLE -1
-
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": -1},                       DLCON1|DLCON2
 {"type": "float", "value": -1}                        5     |5
 
 {"type": "int", "value": 0},                          OFF      |DLCOFF1  |DLCOFF2  
-{"type": "int", "value": 0}                           1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
+{"type": "int", "value": 0}                           1,2,3,4,5|1,2,3,4,5|1,2,3,4,5   --what's this?
 
 {"type": "float", "value": 0.10000000149011612},      ON
 {"type": "float", "value": 1.100000023841858}         1,2
@@ -385,20 +456,33 @@ The level cap will be times by 25. TO DISABLE -1
 
 {"type": "float", "value": 2.4000000953674316},       ON
 {"type": "float", "value": 3.200000047683716},        5
-{"type": "float", "value": 3.999000072479248},
+{"type": "float", "value": 3.999000072479248},   --there's a second?
 {"type": "float", "value": 3.999000072479248}
+```
 
+## Armor Limit
+
+The maximum armor that can be used on missions. The values are set with a negative percentage to each class:
+
+``Fencer     = -19.975%``
+
+``AirRaider  = -35.98%``
+
+``Ranger     = -35.98%``
+
+``Wing Diver = -59.985%``
+
+```
 ====================================================={{{Online Armor Limit}}}
 
+{"type": "int", "value": Armor limit on the first mission in the list},
+{"type": "int", "value": Armor limit at the last mission in the list}
 
-{"type": "int", "value": Armor limit at the start of the game mission pack mode},
-{"type": "int", "value": Armor limit at the end of the game mission pack mode}
-The values are set with a negitive percentage to each class
-Fencer     = -19.975%
-AirRaider  = -35.98%
-Ranger     = -35.98%
-Wing Diver = -59.985%
-
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "int", "value": 350},                        ON
 {"type": "int", "value": 2000}                        1,2
@@ -430,19 +514,30 @@ Wing Diver = -59.985%
 {"type": "int", "value": 8000},                       ON
 {"type": "int", "value": 20000}                       5
 
-{"type": "int", "value": 14000},                       DLCON1
-{"type": "int", "value": 20000}                        5
+{"type": "int", "value": 14000},                      DLCON1
+{"type": "int", "value": 20000}                       5
 
-{"type": "int", "value": 20000},                       DLCON2
-{"type": "int", "value": 25000}                        5
+{"type": "int", "value": 20000},                      DLCON2
+{"type": "int", "value": 25000}                       5
+```
 
-====================================================={{{OVERALL}}}
+## Miscellaneous
 
-{"type": "int", "value": Is online?},
-{"type": "int", "value": Menu Mission pack?},
-{"type": "int", "value": Is online?},
-{"type": "int", "value": Unknown but allways 0?},
+These are non-difficulty specific settings that affect the gamemode.
 
+```
+====================================================={{{Miscellaneous}}}
+
+{"type": "int", "value": Is online. Caused black screen and mission failure in Offline mode},
+{"type": "int", "value": Mission pack identifier},
+{"type": "int", "value": Menu type. 0 = offline, 1 = online, 2 = versus},
+{"type": "int", "value": VersusMap SGO. If none, is a 0 int; otherwise a string},
+
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "int", "value": 0},                          OFF
 {"type": "int", "value": 0},
@@ -473,8 +568,23 @@ Wing Diver = -59.985%
 {"type": "int", "value": 2},
 {"type": "int", "value": 1},
 {"type": "int", "value": 0},
+```
 
+## Local Players for Mode
+
+Settings for the amount of local players in this mode.
+
+```
 ====================================================={{{LocalPlayerCount}}}
+
+{"type": "int", "value": Required local players},
+{"type": "int", "value": Maximum local players (optional)}
+
+=====================================================
+OFF = Offline,                  ON = Online,
+DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
+DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
+1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "int", "value": 1},                          OFF|DLCOFF1|DLCOFF2
 {"type": "int", "value": 2}
@@ -482,7 +592,7 @@ Wing Diver = -59.985%
 {"type": "int", "value": 1}                           ON|DLCON1|DLCON2
 ```
 
-## LOADING-SCREEN
+# Loading Screen
 The images for the loading screen tips information is stored in 2 different locations, The text description per image is found in the ```TEXTTABLE_XBOX.(language).TXT.SGO``` and find the ```Loading_Desc_0**``` & ```Loading_Title_0**``` strings to add/remove/edit the text as needed. 
 while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear on the tips_max_number integer (Default is 24), also images can have alt forms if layed out as  ```LOADINGIMAGEXX.(language).DDS```
 
