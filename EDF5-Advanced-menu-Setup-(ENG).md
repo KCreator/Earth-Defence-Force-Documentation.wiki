@@ -4,6 +4,7 @@ The menu system for EDF 5 is connected to many files. This is meant to be a guid
 
 [Mission config](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#configsgo-gamemodes)  
 [Loading Screen tips](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#LOADINGSCREEN)  
+[Weapon Table WIP](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#WEAPON TABLE)
 
 # CONFIG.SGO Gamemodes
 
@@ -596,4 +597,19 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 The images for the loading screen tips information is stored in 2 different locations, The text description per image is found in the ```TEXTTABLE_XBOX.(language).TXT.SGO``` and find the ```Loading_Desc_0**``` & ```Loading_Title_0**``` strings to add/remove/edit the text as needed. 
 while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear on the tips_max_number integer (Default is 24), also images can have alt forms if layed out as  ```LOADINGIMAGEXX.(language).DDS```
 
-
+#WEAPON TABLE
+```
+{
+          "type": "ptr",
+          "value": [
+            {"type": "string", "value": "WEAPONNAME"},                   |Same value
+            {"type": "string", "value": "app:/weapon/WEAPONNAME.sgo"},   |
+            {"type": "int", "value": 0},                                  Weapon category
+            {"type": "float", "value": 1},                                Unknown always 1?
+            {"type": "float", "value": 0.10000000149011612},              Weapon Level *25
+            {"type": "int", "value": 0},                                  Unknown always 0?
+            {"type": "ptr", "value": null},                               Unknown but changes
+            {"type": "int", "value": 0}                                   Unknown but changes
+          ]
+        },
+```
