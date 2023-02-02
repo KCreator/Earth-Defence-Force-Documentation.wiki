@@ -439,8 +439,8 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 {"type": "float", "value": -1},                       DLCON1|DLCON2
 {"type": "float", "value": -1}                        5     |5
 
-{"type": "int", "value": 0},                          OFF      |DLCOFF1  |DLCOFF2  
-{"type": "int", "value": 0}                           1,2,3,4,5|1,2,3,4,5|1,2,3,4,5   --what's this?
+{"type": "int", "value": 0}                           OFF      |DLCOFF1  |DLCOFF2  
+Is a null array in offline                            1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
 
 {"type": "float", "value": 0.10000000149011612},      ON
 {"type": "float", "value": 1.100000023841858}         1,2
@@ -468,7 +468,7 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 
 {"type": "float", "value": 2.4000000953674316},       ON
 {"type": "float", "value": 3.200000047683716},        5
-{"type": "float", "value": 3.999000072479248},   --there's a second?
+{"type": "float", "value": 3.999000072479248},   --there is indeed another two values for Online Inferno
 {"type": "float", "value": 3.999000072479248}
 ```
 
@@ -495,6 +495,9 @@ OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+
+{"type": "int", "value": 0}                           OFF      |DLCOFF1  |DLCOFF2  
+Is a null array in offline                            1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
 
 {"type": "int", "value": 350},                        ON
 {"type": "int", "value": 2000}                        1,2
