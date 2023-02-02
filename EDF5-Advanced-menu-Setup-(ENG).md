@@ -2,9 +2,19 @@ The menu system for EDF 5 is connected to many files. This is meant to be a guid
 
 **Shortcuts**
 
-[Mission config](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#configsgo-gamemodes)  
-[Loading Screen tips](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#loading-screen)  
-[Weapon Table WIP](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#weapon-table)  
+[**Config SGO Gamemodes**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#configsgo-gamemodes)  
+[Mission Difficulty Scale](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#mission-difficulty-scale)  
+[Player Count Difficulty Scale](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#player-count-difficulty-scale)  
+[Weapon Drop Rate](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#weapon-drop-rate)  
+[Online Correction](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#online-correction)  
+[Infantry Correction](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#infantry-correction)  
+[Vehicle Correction](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#vehicle-correction)  
+[Weapon Limit](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#weapon-limit)  
+[Armor Limit](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#armor-limit)  
+[Miscellaneous](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#miscellaneous)  
+[Local Player for Mode](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#local-players-for-mode)  
+[**Loading Screen Tip Messages**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#loading-screen)  
+[**Weapon Table**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#weapon-table)  
 
 # CONFIG.SGO Gamemodes
 
@@ -12,7 +22,7 @@ Located in the DEFAULTPACKAGE folder, this file sets up the gamemodes and DLC mi
 
 ## Overall Layout
 
-TEXTTABLE_XBOX.%LOCALE%.TXT.SGO will contain mode titles and descriptions. %LOCALE% is a variable for the two-letter language indicator. EN is for English, JA is for Japanese, etc.
+``TEXTTABLE_XBOX.%LOCALE%.TXT.SGO`` will contain mode titles and descriptions. ``%LOCALE%`` is a variable for the two-letter language indicator. EN is for English, JA is for Japanese, etc.
 
 Detailed structs inside {{{}}} are explained in further detail in their own sections below.
 
@@ -121,7 +131,7 @@ These values set the entity health and damage progression throughout the mission
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 5},                        OFF|ON
 {"type": "float", "value": 15}                        1  |1
@@ -193,7 +203,7 @@ This determines the extra enemy scaling based on how many players are present.
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
 {"type": "float", "value": 1},                        1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
@@ -223,25 +233,26 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 
 ## Weapon Drop Rate
 
-The range of levels that weapons will drop at from the first to last mission. The level cap will be multiplied by 25.
+The range of levels that weapons will drop at per mission. The values will be **multiplied by 25**.
 
 ```
 ====================================================={{{WeaponDrops}}}
 
-{"type": "float", "value": Minimum value of the upper limit of the LV to be produced},
-{"type": "float", "value": Maximum value of the upper limit of the LV to be produced},
-{"type": "float", "value": Range of falling levels ((psssst, what's this mean, FevDuck?))
-                           0.20000000298023224}       0-5
-                           0.25}                      0-10
-                           0.30000001192092896}       5-15
-                           1}                         10-35
-}
+{"type": "float", "value": Base level drop on first mission},
+{"type": "float", "value": Base level drop on last mission},
+{"type": "float", "value": Level spread subtraction range. After multiplying by 25, the drop range
+                           is created by subtracting both resulting numbers.}
+                           0.20000000298023224  =     0-5    
+                           0.25]                =     0-10
+                           0.30000001192092896] =     5-15
+                           1]                   =     10-35   -Drop range for a mission will be -10 and -35 of the mission's value.
+These examples come from vanilla calculations, so the formula may or may not differ between modded values.
 
 =====================================================
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 0},                        OFF|ON
 {"type": "float", "value": 0.949999988079071},        1  |1
@@ -298,7 +309,7 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 
 ## Online Correction
 
-Another layer of multipliers intended for online tuning. (This section affects enemies only?)
+Another layer of enemy multipliers intended for online tuning.
 
 ```
 ====================================================={{{OnlineCorrection}}}
@@ -311,7 +322,7 @@ Another layer of multipliers intended for online tuning. (This section affects e
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
 {"type": "float", "value": 1},                        1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
@@ -356,7 +367,7 @@ These multipliers affect on-foot AI soldiers.
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF|ON|DLCOFF1|DLCON1|DLCOFF2|DLCON2
 {"type": "float", "value": 0.75}                      1  |1 |1      |1     |1      |1
@@ -391,7 +402,7 @@ This changes the scaling on vehicles.
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": 1},                        OFF      |DLCOFF1  |DLCOFF2  
 {"type": "float", "value": 1}                         1,2,3,4,5|1,2,3,4,5|1,2,3,4,5
@@ -423,7 +434,7 @@ This controls the level limits on weapons. The level cap will be **multiplied by
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "float", "value": -1},                       DLCON1|DLCON2
 {"type": "float", "value": -1}                        5     |5
@@ -483,7 +494,7 @@ The maximum armor that can be used on missions. The values are set with a negati
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "int", "value": 350},                        ON
 {"type": "int", "value": 2000}                        1,2
@@ -538,7 +549,7 @@ These are non-difficulty specific settings that affect the gamemode.
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "int", "value": 0},                          OFF
 {"type": "int", "value": 0},
@@ -585,7 +596,7 @@ Settings for the amount of local players in this mode.
 OFF = Offline,                  ON = Online,
 DLCOFF1 = DLC 1 Offline,        DLCON1 = DLC 1 Online,
 DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
-1 = easy, 2 = normal, 3 = Hard, 4 = Hardest, 5 = Inferno
+1 = Easy, 2 = Normal, 3 = Hard, 4 = Hardest, 5 = Inferno
 
 {"type": "int", "value": 1},                          OFF|DLCOFF1|DLCOFF2
 {"type": "int", "value": 2}
