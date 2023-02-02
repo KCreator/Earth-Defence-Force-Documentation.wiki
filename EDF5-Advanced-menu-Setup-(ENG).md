@@ -4,7 +4,7 @@ The menu system for EDF 5 is connected to many files. This is meant to be a guid
 
 [Mission config](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#configsgo-gamemodes)  
 [Loading Screen tips](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#LOADINGSCREEN)  
-[Weapon Table WIP](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#WEAPON TABLE)
+[Weapon Table WIP](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#WEAPON_TABLE)  
 
 # CONFIG.SGO Gamemodes
 
