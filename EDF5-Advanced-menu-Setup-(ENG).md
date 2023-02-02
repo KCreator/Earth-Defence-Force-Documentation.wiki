@@ -597,7 +597,7 @@ DLCOFF2 = DLC 2 Offline,        DLCON2 = DLC 2 Online,
 The images for the loading screen tips information is stored in 2 different locations, The text description per image is found in the ```TEXTTABLE_XBOX.(language).TXT.SGO``` and find the ```Loading_Desc_0**``` & ```Loading_Title_0**``` strings to add/remove/edit the text as needed. 
 while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear on the tips_max_number integer (Default is 24), also images can have alt forms if layed out as  ```LOADINGIMAGEXX.(language).DDS```
 
-#WEAPON TABLE
+# WEAPON TABLE
 ```
 {
           "type": "ptr",
