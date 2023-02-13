@@ -9,6 +9,10 @@
 
 [Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1)   
 
+## Weapons Mods
+[EDFBOII Weapons Mods GDrive Link]
+(https://drive.google.com/drive/folders/1-mY_xDMz2_q7ZztiNPgfGKmo0V-Hazbw)
+
 ## Misc
 ### Emulator stuff
 [Neoprimal's EDF2P Playable Monster Codes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF2P-Playable-Enemies)   
