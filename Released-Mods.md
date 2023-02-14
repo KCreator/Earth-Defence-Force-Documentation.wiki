@@ -3,15 +3,17 @@
 
 ## Overhauls
 
-[EDF 4.1 Rebalance Mod](https://github.com/zeddidragon/sgott/releases)   
-[AUK233's EDF 4.1 "Limit Break" and "5.6" Mods](https://www.moddb.com/mods/earth-defense-force-4i5-mod)   
-[stafern's port of EDF2017 to 4.1](https://www.moddb.com/mods/edf41-mod-edf2017-simulator)   
+[EDF 4.1 Rebalance Mod](https://github.com/zeddidragon/sgott/releases): A rebalance of 4.1 that tweaks weapon performance, and adds some extra weapons. This is the first mod created using SGOTT.   
+[AUK233's EDF 4.1 "Limit Break" and "5.6" Mods](https://www.moddb.com/mods/earth-defense-force-4i5-mod): More descriptions can be found on the page. A total conversion mod for 4.1 and 5.   
+[stafern's port of EDF2017 to 4.1](https://www.moddb.com/mods/edf41-mod-edf2017-simulator): A remake of EDF 2017 build on 4.1's engine   
 
-[Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1)   
+[Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1): A game balance adjustment mod for EDF 5.   
 
 ## Weapons Mods
 [EDFBOII Weapons Mods ](https://drive.google.com/drive/folders/1-mY_xDMz2_q7ZztiNPgfGKmo0V-Hazbw)
 
+## Multiplayer
+[Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing): A PVP oriented mod designed for multiplayer use, replaces the main game's campaign.   
 
 ## Misc
 ### Emulator stuff
