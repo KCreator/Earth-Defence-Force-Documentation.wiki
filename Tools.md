@@ -4,13 +4,13 @@
 ### Mod Loader
 * [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1 & EDF5 that supports a variety of functions.
 ### Weapon/Object Tools
-* [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1.
+* [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1 & 5
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/): A W.I.P. UI-based weapon editor for EDF5.
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): An SGO editor that incorporates SGOTT to skip the conversion process.
 ### Texture and Model Tools
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a c-style format. An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
-* [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Rigging is not possible atm . . . If needed, Manual rigging work has to be done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)                
-* [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defence Force models directly.
+* [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Rigging import   is not possible atm . . . If needed, Manual rigging work has to be done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)                
+* [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defense Force models directly.
 ### Mission Editing & Map Editing Tools                
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.  An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
@@ -21,6 +21,6 @@
 * [AWB Unpacker/Repacker](https://steamcommunity.com/sharedfiles/filedetails/?id=632355452): A tool for Unpacking & Packing AWB audio packages 
 * [Eternity Audio Tool](https://animegamemods.freeforums.net/thread/618/eternity-audio-tool-link-tutorial): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
-* [BroGamer4256's Subtitles](https://github.com/BroGamer4256/subtitles): this addeds a subtitle window on top of the game when in mission, can be use to translate any EDF game to any language (Supports EDF 5 atm)
+* [BroGamer4256's Subtitles](https://github.com/BroGamer4256/subtitles): this adds a subtitle window on top of the game when in mission, can be use to translate any EDF game to any language (Supports EDF 5 atm)
 ### The EVERYTHING MODDING PACKAGE (Every single EDF modding tool is in this package)
-* [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage.
+* [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage. ALL MODS ARE IN THIS
