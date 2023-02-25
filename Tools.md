@@ -23,4 +23,4 @@
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
 * [BroGamer4256's Subtitles](https://github.com/BroGamer4256/subtitles): this adds a subtitle window on top of the game when in mission, can be use to translate any EDF game to any language (Supports EDF 5 atm)
 ### The EVERYTHING MODDING PACKAGE (Every single EDF modding tool is in this package)
-* [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage. ALL MODS ARE IN THIS
+* [FevGrave's AA-Master-Printer](https://github.com/FevGrave/AA-Master-Printer): Get this for ease of usage.
