@@ -17,7 +17,7 @@ Documentation of various SGO nodes.
 ### Sound Parameters
 Size: 6
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |int|Loop|0 or 1, whether it is a loop|
 |string|Sound Name|Name of the sound that will play|
@@ -29,7 +29,7 @@ Size: 6
 ### Colour Parameters
 Size: 4
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |float|Red|Red value of colour|
 |float|Green|Green value of colour|
@@ -39,7 +39,7 @@ Size: 4
 ### Vector 3
 Size: 3
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |float|X|X offset|
 |float|Y|Y offset|
@@ -48,7 +48,7 @@ Size: 3
 ### Star Rating Parameters
 Size: 
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Varies|Value at level 5|Used as a baseline for the level equation|
 
@@ -57,7 +57,7 @@ Note: This one is valid for EDF 5 Bombing runs
 Todo: Compare with other subprojectile nodes and determine if they are the same.
 Size: 
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |struct|Unknown|Unknown|
 |struct|Unknown|Unknown|
@@ -82,7 +82,7 @@ Size:
 ### Sub Projectile Struct 1
 Size: 
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |struct|Fire angle, use radians|float0 is vertical angle, float1 is horizontal angle.|
 |struct|Firepoint offset|float0 is distance from firepoint, float1 is firepoint height.|
@@ -96,7 +96,7 @@ Size:
 |float|= AmmoExplosion||
 |int|= AmmoAlive||
 |int|= AmmoIsPenetration|0 or 1, 1 is penetrate.|
-|struct|= AmmoColor|[Color](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|
+|struct|= AmmoColor|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|
 |Struct|= Ammo_CustomParameter||
 |String or Int|= AmmoModel|Some kinds of ammo require a model, otherwise 0.|
 |Int|Unknown||
@@ -106,7 +106,7 @@ Size:
 
 ### Summon customparameters
 Size: 4
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |String|Transporter Object|Path to object SGO of the transporter to use|
 |String|Transporter Box Object|Path to object SGO of the transporter box to use|
@@ -118,14 +118,14 @@ Size: 4
    
 ***Scaling***   
 Size: 2   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|HP Scale|Scales HP|
 |Float|Weapon Damage Scale|Scales weapon damage|
 
 ***Handling***   
 Size: 4   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|Movement Speed (Forward/Backward)|forward and backward speed (10 recommended)|
 |Float|Acceleration/Momentum||
@@ -134,7 +134,7 @@ Size: 4
 
 ***tanks***  
 Size: 6   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|Gravity| ? |
 |Float|Max Speed| ? |
@@ -145,7 +145,7 @@ Size: 6
 
 ***Jumping***  
 Size: 6   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|Jump Speed|jump height/distance/speed|
 |Float|Jump Charge?|time it takes to begin jump.  Higher the number the better, too high fucks up jump. 4 seems good.|
@@ -156,13 +156,13 @@ Size: 6
 
 ***Unknown***  
 Size: 1   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |struct|Unknown(Size of 3, all floats)||
 
 ***Equiped Weapons***  
 Size: 8   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Weapon Settings|Weapon 1||
 |Weapon Settings|Weapon 2||
@@ -175,7 +175,7 @@ Size: 8
 
 ***Unknown***  
 Size: 2   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|Unknown|Unknown|
 |Float|Unknown|Unknown|
@@ -200,10 +200,10 @@ Contents:
 [PileBunkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#pilebunkerbullet01)
 
 ## BombBullet01 & BombBullet02
-NOTE: 4.1 behavour, may be different in 5. BombBullet 02 comprises Limpet guns, BombBullet01 comprises roombas, c bombs, etc   
+NOTE: 4.1 behaviour, may be different in 5. BombBullet 02 comprises Limpet guns, BombBullet01 comprises roombas, c bombs, etc   
 Size:    
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|IsMobile|Determines if this bomb is mobile (Patroller, roomba-bomb, ect)|
 |Int|IsDetector|Determines if this bomb utilises enemy detection to detonate|
@@ -218,7 +218,7 @@ Size:
 ### Splendor Parameters
 size: 7   
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Struct (3)|Spread| 3 floats: H. Spread, V. Spread, V. Offset |
 |Float|Search Range?||
@@ -230,7 +230,7 @@ size: 7
 
 ## ClusterBullet01
 Size: 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |float|Momentum Conservation|A value of 1 will cause the initial projectile to move forward for its lifetime, a low value stops it faster|
 |float|Projectile Spread?|Seems to control the spread of emitted bullets|
@@ -241,30 +241,30 @@ Size:
 
 ### Homing Properties struct:   
 Size: 2   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |int|Enabled|0 - homing disabled, 1 - homing enabled|
 |float|Homing lockon radius|A higher number gives a higher lock-on radius|
 
 ## FlameBullet02
 Size: 8   
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|Unknown||
-|Float|Flame Size|flame get's larger with higher positive values|
+|Float|Flame Size|flame gets larger with higher positive values|
 |Float|Unknown||
 |Int|Unknown||
 |---|---|---|
-|Float|Negative Flame Size|Unsure, flame get's larger with higher positive values, does NOT control minimum flame size|
+|Float|Negative Flame Size|Unsure, flame gets larger with higher positive values, does NOT control minimum flame size|
 |Float|Unknown|Makes flame redder with lower value?|
 |Float|Unknown||
 |Float|Unknown||
 
 ## HomingLaserBullet01
-NOTE 4.1 behavour. 5 May have changed it slightly.  
+NOTE 4.1 behaviour. 5 May have changed it slightly.  
 Size: 9
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|Unknown||
 |Int|Unknown||
@@ -277,10 +277,10 @@ Size: 9
 |Float|Unknown||
 
 ## LaserBullet01
-NOTE 4.1 behavour. 5 May have changed it slightly.   
+NOTE 4.1 behaviour. 5 May have changed it slightly.   
 Size: 11
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|Laser Flare Colour|The colour of the laser impact "Flare"|
 |[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|Flare light colour| The colour of the impact flare light |
@@ -297,27 +297,27 @@ Size: 11
 ## LaserBullet02
 Size: 1
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |int|Controls laser type| 0: Simple laser effect, 1: Pulse laser, 2: EDF4 Mothership Genocide Gun beam|
 
 ## LightningBullet01
-NOTE 4.1 behavour. 5 May have changed it slightly.   
+NOTE 4.1 behaviour. 5 May have changed it slightly.   
 Size: 5
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|Initial Noise||
 |Float|Random Velocity|How much the bolt's path will move randomly|
 |Float|Curve Noise|How much the bolt will curve on itself|
 |Float|Bounce Factor|How much to modify the bolt's speed after bouncing|
-|Int|Modifier|Appears to scale the bolt's iterations per frame. Higher values = faster bolt with more jagginess|
+|Int|Modifier|Appears to scale the bolt's iterations per frame. Higher values = faster bolt with more jaggedness|
 
 ## MissileBullet01
-NOTE 4.1 behavour. 5 May have changed it slightly.   
+NOTE 4.1 behaviour. 5 May have changed it slightly.   
 Size: 
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|Missile Type?|0 cannot be guided. 1 and 2 have different FX.|
 |Int|5 may be used for laser guidance|0 or 1|
@@ -333,10 +333,10 @@ Size:
 |Struct|Ignition sound|null or. [Sound](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sound-Parameters)|
 
 ## MissileBullet02
-NOTE 4.1 behavour. 5 May have changed it slightly.   
+NOTE 4.1 behaviour. 5 May have changed it slightly.   
 Size: 
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|Missile Type?|0 cannot be guided. 1 and 2 have different FX.|
 |Int|5 may be used for laser guidance|0 or 1|
@@ -355,14 +355,14 @@ Size:
 |Sub Projectile Structure|Sub projectile parameters||
 
 Submunition launch method
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|trigger type|0 is distance， 1 is time|
 |Float or Int|determined by the previous|when int0 is 0, it is distance to target. when int0 is 1, it is how long after ignition.|
 |Float|Only int0 is 0|should be 1|
 
 Launch direction
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|launch direction|0 is move direction, 1 is Down, 2 is Up|
 |Float|Min hit point|Minimum hit radius of ammo.|
@@ -371,7 +371,7 @@ Launch direction
 ## NapalmBullet01
 Size:   
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|??|??|
 |struct|Spread?|Seems to control "spread" of subprojectiles|
@@ -383,7 +383,7 @@ Size:
 ## RocketBullet01
 Size:   
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|Explosion FX type|0, 1, 2. 2 is the genocide explosion.|
 |Int|Tail flame length||
@@ -391,10 +391,10 @@ Size:
 |Float|Acceleration|Can only be used as acceleration, not as deceleration.|
 
 ## SentryGunBullet01
-NOTE 4.1 behavour. 5 May have changed it slightly.  
+NOTE 4.1 behaviour. 5 May have changed it slightly.  
 Size: 
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|Friendly Fire|0-Disabled 1-Enabled (In 5, dunno about 4.1)|
 |String|||
@@ -410,15 +410,15 @@ Size:
 |Int|Projectile life?||
 |Float|Projectile Speed||
 |Float|Projectile Scale||
-|Ammo_Customparamaters|Projectile Custom Paramaters||
+|Ammo_Customparameters|Projectile Custom Parameters||
 |Sound|Shoot sound||
 |String|Muzzleflash Type||
-|Structure|Muzzleflash Paramaters||
+|Structure|Muzzleflash Parameters||
 
 ## SolidBullet01
 Size: 1
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
 
@@ -444,10 +444,10 @@ Size: 1
 |Sound|Additional Hit Effect|A third sound that plays for every target hit.|
 
 ## Weapon_RadioContact
-Note: This weapon technicaly has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
+Note: This weapon technically has no AmmoClass, but its functionality is handled by Ammo_Customparameter!   
 Size: 4   
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Int|?|Likely depreciated (Relic of 4.1)|
 |Int|?|Likely depreciated (Relic of 4.1)|
@@ -457,16 +457,16 @@ Size: 4
 ### Bombing Run Parameters
 Size: 11   
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |String|Bomber Type|Object to load that will perform the bombing run, as a path to an SGO.|
 |Int|Number of bombers per run|How many planes will perform the run.|
 |Int|Delay between aircraft|Delay, in frames, between each aircraft's run.|
 |Float|Altitude of aircraft|The height, relative to the bombing position, that each aircraft should fly at|
-|Float|Speed of aircraft|Speed the aircraft should be travelling at|
+|Float|Speed of aircraft|Speed the aircraft should be traveling at|
 |Float|?||
 |Float|?||
-|Float|Angle Offset?|Seems to chgange the starting direction when aiming the strike|
+|Float|Angle Offset?|Seems to change the starting direction when aiming the strike|
 |Int|Distribution type|0:Linear, 1: Radial, 2:On same line(?)|
 |Struct|?||
 |[Subprojectile](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Sub-Projectile)|Subprojectile Node|Contains the parameters for the bomber's "Bombs"|
@@ -475,7 +475,32 @@ Size: 11
 Used by weapons to describe certain parameters:   
 ### Contents:
 
-## Accessory Paramaters
+## Weapon_BasicShoot
+Size: 4~5   
+
+|Type|Description|Behaviour|
+|---|---|---|
+|String|Recoil Animation|Defines the player animation to play when recoiling.|
+|Int?|Unknown||
+|Int|Animation lock|If 1, the weapon will lock the player in to an animation, see Fang type sniper weapons.|
+|Float|Unknown|?|
+|ptr|Optional Extra?|if given a ptr containing an int value of 1, enables laser sight|
+
+## Weapon_ChargeShoot
+Size: 7   
+
+|Type|Description|Behaviour|
+|---|---|---|
+|String|Recoil Animation|Defines the player animation to play when recoiling.|
+|Int?|Unknown||
+|Int|Animation lock|If 1, the weapon will lock the player in to an animation, see Fang type sniper weapons.|
+|Float|Unknown|?|
+|Float|Unknown|?|
+|Float|Unknown|?|
+|Float|Unknown|?|
+|Int|ChargeFlags|flags that control charge behaviour, 2: scales damage, 4: ???, 8: prevents the weapon from being used until fully charged, 16: scales the number of projectiles fired, 32: scales projectile speed, 64: ???, 128: scales accuracy, 256: also scale accuracy?, 512: ???|
+
+## Accessory Parameters
 Each parameter is a small structure added to the customparameter structure, with an integer "id":   
 
 |ID|Type|Description/Behavour|
@@ -483,9 +508,9 @@ Each parameter is a small structure added to the customparameter structure, with
 |0|float|Amount healed bonus, used by relief assistance equipment ( Heal items obtained: 2 = 100%, 1.25 = 25% ect )|
 |1|float|Pickup circle modifier. 100% is assumed, supplied values multiply this value and when applied the circle becomes always active|
 |2|float|Speed Reduction when being hit modifier, float value of 0.00 gives the best result of 0%|
-|3|float|Sheild Durability Multiplyer|
+|3|float|Shield Durability Multiplier|
 |4| ? | ? |
-|5|float|Sheild consumption modifier|
+|5|float|Shield consumption modifier|
 |6|float|Damage Reduction Rate, 100 for no damage to be applied to the player|
 |7|float|Knockback Reduction Rate modifier|
 |8| ? | ? |
@@ -515,9 +540,9 @@ Each parameter is a small structure added to the customparameter structure, with
 Used by weaponlist.sgo   
 Size:
 
-|Type|Description|Behavour|
+|Type|Description|Behavior|
 |---|---|---|
-|String|Internal Name|Weapons internal name, doesnt seem to be used|
+|String|Internal Name|Weapons internal name, doesn't seem to be used|
 |String|SGO File path|Path to the weapon sgo to load|
 |Int|Category|Category and Class this weapon belongs to. Refer to [Weapon Categories](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#Weapon-Categories)|
 |Float|Drop rate|How rare this weapon is|
@@ -543,13 +568,13 @@ TODO: Document everything
 |AmmoHitImpulseAdjust|Hit "force", how much it can knock physical objects away|
 |AmmoHitSe|Sound effect of bullet impact|
 |AmmoHitSizeAdjust|Adjusts projectile hitbox. (and hit effect size)|
-|AmmoIsPenetration|Boolean value that determines if the projectile can peirce enemies.|
+|AmmoIsPenetration|Boolean value that determines if the projectile can pierce enemies.|
 |AmmoModel|Path to the model the bullet should use. Not always needed|
 |AmmoOwnerMove|Scale of velocity to inherit from the player|
 |AmmoSize|Size of projectile|
 |AmmoSpeed|How fast the bullet travels|
 |Ammo_CustomParameter|Further configures bullet based on its class|
-|Ammo_EquipVoice|Voice line to play when equiping. Used by Air Raids|
+|Ammo_EquipVoice|Voice line to play when equipping. Used by Air Raids|
 |AngleAdjust|Adjusts angles of weapon model?|
 |BaseAnimation|Name of the animation used when idle|
 |ChangeAnimation|Name of the animation used when swapping in/out|
@@ -602,7 +627,7 @@ TODO: Document everything
 # bike_control
 Size: 10
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Float|Tilt/Steering resistance?|When set to 1 it becomes impossible to fall off, when set to 0 you cannot steer|
 |Float|Maximum Steering Angle|At 0 cannot steer, 70 default|
@@ -619,7 +644,7 @@ Size: 10
 
 Size: 4
 
-|Type|Description|Behavour|
+|Type|Description|Behaviour|
 |---|---|---|
 |Struct|Orientation 1||
 |Struct|Orientation 2||
