@@ -9,7 +9,7 @@ Documentation of various SGO nodes.
 [Ammo_CustomParameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Ammo_CustomParameter)   
 [customparameter](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#CustomParameter)   
 [WeaponList Node](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#WeaponList-Node)                           
-[Equipment-Effects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Equipment-Effects)                
+[Equipment-Effects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#accessory-parameters)                
 [bike_control](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#bike_control)   
 [game_object_camera_setting](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#game_object_camera_setting)            
 
