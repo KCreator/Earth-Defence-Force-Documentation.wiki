@@ -500,6 +500,21 @@ Size: 7
 |Float|Unknown|?|
 |Int|ChargeFlags|flags that control charge behaviour, 2: scales damage, 4: ???, 8: prevents the weapon from being used until fully charged, 16: scales the number of projectiles fired, 32: scales projectile speed, 64: ???, 128: scales accuracy, 256: also scale accuracy?, 512: ???|
 
+## Weapon_Gatling
+Size: 9   
+|Type|Description|Behaviour|
+|---|---|---|
+|String|Recoil Animation|Defines the player animation to play when recoiling.|
+|Int?|Unknown||
+|Int|Animation lock|If 1, the weapon will lock the player in to an animation, see Fang type sniper weapons.|
+|Float|Unknown|?|
+|ptr|Recoil|The first value of this ptr controls recoil. It's likely all parts of this control it to some degree.|
+|Float|Unknown|?|
+|Float|Unknown|?|
+|Int|Spool up time|Time, in frames, it takes for the weapon to spin up and begin firing.|
+|Sound|Spin sound|Sound effect to play while spinning up|
+
+
 ## Accessory Parameters
 Each parameter is a small structure added to the customparameter structure, with an integer "id":   
 
