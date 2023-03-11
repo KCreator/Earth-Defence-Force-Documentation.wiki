@@ -150,9 +150,9 @@ Size: 6
 |Float|Horizontal Max Speed|Controls how fast you move horizontally|
 |Float|Horizontal Acceleration|Higher Values = quicker acceleration. Too high makes it hard to aim.|
 |Float|Horizontal Turning Speed|Values too high cause over-rotation|
-|Float|?|?|
-|Float|?|?|
-|Float|?|?|
+|Float|Also Turning Speed?|Increases responsiveness for turning. Higher values cause uncontrollable spinning.|
+|Float|Takeoff Speed|Set to 0 makes it impossible to fly. Negative values make the heli impossible to fly|
+|Float|Max Horizontal Tilt Angle|?|
 
 ***Jumping***  
 Size: 6   
