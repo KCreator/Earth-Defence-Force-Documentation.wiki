@@ -151,8 +151,9 @@ Size: 6
 |Float|Horizontal Acceleration|Higher Values = quicker acceleration. Too high makes it hard to aim.|
 |Float|Horizontal Turning Speed|Values too high cause over-rotation|
 |Float|Also Turning Speed?|Increases responsiveness for turning. Higher values cause uncontrollable spinning.|
-|Float|Takeoff Speed|Set to 0 makes it impossible to fly. Negative values make the heli impossible to fly|
-|Float|Max Horizontal Tilt Angle|?|
+|Float|Takeoff Speed|Set to 0 makes it impossible to fly. Negative values make the helicopter impossible to fly|
+|Float|Max Horizontal Tilt Angle|Controls the maximum angle the helicopter can tilt forward.|
+|Float|?|?|
 
 ***Jumping***  
 Size: 6   
