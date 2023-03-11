@@ -147,6 +147,12 @@ Size: 6
 Size: 6   
 |Type|Description|Behaviour|
 |---|---|---|
+|Float|Horizontal Max Speed|Controls how fast you move horizontally|
+|Float|Horizontal Acceleration|Higher Values = quicker acceleration. Too high makes it hard to aim.|
+|Float|Horizontal Turning Speed|Values too high cause over-rotation|
+|Float|?|?|
+|Float|?|?|
+|Float|?|?|
 
 ***Jumping***  
 Size: 6   
