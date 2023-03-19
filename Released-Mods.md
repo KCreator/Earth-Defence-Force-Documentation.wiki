@@ -11,6 +11,7 @@
 
 ## Weapons Mods
 [EDFBOII Weapons Mods ](https://drive.google.com/drive/folders/1-mY_xDMz2_q7ZztiNPgfGKmo0V-Hazbw)
+[Genocide Gun, Armageddon Cluster, Rule of God Port for EDF5 ](https://drive.google.com/file/d/1sV5eMTvLWyr_ZdTAavNdbXR07rkxw1cF/view?usp=sharing)
 
 ## Multiplayer
 [Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing): A PVP oriented mod designed for multiplayer use, replaces the main game's campaign.   
