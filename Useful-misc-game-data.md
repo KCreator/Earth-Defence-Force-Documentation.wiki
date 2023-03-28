@@ -12,3 +12,4 @@ The "Item drop cap" can be found at 197999h/0x197999. Default value is 128 ( 80 
 ## Unsorted
 0x3983B0: This function is used to load the effects in the support equipment   
 If you modify the immediate number of EDF5.exe+39109C to 1, you press boost and it will dash.   
+EDF5.exe+15953D loads particle3_k.dds into memory as part of LaserBullet's impact effect
