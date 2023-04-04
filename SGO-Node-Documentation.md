@@ -166,6 +166,18 @@ Size: 6
 |Float|Flight Speed|Speed of vertical ascent while boosting|
 |Int|Boost Delay|Time (In frames) to wait before firing boosters while jumping|
 
+***Depth Crawler Handling***  
+Size: 7  
+|Type|Description|Behaviour|
+|---|---|---|
+|Float|Move Speed| Walking Speed|
+|Float|Turning Speed|How fast your turning speed. 0.1 Seems good balance|
+|Float|Jump Delay/Animation Speed |Higher value means faster jump and less delay|
+|Float|Jump Distance Speed|Higher value means faster jumping speed in the air|
+|Float|Jump Height|Higher value means higher jump |
+|Int|Unknown|Unknown|
+|Float|Sidestep delay/animation speed|Higher value means less delay|
+
 ***Unknown***  
 Size: 1   
 |Type|Description|Behaviour|
