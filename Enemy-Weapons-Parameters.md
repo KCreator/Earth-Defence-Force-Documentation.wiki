@@ -1,0 +1,63 @@
+# List of Enemy Weapon Parameters
+
+***
+
+## Deiroi
+### Deiroi Pulse Bullet Leg. Filename : _**E509_DEIROIFOOTPARTS_BEAM.sgo**_
+### The first `bullet_object` Parameters
+
+|Type|Description|Behaviour|
+|---|---|---|
+|string|AmmoClass|Type of ammo this weapon will fire|
+|struct|Custom Parameters|Unknown|
+|struct|Unknown|Unknown|
+
+### Unknown Custom Parameters
+|Type|Description|Behaviour|
+|---|---|---|
+|int|Unknown|Unknown|
+|struct|Custom Parameters of AmmoClass Above|Change AmmoClass Behaviour|
+
+### AmmoClass Custom Parameters
+|Type|Description|Behaviour|
+|---|---|---|
+|int|Unknown|Unknown|
+|float|AmmoSpeed|How Fast is the Ammunition travel @ meters/frame|
+|int|AmmoAlive Multiplier (?)|Seems double the duration of AmmoAlive below|
+|int|AmmoAlive|How long the bullet should exist for, in frames.|
+|int|Unknown|Unknown|
+|float|AmmoSize|Size of fired projectile|
+|int|Unknown|Unknown|
+|float|AmmoHitSize|Ammo Hit Size|
+|int|Unknown|Unknown|
+|float|AmmoHitImpulseAdjust|Hit "force", how much it can knock physical objects away|
+|int|Unknown|Unknown|
+|float|AmmoKnockBackPlayer (?)|How hard the ammo will knockback the players|
+|int|Unknown|Unknown|
+|float|AmmoExplosion|Explosive radius of bullet|
+|int|Unknown|Unknown|
+|Struct|AmmoColor|Colour of the bullet|
+|int|Unknown|Unknown|
+|string|Weapon Name (?)|Unknown|
+
+
+### `deiroi_battery_config` Parameters
+Control AmmoCount,Damage,etc of the AmmoClass above
+|Type|Description|Behaviour|
+|---|---|---|
+|string|Unknown|_WeaponPartName(?)_|
+|struct|AmmoClass Custom Parameters 1|-|
+|string|Unknown|Unknown|
+|int|Firing Delay (?)|Weapon Charge Delay (?)|
+|int|Unknown|Unknown|
+
+### AmmoClass Custom Parameters 1
+|Type|Description|Behaviour|
+|---|---|---|
+|string|Unknown|Unknown|
+|int|AmmoCount|How many bullet will be fired|
+|float|Unknown|Unknown|
+|float|AmmoDamage|Ammo Damage|
+|int|Unknown|Unknown|
+|string|Unknown|Weapon Name (?)|
+|int|FireInterval|Fire rate. Amount of frames it takes to fire again|
