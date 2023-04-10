@@ -30,5 +30,7 @@ Todo: Fill in the rest.
 |0x4|0x4|Size of data|
 |0x8|0x4|Data, or offset to data|
 
+## Enemy Weapon Parameters
+[List of Enemy Weapon Parameters](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Enemy-Weapons-Parameters)
 # See also
 [SGO Node Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation)
