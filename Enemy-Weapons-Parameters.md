@@ -16,9 +16,10 @@
 |Type|Description|Behaviour|
 |---|---|---|
 |int|Unknown|Unknown|
-|struct|Custom Parameters of AmmoClass Above|Change AmmoClass Behaviour|
+|struct|Base Stats of the Projectile|Basestats Projectile|
+|struct|AmmoClass Custom Parameters |Change AmmoClass Parameteres|
 
-### AmmoClass Custom Parameters
+### Base Stat Projectile
 |Type|Description|Behaviour|
 |---|---|---|
 |int|Unknown|Unknown|
