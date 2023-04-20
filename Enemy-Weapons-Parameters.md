@@ -41,6 +41,20 @@
 |int|Unknown|Unknown|
 |string|Weapon Name (?)|Unknown|
 
+### Known Integer Parameters Code for Enemy Weapon
+Int|Parameters|ValueType
+|---|---|---|
+0|AmmoSpeed|float
+1|AmmoAlive|int
+2|AmmoExplosion|float
+8|AmmoSize|float
+9|AmmoHitSize|float
+10|AmmoHitImpulseAdjust|float
+11|AmmoKnockBackPlayer(?)|float
+12|AmmoColor|struct
+14|SoundEffect(?)|?
+
+
 
 ### `deiroi_battery_config` Parameters
 Control AmmoCount,Damage,etc of the AmmoClass above
