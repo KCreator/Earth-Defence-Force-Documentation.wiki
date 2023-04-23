@@ -296,7 +296,7 @@ Size: 9
 |Float|Unknown||
 |Float|Unknown||
 |Float|Speed Scale?||
-|Int|Unknown||
+|Int|Homing Delay||
 |Int|Unknown||
 |Float|Unknown||
 
