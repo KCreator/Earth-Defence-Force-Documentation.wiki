@@ -1440,7 +1440,7 @@
 |OMEGA Bike Lazer (Left)|V_503_BIKE_LASER_L.SGO|[V_503_BIKE_LASER_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_503_BIKE_LASER_L.json)|
 |OMEGA Bike Lazer (Right)|V_503_BIKE_LASER_R.SGO|[V_503_BIKE_LASER_R.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_503_BIKE_LASER_R.json)|
 |Railgun|V_403TANK_CANNON01.sgo|[V_403TANK_CANNON01.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_403TANK_CANNON01.json)
-|B651 Main Cannon|V_404BIGTANK_MAINCANNON.sgo|[V_404BIGTANK_MAINCANNON.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_404BIGTANK_MAINCANNON.sgo)
+|B651 Main Cannon|V_404BIGTANK_MAINCANNON.sgo|[V_404BIGTANK_MAINCANNON.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_404BIGTANK_MAINCANNON.json)
 |Menace Electromagnetic Launcher|V_403TANK_CANNON02.sgo|[V_403TANK_CANNON02.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_403TANK_CANNON02.json)
 |Epsilon Blast|V_403TANK_CANNON03.sgo|[V_403TANK_CANNON03.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_403TANK_CANNON03.json)
 |Force Saber (Left)|V_503_BIKE_LASER_L.sgo|[V_503_BIKE_LASER_L.json](https://github.com/zeddidragon/sgott/blob/master/data/5/weapon/V_503_BIKE_LASER_L.json)
