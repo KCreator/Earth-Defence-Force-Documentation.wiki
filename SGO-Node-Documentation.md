@@ -209,7 +209,8 @@ Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Document
    
 Contents:   
 [ClusterBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#ClusterBullet01)   
-[FlameBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#FlameBullet02)   
+[FlameBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#FlameBullet02)
+[GrenadeBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#GrenadeBullet01)   
 [HomingLaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#HomingLaserBullet01)   
 [LaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)   
 [LaserBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet02)   
@@ -283,6 +284,18 @@ Size: 8
 |Float|Unknown|Makes flame redder with lower value?|
 |Float|Unknown||
 |Float|Unknown||
+
+## GrenadeBullet01
+Size: 7
+|Type|Description|Behaviour|
+|---|---|---|
+|Int|Explosion Type|1:Timed Explosion, 2:Impact Explosion|
+|Float|Unknown|?|
+|Float|Unknown|?|
+|Float|Grenade Behaviour|Lower value sticky, Higher value bouncy|
+|Float|Smoke Trail Noise|Higher value more noise|
+|Int|Smoke Trail Lifetime|How long smoke trail exist|
+|Int|Explosion Delay|For each grenade if more than 1 grenade / shot|
 
 ## HomingLaserBullet01
 NOTE 4.1 behaviour. 5 May have changed it slightly.  
