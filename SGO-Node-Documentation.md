@@ -27,7 +27,7 @@ Size: 6
 |float|Range|The sound can only be heard within the sound range.|
 
 ### Colour Parameters
-Size: 4
+Size: 4``
 
 |Type|Description|Behaviour|
 |---|---|---|
@@ -209,7 +209,7 @@ Controls how a [bullet](https://github.com/KCreator/Earth-Defence-Force-Document
    
 Contents:   
 [ClusterBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#ClusterBullet01)   
-[FlameBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#FlameBullet02)
+[FlameBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#FlameBullet02)   
 [GrenadeBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#GrenadeBullet01)   
 [HomingLaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#HomingLaserBullet01)   
 [LaserBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#LaserBullet01)   
