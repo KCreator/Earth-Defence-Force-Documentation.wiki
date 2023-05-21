@@ -11,10 +11,10 @@
 * [RAB MRAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/RAB-format)
 * [RMPA](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/RMPA-Format)
 * [SGO](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))
+* [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Havok-Export-Format) (Havok Engine Related)
+* [SHKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Havok-Export-Format) (Havok Engine Related)
 
 # Unknown Formats
 * [FMB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/FMB-Format)
-* [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/HKT-Format)
 * [MAD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAD-Format)
 * [NVMD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/NVMD-Format)
-* [SHKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SHKT-Format)
