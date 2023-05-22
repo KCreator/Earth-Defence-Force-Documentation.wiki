@@ -2,6 +2,8 @@ EDF5 .SHKT files can be opened in Havok Content Tools by changing the file forma
 
 The installer of Havok Content Tools I tested with is called "HavokContentTools_2014-1-0_20140830_64Bit_PcXs.exe", other tools that can open Havok files from other games like Skyrim, Fallout 4 and Breath of the Wild can sometimes open these renamed .HKX files too.
 
+There is a google drive with various versions of Havok Content Tools [here.](https://drive.google.com/drive/folders/0B8SgSQGjqypSaUxIT2ptUVVwVVk?resourcekey=0-auzKqYyyhxEMzdQNNA23sA) 
+
 GUIDE:
 
 In your extracted EDF files, find the .SHKT file you would like to modify and change the .SHKT part of the filename to .HKX.
