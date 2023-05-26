@@ -10,10 +10,13 @@
 [Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1): A game balance adjustment mod for EDF 5.   
 
 ## Weapons Mods
-[EDFBOII Weapons Mods ](https://drive.google.com/drive/folders/1-mY_xDMz2_q7ZztiNPgfGKmo0V-Hazbw)
-
 [Genocide Gun, Armageddon Cluster, Rule of God Port for EDF5 ](https://drive.google.com/file/d/1sV5eMTvLWyr_ZdTAavNdbXR07rkxw1cF/view?usp=sharing)
 Replace Goliath ZD, Plasmafall F20, Spritefall Destroy
+
+[EDF 5 Air Raider Timer Reload for EDF 4.1](https://drive.google.com/file/d/1j3dUcx4lglrW01f8ylI_BNNiNrDCCu11/view)
+Now Satelite blaster, Lionic & Coastal Missile , Whale Gunship use timer reload just like EDF 5
+
+[EDFBOII Weapons Mods ](https://drive.google.com/drive/folders/1-mY_xDMz2_q7ZztiNPgfGKmo0V-Hazbw)
 
 ## Multiplayer
 [Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing): A PVP oriented mod designed for multiplayer use, replaces the main game's campaign.   
