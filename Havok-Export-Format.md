@@ -4,7 +4,7 @@ The installer of Havok Content Tools I tested with is called "HavokContentTools_
 
 There is a google drive with various versions of Havok Content Tools [here.](https://drive.google.com/drive/folders/0B8SgSQGjqypSaUxIT2ptUVVwVVk?resourcekey=0-auzKqYyyhxEMzdQNNA23sA) 
 
-GUIDE:
+# GUIDE:
 
 In your extracted EDF files, find the .SHKT file you would like to modify and change the .SHKT part of the filename to .HKX.
 
