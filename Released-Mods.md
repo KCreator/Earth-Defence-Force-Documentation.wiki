@@ -7,7 +7,9 @@
 [AUK233's EDF 4.1 "Limit Break" and "5.6" Mods](https://www.moddb.com/mods/earth-defense-force-4i5-mod): More descriptions can be found on the page. A total conversion mod for 4.1 and 5.   
 [stafern's port of EDF2017 to 4.1](https://www.moddb.com/mods/edf41-mod-edf2017-simulator): A remake of EDF 2017 build on 4.1's engine   
 
-[Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1): A game balance adjustment mod for EDF 5.   
+[Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1): A game balance adjustment mod for EDF 5.
+
+[spaceme0wth's English translation update for "Zonbi's EDF 5 Mod v10"](https://discord.com/channels/207292314064781312/599213952865665044/1117468813886247054): The final version (v10) of Zonbi's EDF 5 Mod had many missing english weapon descriptions and this mod adds machine-translation for the ones he missed. v10 of Zonbi's mod can be found on the discord [here](https://discord.com/channels/207292314064781312/599213952865665044/1010189595377422500), all other links seem to be outdated.
 
 ## Weapons Mods
 [Genocide Gun, Armageddon Cluster, Rule of God Port for EDF5 ](https://drive.google.com/file/d/1sV5eMTvLWyr_ZdTAavNdbXR07rkxw1cF/view?usp=sharing)
