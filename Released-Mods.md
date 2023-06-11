@@ -9,7 +9,7 @@
 
 [Zonbi's EDF 5 Comprehensive Game Balance Fix](https://www.nexusmods.com/earthdefenseforce5/mods/1): A game balance adjustment mod for EDF 5.
 
-[spaceme0wth's English translation update for "Zonbi's EDF 5 Mod v10"](https://discord.com/channels/207292314064781312/599213952865665044/1117468813886247054): The final version (v10) of Zonbi's EDF 5 Mod had many missing english weapon descriptions and this mod adds machine-translation for the ones he missed. v10 of Zonbi's mod can be found on the discord [here](https://discord.com/channels/207292314064781312/599213952865665044/1010189595377422500), all other links seem to be outdated.
+[spaceme0wth's English translation update for "Zonbi's EDF 5 Mod v10"](https://discord.com/channels/207292314064781312/599213952865665044/1117468813886247054): The final version (v10) of Zonbi's EDF 5 Mod had many missing english weapon descriptions and this mod adds machine-translation for the ones he missed. v10 of Zonbi's mod can be found on the discord [here](https://discord.com/channels/207292314064781312/599213952865665044/1010189595377422500), all other links seem to be outdated. To install, just copy the file over the one which came with the mod.
 
 ## Weapons Mods
 [Genocide Gun, Armageddon Cluster, Rule of God Port for EDF5 ](https://drive.google.com/file/d/1sV5eMTvLWyr_ZdTAavNdbXR07rkxw1cF/view?usp=sharing)
