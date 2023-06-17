@@ -76,3 +76,17 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 |int|Unknown|Unknown|
 |string|Unknown|Weapon Name (?)|
 |int|FireInterval|Fire rate. Amount of frames it takes to fire again|
+
+
+## Cosmonauts & Colonist Weapon & and some similar code structure
+### Cosmonaut Assault Rifle . Filename : _**OBJECT/E506_ASSAULT.sgo**_
+### The `bullet_setting` Parameters
+|Type|Description|Behaviour|
+|---|---|---|
+|string|AmmoClass|Type of Ammo Class|
+|float|AmmoDamage|Damage of the weapon|
+|struct|int|Damage multiplier to player ??|
+|float|Speed effect on player|Higher value make knockback stronger|
+|int|Explosion Radius|Radius of explosion|
+|struct|Unknown|(?)|
+|float|AmmoDamage|Damage of the weapon|
