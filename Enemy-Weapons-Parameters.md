@@ -79,7 +79,7 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 
 
 ## Cosmonauts & Colonist Weapon & and some similar code structure
-### Cosmonaut Assault Rifle . Filename : _**OBJECT/E506_ASSAULT.sgo**_
+### Cosmonaut Assault Rifle . Filename : _**OBJECT\E506_ASSAULT.sgo**_
 ### The `bullet_setting` Parameters
 |Type|Description|Behaviour|
 |---|---|---|
@@ -89,4 +89,18 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 |float|Speed effect on player|Higher value make knockback stronger|
 |int|Explosion Radius|Radius of explosion|
 |struct|Unknown|(?)|
-|float|AmmoDamage|Damage of the weapon|
+|float|AmmoSize|Size of the Bullet|
+|float|AmmoSpeed|Speed of Fired Bullet|
+|float|Unknown|Unknown|
+|struct|Effect Size or Ammosize multiplier ??|Unknown|
+|float|AmmoHitSize|Unknown|
+|struct|Unknown|(?)|
+|int|AmmoGravity|Gravity of the bullet|
+|struct|Unknown|(?)|
+|struct|Unknown|(?)|
+|struct|Unknown|(?)|
+|float|Weapon Attack Range |(?)|
+|struct|Unknown|(?)|
+|struct|Unknown|(?)|
+|struct|Fire SE ?|(?)|
+|struct|Damage SE ?|(?)|
