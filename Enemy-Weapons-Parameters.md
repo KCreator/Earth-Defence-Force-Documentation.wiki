@@ -101,6 +101,6 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 |struct|Unknown|(?)|
 |float|Weapon Attack Range |(?)|
 |struct|Unknown|(?)|
-|struct|Unknown|(?)|
+|struct|AmmoCustomParameter|Ammo Custom Parameter Behaviour|
 |struct|Fire SE ?|(?)|
 |struct|Damage SE ?|(?)|
