@@ -1,3 +1,4 @@
+
 Map list courtesy of Kemui
 # Weather
 * fine
@@ -6,6 +7,12 @@ Map list courtesy of Kemui
 * cloudy2
 * evening
 * sunset
+* night - only one map has this variant in EDF 5
+
+# EDF 6 Maps:
+|File name| Notes |
+|---|---|
+| app:/Map/.mac | Template for EDF 6 |
 
 # EDF 5 Maps:
 |File name| Notes |
@@ -55,3 +62,40 @@ Map list courtesy of Kemui
 | app:/Map/IG_HornetCave01.mac| "fine" weather only. Deep insides of a hornet's nest.
 | app:/Map/IG_TestLightMap.mac| Resource-light, somewhat empty test city. Low LOD settings.
 | app:/Map/IG_Test_BlueFld.mac| "fine" weather only. Completely blank map with a mucky green background.
+
+# File Name Headers from 5 | 4.1 is similar
+|File name type| Notes |
+|---|---|
+|name-of-file.mdb| name-of-file = Object's name
+|name-of-file_gr.mdb| Is the normal object
+|name-of-file_hk.mdb| Is the ground destroyed object
+|name-of-file_lod.mdb| Is the destroyed version of the model
+|name-of-file_lod1.mdb| Is the lower level of detail
+|name-of-file_lod2.mdb| Is the lowest level of detail
+|name-of-file{number}m| Is the size of the object in meters
+|name-of-file_1f.mdb| First floor of building
+|name-of-file_c.mdb| Middel floor of building
+|name-of-file_top.mdb| Top floor of building
+|trc_name-of-file.mdb| Meshes from TrainCity map
+|sei_name-of-file.mdb| Meshes from Seiyu
+|dan_name-of-file.mdb| Meshes from Danti map
+|hen_name-of-file.mdb| Meshes from Henden map
+|ktg_name-of-file.mdb| Meshes from Kitagun map
+|old_name-of-file.mdb| old structures?
+|obj_name-of-file.mdb| Small objects?
+|sk_name-of-file.mdb| Outdoor meshes?
+|yy| unknown
+|ym| unknown
+
+# Map Models (6)
+|File name| Notes |
+|---|---|
+
+# Map Models (5)
+|File name| Notes |
+|---|---|
+
+
+# Map Models (4.1)
+|File name| Notes |
+|---|---|
