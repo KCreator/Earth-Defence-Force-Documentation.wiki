@@ -1,6 +1,5 @@
 This is the compression format used for each file in EDF2017.<br>
 It is basically the same as [CMPL Compression](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CMPL-Compression), with some differences in the initial position of the buffer and the method of copying to the buffer.<br>
-I am still not sure if this is the right method, as there are still some scattered SGOs that cannot be converted after SGSL decompression.<br>
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | "SGSL" header |
