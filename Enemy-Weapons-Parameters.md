@@ -73,9 +73,11 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 |int|AmmoCount|How many bullet will be fired|
 |float|Unknown|Unknown|
 |float|AmmoDamage|Ammo Damage|
+|string|Sound|Weapon Sound?|
 |int|Unknown|Unknown|
-|string|Unknown|Weapon Name (?)|
+|int|Unknown|Unknown|
 |int|FireInterval|Fire rate. Amount of frames it takes to fire again|
+|float|Fire Accuracy|Accuracy of the weapon|
 
 
 ## Cosmonauts & Colonist Weapon & and some similar code structure
