@@ -75,8 +75,8 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 |float|AmmoDamage|Ammo Damage|
 |string|Sound|Weapon Sound?|
 |int|Unknown|Unknown|
-|int|Unknown|Unknown|
 |int|FireInterval|Fire rate. Amount of frames it takes to fire again|
+|int|FireCount?|Amount of bullet fired per frame?|
 |float|Fire Accuracy|Accuracy of the weapon|
 
 
