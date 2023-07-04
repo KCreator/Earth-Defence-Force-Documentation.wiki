@@ -104,3 +104,13 @@ Int|Parameters|ValueType
 |struct|AmmoCustomParameter|Ammo Custom Parameter Behaviour|
 |struct|Fire SE ?|(?)|
 |struct|Damage SE ?|(?)|
+
+## **fire_setting** Parameters
+### We gonna ignore the struct value. Since we only use int value.
+Parameters|ValueType
+|---|---|
+|FireCount|Ammount of bullet/fire
+|AmmoCount|Number of Ammo in the magazine
+|Rate of Fire| Rate of fire/sec
+|Float|Weapon Accuracy
+|Attack Delay| Delay between Attack
