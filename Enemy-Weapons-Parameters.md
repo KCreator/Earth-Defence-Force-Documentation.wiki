@@ -2,8 +2,8 @@
 
 ***
 
-## Deiroi
-### Deiroi Pulse Bullet Leg. Filename : _**E509_DEIROIFOOTPARTS_BEAM.sgo**_
+## Deiroi & Similar Weapon Structure
+### Sample File : _**E509_DEIROIFOOTPARTS_BEAM.sgo**_
 ### The first `bullet_object` Parameters
 
 |Type|Description|Behaviour|
@@ -41,21 +41,6 @@
 |int|Unknown|Unknown|
 |string|Weapon Name (?)|Unknown|
 
-### Known Integer Parameters Code for Enemy Weapon
-Int|Parameters|ValueType
-|---|---|---|
-0|AmmoSpeed|float
-1|AmmoAlive|int
-2|AmmoExplosion|float
-8|AmmoSize|float
-9|AmmoHitSize|float
-10|AmmoHitImpulseAdjust|float
-11|AmmoKnockBackPlayer(?)|float
-12|AmmoColor|struct
-14|SoundEffect(?)|?
-
-
-
 ### `deiroi_battery_config` Parameters
 Control AmmoCount,Damage,etc of the AmmoClass above
 |Type|Description|Behaviour|
@@ -78,6 +63,19 @@ Control AmmoCount,Damage,etc of the AmmoClass above
 |int|FireInterval|Fire rate. Amount of frames it takes to fire again|
 |int|FireCount?|Amount of bullet fired per frame?|
 |float|Fire Accuracy|Accuracy of the weapon|
+
+### Known Integer Parameters Code for This Weapon Structure
+Int|Parameters|ValueType
+|---|---|---|
+0|AmmoSpeed|float
+1|AmmoAlive|int
+2|AmmoExplosion|float
+8|AmmoSize|float
+9|AmmoHitSize|float
+10|AmmoHitImpulseAdjust|float
+11|AmmoKnockBackPlayer(?)|float
+12|AmmoColor|struct
+14|SoundEffect(?)|?
 
 
 ## Cosmonauts & Colonist Weapon & and some similar code structure
