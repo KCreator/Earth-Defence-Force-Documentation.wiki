@@ -18,7 +18,7 @@ Replace Goliath ZD, Plasmafall F20, Spritefall Destroy
 [EDF 5 Air Raider Timer Reload for EDF 4.1](https://drive.google.com/file/d/1j3dUcx4lglrW01f8ylI_BNNiNrDCCu11/view)
 Now Satelite blaster, Lionic & Coastal Missile , Whale Gunship use timer reload just like EDF 5
 
-[EDFBOII Weapons Mods ](https://drive.google.com/drive/folders/1-mY_xDMz2_q7ZztiNPgfGKmo0V-Hazbw)
+[Enhanced Cosmonauts Weapons](https://drive.google.com/file/d/1dIdJwx3R7nu0pSRwFsq0BFBZEuJ-V7qF/view?usp=sharing)
 
 ## Multiplayer
 [Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing): A PVP oriented mod designed for multiplayer use, replaces the main game's campaign.   
