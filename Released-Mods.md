@@ -23,11 +23,20 @@ Deadlier Cosmonauts Weapons
 
 
 ## Multiplayer
-[Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing): A PVP oriented mod designed for multiplayer use, replaces the main game's campaign.   
+[Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing)   
+A PVP oriented mod designed for multiplayer use, replaces the main game's campaign.   
+
+## Modloader Plugins
+[BroGamer's Subtitles for EDF5](https://github.com/BroGamer4256/subtitles/releases)   
+Provides in-game subtitles for EDF5's many dialogues. Has configurable font size and moveable box!
+
+[Tong Tong's Damage Numbers for EDF5](https://github.com/Eiton/EDF5-Damage-Number-Display/releases)   
+Displays player damage numbers like in EDF6. Can display in fixed position or in world.
 
 ## Misc
 ### Emulator stuff
 [Neoprimal's EDF2P Playable Monster Codes](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF2P-Playable-Enemies)   
+
 
 [Luke S.'s EDF2P PS2 and English Texture Pack](https://www.mediafire.com/file/v41ahrvvkbh6vzx/ULJS00374_EN.zip/file)   
 ([Spanish Version](https://www.mediafire.com/file/gxekhb85m5v3y52/ULJS00374_ES.zip/file))   
