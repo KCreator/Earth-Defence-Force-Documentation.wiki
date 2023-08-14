@@ -11,6 +11,11 @@
 
 [spaceme0wth's English translation update for "Zonbi's EDF 5 Mod v10"](https://discord.com/channels/207292314064781312/599213952865665044/1117468813886247054): The final version (v10) of Zonbi's EDF 5 Mod had many missing english weapon descriptions and this mod adds machine-translation for the ones he missed. v10 of Zonbi's mod can be found on the discord [here](https://discord.com/channels/207292314064781312/599213952865665044/1010189595377422500), all other links seem to be outdated. To install, just copy the file over the one which came with the mod.
 
+
+[Endless Mode](https://www.nexusmods.com/earthdefenseforce5/mods/62): Endless Mode is a new campaign for Earth Defense Force 5, featuring 95 missions for solo and cooperative play. With more to come!
+Survive the onslaught of enemies and complete a variety of mission objectives to escalate the battle ever further.
+Fight alongside the EDF and command the giant insects, colonist and cosmonaut allies! 
+
 ## Weapons Mods
 [Genocide Gun, Armageddon Cluster, Rule of God Port for EDF5 ](https://drive.google.com/file/d/1sV5eMTvLWyr_ZdTAavNdbXR07rkxw1cF/view?usp=sharing)
 Replace Goliath ZD, Plasmafall F20, Spritefall Destroy
@@ -20,7 +25,6 @@ Now Satelite blaster, Lionic & Coastal Missile , Whale Gunship use timer reload 
 
 [Enhanced Cosmonauts Weapons](https://drive.google.com/file/d/1dIdJwx3R7nu0pSRwFsq0BFBZEuJ-V7qF/view?usp=sharing)
 Deadlier Cosmonauts Weapons
-
 
 ## Multiplayer
 [Vanguard Strike](https://drive.google.com/file/d/19mS5j061cce4B5TyjErZ_Qdqb0rCbblQ/view?usp=sharing)   
