@@ -537,6 +537,20 @@ Size: 7
 |Float|Unknown|?|
 |Int|ChargeFlags|flags that control charge behaviour, 2: scales damage, 4: ???, 8: prevents the weapon from being used until fully charged, 16: scales the number of projectiles fired, 32: scales projectile speed, 64: ???, 128: scales accuracy, 256: also scale accuracy?, 512: ???|
 
+## Weapon_PreChargeShoot
+Size: 7   
+
+|Type|Description|Behaviour|
+|---|---|---|
+|String|Recoil Animation|Defines the player animation to play when recoiling.|
+|Int?|Unknown||
+|Int|Animation lock|If 1, the weapon will lock the player in to an animation, see Fang type sniper weapons.|
+|Float|Unknown|?|
+|Float|Charge Scale Parameter?|Controls the intensity of the effect current charge has over the modified stats|
+|Float|Recoil Impulse|The amount of force applied to the user of the weapon|
+|Int|ChargeFlags|flags that control charge behaviour, 2: scales damage, 4: Projectile size and range?, 8: ???, 16: scales the number of projectiles fired, 32: scales projectile speed, 64: ???, 128: scales accuracy, 256: also scale accuracy?, 512: ???|
+|Float|Unknown|At 1 it prevents decay, at 2 it makes the modified stat greater at lower charge levels|
+
 ## Weapon_Gatling
 Size: 9   
 |Type|Description|Behaviour|
