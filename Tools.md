@@ -21,6 +21,7 @@
 * [EDF Mission Builder Tools](https://github.com/ItsKaceyTime/EDF5-Debug-Room-Tool): A room that you can shoot any enemy that you programed
 ### Audio & Subtitles tools
 * [AWB Unpacker/Repacker](https://steamcommunity.com/sharedfiles/filedetails/?id=632355452): A tool for Unpacking & Packing AWB audio packages 
+* [ACE](https://github.com/LazyBone152/ACE): ACE (short for Audio Cue Editor) is a tool for editing and previewing CRIWARE ACB/AWB files. It was originally developed for DB Xenoverse 2 ACBs but support for both older and newer ACBs used in some other games has since been added. (Need to add support for EDF but can extract the files)
 * [Eternity Audio Tool](https://videogamemods.com/xenoverse/mods/eternity-tools/): A tool for replacing audio streams. Make sure it's the same audio channel for it to work. This can't do voice lines easily since they're sorted unusually.
 * [Another EDF Tools](https://github.com/mp-s/edftools): The ``awe_parser.py`` corrects the names for extracted voice files.
 * [BroGamer4256's Subtitles](https://github.com/BroGamer4256/subtitles): this adds a subtitle window on top of the game when in mission, can be use to translate any EDF game to any language (Supports EDF 5 atm)
