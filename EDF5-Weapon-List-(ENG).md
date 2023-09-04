@@ -697,7 +697,7 @@
 |V3 Plasma Core|PWEAPON232.sgo|[PWEAPON232.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON232.json)|
 |Big Core|PWEAPON233.sgo|[PWEAPON233.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON233.json)|
 |V3 Turbo Core|PWEAPON234.sgo|[PWEAPON234.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON234.json)|
-|V3 Plasma Core B|PWEAPON2/PWEAPON235.json)|
+|V3 Plasma Core B|PWEAPON235.sgo|[PWEAPON235.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON235.json)|
 |V3 Rush Core|PWEAPON236.sgo|[PWEAPON236.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON236.json)|
 |Sky-High Core|PWEAPON237.sgo|[PWEAPON237.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON237.json)|
 |V3 Plasma Core C|PWEAPON238.sgo|[PWEAPON238.json](https://github.com/zeddidragon/sgott/tree/master/data/5/weapon/PWEAPON238.json)|
