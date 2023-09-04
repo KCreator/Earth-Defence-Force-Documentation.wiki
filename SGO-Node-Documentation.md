@@ -219,6 +219,7 @@ Contents:
 [MissileBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#MissileBullet02)    
 [NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
+[SmokeCandleBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SmokeCandleBullet02)   
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 [SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)       
 [TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)         
@@ -451,6 +452,43 @@ Size:
 |Sound|Shoot sound||
 |String|Muzzleflash Type||
 |Structure|Muzzleflash Parameters||
+
+## SmokeCandleBullet02
+Size: 6
+
+|Type|Description|Behaviour|
+|---|---|---|
+|Float|||
+|Int|||
+|Int|Delay|Delay between marker impact and air raid projectile launch|
+|Int|||
+|Ptr|Air Raid Settings (See below)|Configures the projectiles launched|
+|Ptr|Voices?|List of strings, likely voice lines related to the weapon|
+
+Air Raid Settings for SmokeCandleBullet02   
+Size: 
+|Type|Description|Behaviour|
+|---|---|---|
+|Ptr|Firing Angle?|Float 1 controls firing angle.|
+|Ptr|Fire Origin|Float 1 controls height of shot in meters. Float 2 also seems to be related to firing angle?|
+|Int|Projectile Count|Number of shots|
+|Int|Projectile Delay|Delay between bullets|
+|String|AmmoClass|Class of bullet to fire|
+|Float|AmmoSpeed|Speed of bullet (in meters per frame)|
+|Float|AmmoGravity|Effect of gravity on bullet. Effects firing arc.|
+|Float|AmmoScale|Size of projectile|
+|Float||Possibly hit impulse|
+|Float|AmmoExplosion|Size of explosive radius|
+|Int|AmmoAlive|Lifetime of projectile in frames|
+|Int?|Unknown|Possibly AmmoModel?|
+|[Colour](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#Colour-Parameters)|AmmoColour|Colour of projectile|
+|Ptr|Ammo_CustomParameter|Ammo_CustomParameter of projectile|
+|Int|||
+|Int|||
+|Int|||
+|Sound|Fire Sound||
+|Sound|Impact Sound||
+|Int|Firing Style|Firing Style, absent or 0 is normal, 1 is shotgun|
 
 ## SolidBullet01
 Size: 1
