@@ -8,8 +8,8 @@ Each offset starts at the beginning of the table.
 | 0x00 | 4 | "XPTH" header |
 | 0x04 | 4 | Group table Count |
 | 0x08 | 4 | Group table Offset |
-| 0x0C | 4 | Shape data Count ? |
-| 0x10 | 4 | Shape data Offset ? |
+| 0x0C | 4 | Shape data Count |
+| 0x10 | 4 | Shape data Offset |
 
 # Group table
 | Offset | Size | Description |
@@ -30,14 +30,16 @@ Each offset starts at the beginning of the table.
 
 
 # Shape data
+Mainly, it is used as follows: <br>
+"When you enter a certain area, allied reinforcements will appear" or "When you enter a certain area, your allies will start moving".
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset to Shape Name |
 | 0x04 | 4 | Offset to Shape type Name ? |
-| 0x08 | 4 | Unknown |
-| 0x0C | 4 | Unknown |
-| 0x10 | 4 | Unknown |
-| 0x14 | 4 | Unknown |
-| 0x18 | 4 | Unknown |
-| 0x1C | 4 | Unknown |
-| 0x20 | 4 | Unknown |
+| 0x08 | 4 | Unknown(always 0 ?) |
+| 0x0C | 4 | shape center coordinate x |
+| 0x10 | 4 | shape center coordinate y |
+| 0x14 | 4 | shape center coordinate z |
+| 0x18 | 4 | shape length x |
+| 0x1C | 4 | shape length y |
+| 0x20 | 4 | shape length z |
