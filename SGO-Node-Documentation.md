@@ -755,16 +755,17 @@ Size: 4
 |Float|Unknown||
 |Float|Follow Speed||
 
-xgs_scene_object_class : Weapon_ImpactHammer
-custom_parameter : 
-int : time to charge
-string : animation name
-float : animation speed multiplier
-float : damage multiplier
-float : ammo size multiplier
-float : Ammo time to live multiplier
-string : Ammo Class name
-
+***
+* xgs_scene_object_class : Weapon_ImpactHammer
+* custom_parameter :
+* int : time to charge
+* string : animation name
+* float : animation speed multiplier
+* float : damage multiplier
+* float : ammo size multiplier
+* float : Ammo time to live multiplier
+* string : Ammo Class name
+***
 ## zonbi711 note
 ### メモ書き
 Ammo[0] 星5値  
