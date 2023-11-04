@@ -1,4 +1,5 @@
 This is the format for EDF2017 model data(It is in a file with extension [dxb or dxm](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/DXB-and-DXM-Format)).<br>
+Considered to have a role similar to that of the [MDB Format](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format).<br>
 Each offset starts at the beginning of the table.<br>
 
 # Header table : 0x20 bytes
@@ -6,14 +7,14 @@ Each offset starts at the beginning of the table.<br>
 |-|-|-|
 | 0x00 | 4 | "DXM" header |
 | 0x04 | 4 | 01 01 00 00 |
-| 0x08 | 4 | Group A Count |
-| 0x0C | 4 | Group A Offset |
-| 0x10 | 4 | Group B Count |
-| 0x14 | 4 | Group B Offset |
-| 0x18 | 4 | Group C Count |
-| 0x1C | 4 | Group C Offset |
+| 0x08 | 4 | Group A (Material) Count |
+| 0x0C | 4 | Group A (Material) Offset |
+| 0x10 | 4 | Group B (Bone) Count |
+| 0x14 | 4 | Group B (Bone) Offset |
+| 0x18 | 4 | Group C (Object) Count |
+| 0x1C | 4 | Group C (Object) Offset |
 
-## Group A table : 0x1C bytes
+## Group A (Material) table : 0x1C bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset to string |
@@ -32,18 +33,19 @@ Each offset starts at the beginning of the table.<br>
 | 0x08 | 4 | Unknown |
 | 0x0C | 4 | Offset to Data.<br>Data size depends on the value of 0x04.|
 
-## Group B table : 0x5C bytes
-The data of size 0x5C is repeated as many times as the number of bones, regardless of the number of Group B in the header.
+## Group B (Bone) table : 0x5C bytes
+The data of size 0x5C is repeated as many times as the number of bones, regardless of the number of Group B in the header.<br>
+Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/0x5c.
 
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 - 0x48 | Unknown | Unknown |
-| 0x4C | 4 | Offset to string (maybe Bone name) |
-| 0x50 | 4 | Unknown |
-| 0x54 | 4 | Offset to Next Data ? (which is a multiple of 0x5C) |
-| 0x58 | 4 | Unknown |
+| 0x4C | 4 | Offset to string (Bone name) |
+| 0x50 | 4 | Number of Bone children |
+| 0x54 | 4 | Offset to Next Bone Data (which is a multiple of 0x5C) |
+| 0x58 | 4 | Order of Bone connection ? |
 
-## Group C table : 0x28 bytes
+## Group C (Object) table : 0x28 bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset to string |
@@ -62,30 +64,30 @@ The data of size 0x5C is repeated as many times as the number of bones, regardle
 |-|-|-|
 | 0x00 | 4 | Offset to string |
 | 0x04 | 4 | Unknown |
-| 0x08 | 4 | SubDataC1 Count |
-| 0x0C | 4 | SubDataC1 Offset |
-| 0x10 | 4 | SubDataC2 Count |
-| 0x14 | 4 | SubDataC2 Offset |
-| 0x18 | 4 | Unknown |
+| 0x08 | 4 | SubDataC1(Vertex layout info) Count |
+| 0x0C | 4 | SubDataC1(Vertex layout info) Offset |
+| 0x10 | 4 | SubDataC2(Vertex data) Count |
+| 0x14 | 4 | SubDataC2(Vertex data) Offset |
+| 0x18 | 4 | SubDataC2(Vertex data) Size |
 | 0x1C | 4 | Unknown |
-| 0x20 | 4 | SubDataC3 Count |
-| 0x24 | 4 | SubDataC3 Offset |
+| 0x20 | 4 | SubDataC3(Indice data) Count |
+| 0x24 | 4 | SubDataC3(Indice data) Offset |
 | 0x28 | 4 | Unknown |
 
-#### SubData C1 : 0x0C bytes
+#### SubData C1 (Vertex layout info) : 0x0C bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Unknown |
+| 0x00 | 4 | Offset in vertex data |
 | 0x04 | 4 | Unknown |
 | 0x08 | 4 | Unknown |
 
-#### SubData C2 : 0x60 bytes
+#### SubData C2 (Vertex data) : Variable length
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 - 0x5c | Unknown | Unknown |
+| Variable | Variable | Vertex data |
 
-#### SubData C3 : 0x02 bytes
+#### SubData C3 (Indice data) : 0x02 bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 2 | Unknown |
+| 0x00 | 2 | Vertex index, it is an unsigned value |
 
