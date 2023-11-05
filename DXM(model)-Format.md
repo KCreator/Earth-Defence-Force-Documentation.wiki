@@ -78,8 +78,16 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset in vertex data |
-| 0x04 | 4 | Unknown |
+| 0x04 | 4 | Type |
 | 0x08 | 4 | Unknown |
+
+##### Vertex types :
+| Type | Length | Description |
+|-|-|-|
+| 1 | 8byte | float32 * 2 |
+| 2 | 12byte | float32 * 3 |
+| 3 | 16byte | float32 * 4 |
+| 5 | 4byte | int8 * 4 |
 
 #### SubData C2 (Vertex data) : Variable length
 | Offset | Size | Description |
