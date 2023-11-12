@@ -78,16 +78,33 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset in vertex data |
-| 0x04 | 4 | Type |
-| 0x08 | 4 | Unknown |
+| 0x04 | 4 | Type A (data length) |
+| 0x08 | 4 | Type B (vertex name?) |
 
 ##### Vertex types :
-| Type | Length | Description |
-|-|-|-|
-| 1 | 8byte | float32 * 2 |
-| 2 | 12byte | float32 * 3 |
-| 3 | 16byte | float32 * 4 |
-| 5 | 4byte | int8 * 4 |
+| Type A | data length | Description | Used as |
+|-|-|-|-|
+| 1 | 8byte | float32 * 2 | TEXCOORD |
+| 2 | 12byte | float32 * 3 | POSITION,NORMAL,TANGENT |
+| 3 | 16byte | float32 * 4 | BLENDWEIGHT |
+| 5 | 4byte | int8 * 4 | BLENDINDICE |
+
+| Type B | vertex name (Contains a lot of speculation.) |
+|-|-|
+| 0 | POSITION |
+| 1 | NORMAL |
+| 2 | unused.(BINORMAL?) |
+| 3 | TANGENT |
+| 4 | TEXCOORD(DiffuseTexture) |
+| 5 | TEXCOORD(ParameterTexture) |
+| 6 | TEXCOORD(NormalTexture) |
+| 7 | TEXCOORD(HighlightTexture or CubeTexture) |
+| 8 | TEXCOORD(CubeTexture) |
+| 9 | unused. |
+| 10 | unused. |
+| 11 | unused. |
+| 12 | BLENDINDICE |
+| 13 | BLENDWEIGHT |
 
 #### SubData C2 (Vertex data) : Variable length
 | Offset | Size | Description |
