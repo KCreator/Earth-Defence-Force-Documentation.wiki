@@ -35,11 +35,30 @@ Each offset starts at the beginning of the table.<br>
 
 ## Group B (Bone) table : 0x5C bytes
 The data of size 0x5C is repeated as many times as the number of bones, regardless of the number of Group B in the header.<br>
-Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/0x5c.
+Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/0x5c.<br>
+***For the data 0x00-0x48, I guessed by comparing MDB and DXM for objects that appear in both EDF2017 and EDF4.1 (e.g., Hector,Flying Drones, etc.)
 
-| Offset | Size | Description |
+| Offset | Size | Description (Contains a lot of speculation.) |
 |-|-|-|
-| 0x00 - 0x48 | Unknown | Unknown |
+| 0x00 | 4 | position x (SkinTM * -1) |
+| 0x04 | 4 | position y (SkinTM * -1) |
+| 0x08 | 4 | position z (SkinTM * -1) |
+| 0x0C | 4 | Rotation angle relative to x-axis(SkinTM) |
+| 0x10 | 4 | Rotation angle relative to y-axis(SkinTM) |
+| 0x14 | 4 | Rotation angle relative to z-axis(SkinTM) |
+| 0x18 | 4 | position x (MainTM) |
+| 0x1C | 4 | position y (MainTM) |
+| 0x20 | 4 | position z (MainTM) |
+| 0x24 | 4 | Rotation angle relative to x-axis(MainTM) |
+| 0x28 | 4 | Rotation angle relative to y-axis(MainTM) |
+| 0x2C | 4 | Rotation angle relative to z-axis(MainTM) |
+| 0x30 | 4 | contact position x |
+| 0x34 | 4 | contact position y |
+| 0x38 | 4 | contact position z |
+| 0x3C | 4 | float x |
+| 0x40 | 4 | float y |
+| 0x44 | 4 | float z |
+| 0x48 | 4 | unknown |
 | 0x4C | 4 | Offset to string (Bone name) |
 | 0x50 | 4 | Number of Bone children |
 | 0x54 | 4 | Offset to Next Bone Data (which is a multiple of 0x5C) |
