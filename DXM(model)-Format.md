@@ -36,22 +36,24 @@ Each offset starts at the beginning of the table.<br>
 ## Group B (Bone) table : 0x5C bytes
 The data of size 0x5C is repeated as many times as the number of bones, regardless of the number of Group B in the header.<br>
 Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/0x5c.<br>
-***For the data 0x00-0x48, I guessed by comparing MDB and DXM for objects that appear in both EDF2017 and EDF4.1 (e.g., Hector,Flying Drones, etc.)
 
 | Offset | Size | Description (Contains a lot of speculation.) |
 |-|-|-|
-| 0x00 | 4 | position x (SkinTM * -1) |
-| 0x04 | 4 | position y (SkinTM * -1) |
-| 0x08 | 4 | position z (SkinTM * -1) |
-| 0x0C | 4 | Rotation angle relative to x-axis(SkinTM) |
-| 0x10 | 4 | Rotation angle relative to y-axis(SkinTM) |
-| 0x14 | 4 | Rotation angle relative to z-axis(SkinTM) |
-| 0x18 | 4 | position x (MainTM) |
-| 0x1C | 4 | position y (MainTM) |
-| 0x20 | 4 | position z (MainTM) |
-| 0x24 | 4 | Rotation angle relative to x-axis(MainTM) |
-| 0x28 | 4 | Rotation angle relative to y-axis(MainTM) |
-| 0x2C | 4 | Rotation angle relative to z-axis(MainTM) |
+|-|-| Transformation Matrix 1 (World transformation matrix?) |
+| 0x00 | 4 | position x |
+| 0x04 | 4 | position y |
+| 0x08 | 4 | position z |
+| 0x0C | 4 | Rotation angle relative to x-axis |
+| 0x10 | 4 | Rotation angle relative to y-axis |
+| 0x14 | 4 | Rotation angle relative to z-axis |
+|-|-| Transformation Matrix 2 (Bone Offset Matrix?) |
+| 0x18 | 4 | position x |
+| 0x1C | 4 | position y |
+| 0x20 | 4 | position z |
+| 0x24 | 4 | Rotation angle relative to x-axis |
+| 0x28 | 4 | Rotation angle relative to y-axis |
+| 0x2C | 4 | Rotation angle relative to z-axis |
+|-|-|-|
 | 0x30 | 4 | contact position x |
 | 0x34 | 4 | contact position y |
 | 0x38 | 4 | contact position z |
@@ -122,8 +124,11 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | 9 | unused. |
 | 10 | unused. |
 | 11 | unused. |
-| 12 | BLENDINDICE |
-| 13 | BLENDWEIGHT |
+| 12 | BLENDINDICE(*1) |
+| 13 | BLENDWEIGHT(*2) |
+
+(*1)Indicates the ID of the bone that affects vertex.(Up to 4 bones?)<br>
+(*2)Assignment of weights that each bone affects.(The sum of the weights is 1.0)<br>
 
 #### SubData C2 (Vertex data) : Variable length
 | Offset | Size | Description |
