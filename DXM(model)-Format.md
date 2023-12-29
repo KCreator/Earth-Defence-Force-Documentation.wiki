@@ -64,7 +64,7 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | 0x4C | 4 | Offset to string (Bone name) |
 | 0x50 | 4 | Number of Bone children |
 | 0x54 | 4 | Offset to Next Bone Data (which is a multiple of 0x5C) |
-| 0x58 | 4 | Order of Bone connection ? |
+| 0x58 | 4 | Bone ID used in BLENDINDICE |
 
 ## Group C (Object) table : 0x28 bytes
 | Offset | Size | Description |
@@ -127,7 +127,8 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | 12 | BLENDINDICE(*1) |
 | 13 | BLENDWEIGHT(*2) |
 
-(*1)Indicates the ID of the bone that affects vertex.(Up to 4 bones?)<br>
+(*1)Indicates Bone ID that affects vertex.(Up to 4 bones?)<br>
+Note that Bone ID is not the one assigned in the order of appearance, but the 0x58 in GroupB<br>
 (*2)Assignment of weights that each bone affects.(The sum of the weights is 1.0)<br>
 
 #### SubData C2 (Vertex data) : Variable length
