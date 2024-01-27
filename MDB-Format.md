@@ -39,6 +39,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x1B | 5 | Always zero (Alignment padding to 8 bytes) |
 | 0x20 | 64 (0x40) | Local transformation matrix 4x4. Position, Rotation, and Scale for bones in parent context.|
 | 0x60 | 64 (0x40) | World transformation matrix 4x4. Position, Rotation, and Scale for bones. |
+||| Note: Matrices are Y-UP for default world orientation.
 | 0xA0 | 16 (0x10) | float4, Contact position. As the default position for motion transforms. |
 ||| Note, however, that position in MAB is true position of bone. |
 | 0xB0 | 16 (0x10) | float4, Unknown use. |
