@@ -29,14 +29,14 @@ Since the header is always at the beginning of the file, the offsets there are a
 |-|-|-|
 | 0x00 | 4 | Bone index |
 | 0x04 | 4 | Bone parent (-1 for no parent) |
-| 0x08 | 4 | Like bone index (Maybe ik or weights) |
-| 0x0C | 4 | Like bone index (Same as above) |
+| 0x08 | 4 | Bone Next Sibling (-1 for none) |
+| 0x0C | 4 | Bone First Child (-1 for none)|
 | 0x10 | 4 | Bone name (Name table index) |
-| 0x14 | 4 | Unknown |
-| 0x18 | 1 | Unknown |
-| 0x19 | 1 | Unknown |
-| 0x1A | 1 | Unknown bool (value == 1) |
-| 0x1B | 5 | Always zero (Alignment padding) |
+| 0x14 | 4 | Child Bone Count|
+| 0x18 | 1 | Unknown Byte, possibly control groups (0=None, 1=??? 2=EmptyBones 3=SkinnedBones)? |
+| 0x19 | 1 | Unknown Byte, Values below 10, and 250-255 (2=Camera aim?, 4=Aim point?)? |
+| 0x1A | 1 | Unknown Bool (value == 1) True if 0xA0 and 0xB0 contain data, otherwise false |
+| 0x1B | 5 | Always zero (Alignment padding to 8 bytes) |
 | 0x20 | 64 (0x40) | transformation matrix 4x4. Position, Rotation, and Scale as bones.|
 | 0x60 | 64 (0x40) | transformation matrix 4x4. Reset the bone transform so its position is 0. |
 ||| If the bone position is not 0, the model's position will be added with its difference. |
