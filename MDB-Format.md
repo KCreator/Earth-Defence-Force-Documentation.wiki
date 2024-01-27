@@ -37,9 +37,8 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x19 | 1 | Unknown Byte, Values below 10, and 250-255 (2=Camera aim?, 4=Aim point?)? |
 | 0x1A | 1 | Unknown Bool (value == 1) True if 0xA0 and 0xB0 contain data, otherwise false |
 | 0x1B | 5 | Always zero (Alignment padding to 8 bytes) |
-| 0x20 | 64 (0x40) | Local transformation matrix 4x4. Position, Rotation, and Scale for bones.|
+| 0x20 | 64 (0x40) | Local transformation matrix 4x4. Position, Rotation, and Scale for bones in parent context.|
 | 0x60 | 64 (0x40) | World transformation matrix 4x4. Position, Rotation, and Scale for bones. |
-||| If the bone position is not 0, the model's position will be added with its difference. |
 | 0xA0 | 16 (0x10) | float4, Contact position. As the default position for motion transforms. |
 ||| Note, however, that position in MAB is true position of bone. |
 | 0xB0 | 16 (0x10) | float4, Unknown use. |
