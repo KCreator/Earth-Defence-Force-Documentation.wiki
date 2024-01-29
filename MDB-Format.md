@@ -149,3 +149,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 
 **Vertex data:** Variable length  
 Format of data depends on the vertex layout info
+
+**Strings:** Variable length 
+First ASCII strings
+Followed by UTF-16 strings
