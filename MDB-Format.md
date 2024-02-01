@@ -62,24 +62,26 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x03 | 1 | Unknown |
 | 0x04 | 4 | Material name (Name table index) |
 | 0x08 | 4 | Shader (Offset, UTF-16) |
-| 0x0C | 4 | Material ST1 offset |
-| 0x10 | 4 | Material ST1 count |
-| 0x14 | 4 | Material textures offset |
-| 0x18 | 4 | Material textures count |
+| 0x0C | 4 | Material Parameters offset |
+| 0x10 | 4 | Material Parameters count |
+| 0x14 | 4 | Material Textures offset |
+| 0x18 | 4 | Material Textures count |
 | 0x1C | 4 | Unknown (Usually 3) |
 
 
-**Material SubTable 1:** 32 (0x20) bytes
+**Material Parameters:** 32 (0x20) bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Unknown float (R?) |
-| 0x04 | 4 | Unknown float (G?) |
-| 0x08 | 4 | Unknown float (B?) |
-| 0x0C | 4 | Unknown float (A?) |
-| 0x10 | 4 | Always zero |
-| 0x14 | 4 | Always zero |
+| 0x00 | 4 | Value 1 |
+| 0x04 | 4 | Value 2 |
+| 0x08 | 4 | Value 3 |
+| 0x0C | 4 | Value 4 |
+| 0x10 | 4 | Value 5 (Unused?) |
+| 0x14 | 4 | Value 6 (Unused?) |
 | 0x18 | 4 | String (Offset, ASCII) |
-| 0x1C | 4 | Unknown |
+| 0x1C | 1 | Type (0=Float, 1=Vector2, 2=RGB, 3=RGBA, more?) |
+| 0x1D | 1 | Size (Values used, note some values are sometimes filled but unused) |
+| 0x1E | 2 | Padding 0's |
 
 
 **Material Textures:** 28 (0x1C) bytes
