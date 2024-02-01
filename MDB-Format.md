@@ -41,7 +41,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x60 | 64 (0x40) | Inverse Bind Pose Matrix. Used for GPU calculations regarding this bone |
 ||| Note: Matrices are Y-UP for default world orientation
 | 0xA0 | 16 (0x10) | float4, Contact position. As the default position for motion transforms |
-||| Note, however, that position in MAB is true position of bone |
+||| Note: Position in MAB is true position of bone |
 | 0xB0 | 16 (0x10) | float4, Unknown use |
 
 
@@ -79,8 +79,10 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x10 | 4 | Value 5 (Unused?) |
 | 0x14 | 4 | Value 6 (Unused?) |
 | 0x18 | 4 | String (Offset, ASCII) |
-| 0x1C | 1 | Type (0=Float, 1=Vector2, 2=RGB, 3=RGBA, more?) |
-| 0x1D | 1 | Size (Values used, note some values are sometimes filled but unused) |
+| 0x1C | 1 | Type |
+||| Note: 0=Float, 1=Vector2, 2=RGB, 3=RGBA, more types might exist. |
+| 0x1D | 1 | Size (Amount of Values used) |
+||| Note: Some values are sometimes filled in, but unused. |
 | 0x1E | 2 | Padding 0's |
 
 
