@@ -114,7 +114,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x01 | 1 | Boolean, is skinned mesh (value == 1) |
 | 0x02 | 1 | Number of bones per vertex, from 0 to 4 |
 | 0x03 | 1 | Always zero (Unused, alignment) |
-| 0x04 | 4 | Material Index (-1 for None) |
+| 0x04 | 4 | Material Index (-1 for None?) |
 | 0x08 | 4 | Always zero |
 | 0x0C | 4 | Vertex layout info (Offset) |
 | 0x10 | 2 | Size of vertices |
