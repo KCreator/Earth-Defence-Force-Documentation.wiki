@@ -117,7 +117,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x04 | 4 | Material Index (-1 for None?) |
 | 0x08 | 4 | Always zero |
 | 0x0C | 4 | Vertex layout info (Offset) |
-| 0x10 | 2 | Size of vertices |
+| 0x10 | 2 | Size of vertices (bytes for 1 vertex's data) |
 | 0x12 | 2 | Layout count |
 | 0x14 | 4 | Number of vertices |
 | 0x18 | 4 | Mesh index |
