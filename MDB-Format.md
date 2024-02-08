@@ -151,9 +151,13 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x00 | 2 | Vertex index, it is an unsigned value |
 
 
-**Vertex data:** Variable length  
-Format of data depends on the vertex layout info
+**Vertex data:** Variable length
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4-16 | Format and size of data depends on type of vertex layout info |
+
 
 **Strings:** Variable length 
-First ASCII strings
-Followed by UTF-16 strings
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | ? | Variable length ASCII strings followed by UTF-16 strings |
