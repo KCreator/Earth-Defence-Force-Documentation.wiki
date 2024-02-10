@@ -58,7 +58,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 2 | Index |
-| 0x02 | 1 | Unknown (0, but 6 or 7 for transparent materials?) |
+| 0x02 | 1 | Unknown (0, but non 0 for transparent materials?) |
 | 0x03 | 1 | Unknown (0, but 2 on transparent materials?) |
 | 0x04 | 4 | Material name (Name table index) |
 | 0x08 | 4 | Shader (Offset, UTF-16) |
