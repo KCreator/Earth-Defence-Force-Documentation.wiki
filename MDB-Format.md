@@ -66,7 +66,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x10 | 4 | Material Parameters count |
 | 0x14 | 4 | Material Textures offset |
 | 0x18 | 4 | Material Textures count |
-| 0x1C | 4 | Unknown (Normally 3, 2 was seen for UI elements and Barrier objects) |
+| 0x1C | 4 | Unknown (Normally 3, 2 was seen for UI elements and Barrier objects, 2 implies updating texture cont?) |
 
 
 **Material Parameters:** 32 (0x20) bytes
