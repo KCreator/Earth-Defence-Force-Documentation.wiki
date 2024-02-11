@@ -58,15 +58,15 @@ Since the header is always at the beginning of the file, the offsets there are a
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 2 | Index |
-| 0x02 | 1 | Unknown (0, but non 0 for transparent materials?) |
-| 0x03 | 1 | Unknown (0, but 2 on transparent materials?) |
+| 0x02 | 1 | Render Layer Offset (Usually 0, often higher on transparent objects) |
+| 0x03 | 1 | Unknown (Normally 0, 1 on Loading screen and tank_catapi, 2 on transparent materials and UI) |
 | 0x04 | 4 | Material name (Name table index) |
 | 0x08 | 4 | Shader (Offset, UTF-16) |
 | 0x0C | 4 | Material Parameters offset |
 | 0x10 | 4 | Material Parameters count |
 | 0x14 | 4 | Material Textures offset |
 | 0x18 | 4 | Material Textures count |
-| 0x1C | 4 | Unknown (Usually 3) |
+| 0x1C | 4 | Unknown (Normally 3, 2 was seen for UI elements and Barrier objects) |
 
 
 **Material Parameters:** 32 (0x20) bytes
