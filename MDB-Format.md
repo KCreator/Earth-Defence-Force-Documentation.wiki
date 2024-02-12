@@ -43,6 +43,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0xA0 | 16 (0x10) | float4, Contact position. As the default position for motion transforms |
 ||| Note: Position in MAB is true position of bone |
 | 0xB0 | 16 (0x10) | float4, Unknown use |
+||| Note: Float 4's have been changed to all 0, and all 100 for a Frog, no change during gameplay noted. |
 
 
 **Texture table:** 16 (0x10) bytes
