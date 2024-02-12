@@ -76,12 +76,12 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x04 | 4 | Value 2 |
 | 0x08 | 4 | Value 3 |
 | 0x0C | 4 | Value 4 |
-| 0x10 | 4 | Value 5 (Unused?) |
-| 0x14 | 4 | Value 6 (Unused?) |
-||| Note: Some values above are sometimes defined (non 0), but unused. |
+| 0x10 | 4 | Value 5 (Unused) |
+| 0x14 | 4 | Value 6 (Unused) |
+||| Note: Some values above are sometimes defined (non 0), but unused due to Type. |
 | 0x18 | 4 | String (Offset, ASCII) |
 | 0x1C | 1 | Type |
-||| Note: 0=Float, 1=Vector2, 2=RGB, 3=RGBA, more types might exist. |
+||| Note: 0=Float, 1=Vector2, 2=RGB, 3=RGBA |
 | 0x1D | 1 | Size (Amount of Values used) |
 | 0x1E | 2 | Padding 0's |
 
@@ -91,11 +91,11 @@ Since the header is always at the beginning of the file, the offsets there are a
 |-|-|-|
 | 0x00 | 4 | Texture (Texture index) |
 | 0x04 | 4 | Type (Offset, ASCII) |
-| 0x08 | 4 | Unknown (Usually zero) |
-| 0x0C | 4 | Always zero |
-| 0x10 | 4 | Always zero |
-| 0x14 | 4 | Always zero |
-| 0x18 | 4 | Unknown (Usually zero) |
+| 0x08 | 4 | Unknown (Always 0, 4 on only Regular Hornet) |
+| 0x0C | 4 | Always zero (Unused) |
+| 0x10 | 4 | Always zero (Unused) |
+| 0x14 | 4 | Always zero (Unused) |
+| 0x18 | 4 | Unknown (Always 0.0 or -1.0 on only Regular Hornet) |
 
 
 **Object table:** 16 (0x10) bytes
