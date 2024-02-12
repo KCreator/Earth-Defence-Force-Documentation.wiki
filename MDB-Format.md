@@ -59,7 +59,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 |-|-|-|
 | 0x00 | 2 | Index |
 | 0x02 | 1 | Render Layer Offset (Usually 0, often higher on transparent objects) |
-| 0x03 | 1 | Unknown (Normally 0, 1 on Loading screen and tank_catapi, 2 on transparent materials and UI) |
+| 0x03 | 1 | Type ? (Normally 0, 1 on Loading screen and tank_catapi, 2 on transparent materials and UI) |
 | 0x04 | 4 | Material name (Name table index) |
 | 0x08 | 4 | Shader (Offset, UTF-16) |
 | 0x0C | 4 | Material Parameters offset |
