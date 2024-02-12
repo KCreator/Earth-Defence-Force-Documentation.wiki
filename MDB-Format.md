@@ -80,8 +80,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | 0x14 | 4 | Value 6 (Unused) |
 ||| Note: Some values above are sometimes defined (non 0), but unused due to Type. |
 | 0x18 | 4 | String (Offset, ASCII) |
-| 0x1C | 1 | Type |
-||| Note: 0=Float, 1=Vector2, 2=RGB, 3=RGBA |
+| 0x1C | 1 | Type (0=Float, 1=Vector2, 2=RGB, 3=RGBA) |
 | 0x1D | 1 | Size (Amount of Values used) |
 | 0x1E | 2 | Padding 0's |
 
@@ -155,7 +154,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | Mesh - Total Layout Size | Format and size of data depends on layout info |
-||| Data is stored per vertex, data format and order is in order of Layout Info. |
+|-|-| Data is stored per vertex, data format and order is in order of Layout Info. |
 
 
 **Strings:** Variable length 
