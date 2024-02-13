@@ -1,6 +1,8 @@
 All offsets are relative to the beginning of their table entries.  
 Since the header is always at the beginning of the file, the offsets there are also absolute file offsets.  
 
+File format largely derived from EDF5, EDF4.1 might have unknown differences.
+
 **Header:** 48 (0x30) bytes
 | Offset | Size | Description |
 |-|-|-|
