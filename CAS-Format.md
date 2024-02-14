@@ -1,5 +1,8 @@
 ### ENG
 File type is unknown. Please place any further research on CAS here.
+Educated guess suggests this might be animation sequencer data (flow from animation A to B)
+
+CANM file is appended after all CAS data, with exception to the strings from the CAS data, they some after the strings from the CANM file.
 
 header is 43415300, length is 0x30
 - 0x04 - : version, 4.1 is 00020000, 5 is 03020000.
