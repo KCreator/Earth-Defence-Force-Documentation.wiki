@@ -2,7 +2,7 @@
 * [CriPakTools](https://github.com/wmltogether/CriPakTools): CPK extractor with a GUI.
 * [YACPKTool](https://github.com/Brolijah/YACpkTool): 'Yet Another CPK Tool', Non-GUI but reliable and may have success in repacking CPK files.
 ### Mod Loader
-* [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1 & EDF5 that supports a variety of functions.
+* [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1 & EDF5 that supports a variety of functions. {OG maker BlueAmulet has left for greener pastures, Thank you for laying the ground work}  
 ### Havok Physics
 * [Get Havok Physics Version 2015(unavailable atm)](https://drive.google.com/drive/folders/0B8SgSQGjqypSaUxIT2ptUVVwVVk?resourcekey=0-auzKqYyyhxEMzdQNNA23sA): Usage for SHKT & HKT [Documentation for Import-Export](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Havok-Export-Format): 
 ### Weapon/Object Tools
@@ -11,7 +11,7 @@
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): An SGO editor that incorporates SGOTT to skip the conversion process.
 ### Texture and Model Tools
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a c-style format. An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
-* [Blender MDB Plugin](https://github.com/BlueAmulet/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Rigging still incomplete Rotation data needs to be added) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)                
+* [Blender MDB Plugin](https://github.com/Smileynator/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Still incomplete but mostly done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format) {OG maker BlueAmulet has left for greener pastures, Thank you for laying the ground work, tool now supported by Smileynator}               
 * [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defense Force models directly.
 ### Mission Editing & Map Editing Tools                
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.  An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
