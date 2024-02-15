@@ -37,5 +37,8 @@ Keyframe, length is 0x6, now as half.
 - 0x02 - : y axis maximum transformation at the current frame.
 - 0x04 - : z axis maximum transformation at the current frame.
 
+Positional algorithm for output: next keyframe (x,y,z,1) / current keyframe (x,y,z,1) * ([rsp+30] to (x,y,z,w)) + current keyframe (x,y,z,1) * axis transformation speed (x,y,z,1) + initial axis (x,y,z,1)
+All of the above are step-by-step operations without the laws of basic arithmetic.
+
 BoneName, length is 0x04
 - 0x00 - : UInt32, start offset of string.
