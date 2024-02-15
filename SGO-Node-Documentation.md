@@ -220,6 +220,7 @@ Contents:
 [NapalmBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#NapalmBullet01)   
 [SentryGunBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SentryGunBullet01)   
 [SmokeCandleBullet02](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SmokeCandleBullet02)   
+[BarrierBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#BarrierBullet01)  
 [SolidBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#SolidBullet01)   
 [SupportUnitBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#supportunitbullet01)       
 [TargetMarkerBullet01](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Node-Documentation#targetmarkerbullet01)         
@@ -489,6 +490,21 @@ Size:
 |Sound|Fire Sound||
 |Sound|Impact Sound||
 |Int|Firing Style|Firing Style, absent or 0 is normal, 1 is shotgun|
+
+## BarrierBullet01
+Size: 9
+
+|Type|Description|Behaviour|
+|---|---|---|
+|Float|Curve|Controls how curved the barrier is (default 2.5)|
+|Float|Width|Controls the width of the projected barrier|
+|Float|Height|Controls the height of the projected barrier|
+|Float|Width(?)|Affects the width of the barrier|
+|Float|Height(?)|Affects the height of the barrier|
+|Float|Unknown||
+|Float|X Offset|Offsets the barrier along the X axis (left to right)|
+|Float|Y Offset|Offsets the barrier along the Y axis (up or down)|
+|Float|Z Offset|Offsets the barrier along the Z axis (forward and backward)|
 
 ## SolidBullet01
 Size: 1
