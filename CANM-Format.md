@@ -22,7 +22,7 @@ DataGroup, length is 0x08
 - 0x06 - : Int16, transparency AnmPoint Index?
 
 AnmPoint, length is 0x20
-- 0x00 - : Int16, Animation type? 0 is default, 1 has keyframe?
+- 0x00 - : Int16, keyframe type. 0 is none, 1 has keyframe.
 - 0x02 - : Int16, keyframe amount.
 - 0x04 - : Float, initial transformation axis x.
 - 0x08 - : Float, initial transformation axis y.
@@ -32,7 +32,7 @@ AnmPoint, length is 0x20
 - 0x18 - : Float, z axis transformation speed.
 - 0x1C - : Int32, keyframe offset.
 
-Keyframe, length is 0x6, now as half.
+Keyframe, length is 0x6, they are UINT16 converted to float.
 - 0x00 - : x axis maximum transformation at the current frame.
 - 0x02 - : y axis maximum transformation at the current frame.
 - 0x04 - : z axis maximum transformation at the current frame.
