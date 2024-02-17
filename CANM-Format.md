@@ -7,7 +7,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | Offset | Size | Type | Description |
 |-|-|-|-|
 | 0x00 | 4 | String | Always 'CANM' |
-| 0x04 | 4 | UInt| Always 0x00020000 (Version?) |
+| 0x04 | 4 | UInt| Always 512 0x00020000 (Version?) |
 | 0x08 | 4 | UInt| AnmData table count |
 | 0x0C | 4 | UInt| AnmData table offset |
 | 0x10 | 4 | UInt| AnmPoint table count |
