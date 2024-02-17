@@ -18,7 +18,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Animation Data Table:** 28 (0x1C) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 4 | Int | Unknown (values < 10?) |
+| 0x00 | 4 | Int | Unknown (Loop anim if 1?) |
 | 0x04 | 4 | UInt | Name string offset |
 | 0x08 | 4 | Float | Animation length |
 | 0x0C | 4 | Float | Result of: 0x08 / (0x10 - 1) |
