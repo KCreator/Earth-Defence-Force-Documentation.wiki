@@ -9,10 +9,11 @@
 * [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1 & 5
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/): A W.I.P. UI-based weapon editor for EDF5. An updated and further maintained continuation of this tool can be found [here](https://github.com/sharinganthief/edf-weapon-builder).
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): An SGO editor that incorporates SGOTT to skip the conversion process.
-### Texture and Model Tools
+### Texture, Model, & Animation Tools
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files. Also can compile missions in a c-style format. An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
 * [Blender MDB Plugin](https://github.com/Smileynator/blender-mdb-addon): A plugin for importing **MDB** models into Blender. W.I.P (Still incomplete but mostly done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format) {OG maker BlueAmulet has left for greener pastures, Thank you for laying the ground work, tool now supported by Smileynator}               
 * [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defense Force models directly.
+* [CAS / CANM Converter](https://github.com/Smileynator/CAS-Processor): For Animations, Extract CANM from the CAS file. And CANM can be injected back into the CAS.
 ### Mission Editing & Map Editing Tools                
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for compiling and, to a lesser extent, decompiling BVM scripts using a c-style syntax. Best used for making BVMs from scratch.  An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
 * [Another EDF Tools](https://github.com/mp-s/edftools): Series of EDF tools, can compile/decompile **BVM** scripts using assembly-style syntax, parse/build **RMPA** waypoint formats, or parse **AWE** voice name lists.              
