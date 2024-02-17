@@ -7,22 +7,24 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | Offset | Size | Type | Description |
 |-|-|-|-|
 | 0x00 | 4 | String | Always 'CANM' |
-| 0x04 | 4 | UInt| Always 512 0x00020000 (Version?) |
-| 0x08 | 4 | UInt| AnmData table count |
-| 0x0C | 4 | UInt| AnmData table offset |
-| 0x10 | 4 | UInt| AnmPoint table count |
-| 0x14 | 4 | UInt| AnmPoint table offset |
-| 0x18 | 4 | UInt| BoneName table count |
-| 0x1C | 4 | UInt| BoneName table offset |
+| 0x04 | 4 | UInt | Always 512 0x00020000 (Version?) |
+| 0x08 | 4 | UInt | Animation Data table count |
+| 0x0C | 4 | UInt | Animation Data table offset |
+| 0x10 | 4 | UInt | AnmPoint table count |
+| 0x14 | 4 | UInt | AnmPoint table offset |
+| 0x18 | 4 | UInt | BoneName table count |
+| 0x1C | 4 | UInt | BoneName table offset |
 
-AnmData, length is 0x1C
-- 0x00 - : Int32
-- 0x04 - : UInt32, start offset of string.
-- 0x08 - : Float, animation time.
-- 0x0C - : Float. Value = 0x08's value / (0x10's value - 1). 
-- 0x10 - : Int32, multiplier, but add 1.
-- 0x14 - : UInt32, DataGroup amount
-- 0x18 - : Int32, start offset of DataGroup block.
+**Animation Data Table:** 28 (0x1C) bytes
+| Offset | Size | Type | Description |
+|-|-|-|-|
+| 0x00 | 4 | Int | Unknown (values < 10?) |
+| 0x04 | 4 | UInt | Name string offset |
+| 0x08 | 4 | Float | Animation length |
+| 0x0C | 4 | Float | Result of: 0x08 / (0x10 - 1) |
+| 0x10 | 4 | Int | Multiplier (but add one?) |
+| 0x14 | 4 | UInt | DataGroup table Count |
+| 0x18 | 4 | Int | DataGroup table Offset |
 
 DataGroup, length is 0x08
 - 0x00 - : Int16, Bone Index.
