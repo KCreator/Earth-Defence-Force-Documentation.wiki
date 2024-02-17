@@ -1,10 +1,19 @@
-header is 43414E4D 00020000, length is 0x20
-- 0x08 - : UInt32, AnmData amount
-- 0x0C - : UInt32, start offset of AnmData block.
-- 0x10 - : UInt32, AnmPoint amount
-- 0x14 - : UInt32, start offset of AnmPoint block.
-- 0x18 - : UInt32, BoneName amount
-- 0x1C - : UInt32, start offset of BoneName block.
+All offsets are relative to the beginning of their table entries.  
+Since the header is always at the beginning of the file, the offsets there are also absolute file offsets.
+
+File format largely derived from EDF5, EDF4.1 might have unknown differences.
+
+**Header:** 32 (0x20) bytes
+| Offset | Size | Type | Description |
+|-|-|-|-|
+| 0x00 | 4 | String | Always 'CANM' |
+| 0x04 | 4 | UInt| Always 0x00020000 (Version?) |
+| 0x08 | 4 | UInt| AnmData table count |
+| 0x0C | 4 | UInt| AnmData table offset |
+| 0x10 | 4 | UInt| AnmPoint table count |
+| 0x14 | 4 | UInt| AnmPoint table offset |
+| 0x18 | 4 | UInt| BoneName table count |
+| 0x1C | 4 | UInt| BoneName table offset |
 
 AnmData, length is 0x1C
 - 0x00 - : Int32
