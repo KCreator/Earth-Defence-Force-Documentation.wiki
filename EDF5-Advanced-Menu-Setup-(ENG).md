@@ -630,7 +630,9 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
 ```
 
 # WEAPON TEXT
-{{{WSLRF}}} [Weapon Star Level Result Formula (WSLRF)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula)
+{{{WSLRF}}} [Weapon Star Level Result Formula (WSLRF)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula) can be expresses as $ Variables as a string
+## Understanding $ Variables
+![Damage from a Shotgun text setup](https://cdn.discordapp.com/attachments/599213952865665044/1209687957267554314/image.png?ex=65e7d4b3&is=65d55fb3&hm=75d373f2256c73c84763d563f4c950ddd5273c28785fbb64e6522e7b806d7eee&)
 ```
 {
           "type": "ptr",
