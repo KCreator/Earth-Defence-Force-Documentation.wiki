@@ -15,6 +15,7 @@ The menu system for EDF 5 is connected to many files. This is meant to be a guid
 [Local Player for Mode](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#local-players-for-mode)  
 [**Loading Screen Tip Messages**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#loading-screen)  
 [**Weapon Table**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#weapon-table)  
+[**Weapon Text**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#weapon-text)  
 
 # CONFIG.SGO Gamemodes
 
@@ -624,6 +625,73 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
             {"type": "int", "value": 0},                                  Unknown always 0?
             {"type": "ptr", "value": null},                               Unknown but changes
             {"type": "int", "value": 0}                                   Unknown but changes
+          ]
+        },
+```
+
+# WEAPON TEXT
+{{{WSLRF}}} [Weapon Star Level Result Formula (WSLRF)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula)
+```
+{
+          "type": "ptr",
+          "value": [
+            {"type": "string", "value": "NAME OF WEAPON"},
+            {
+              "type": "string",
+              "value": "Use this string to describe or tell a story with you weapon."
+            },
+            {
+              "type": "ptr",
+              "value": [
+                {
+                  "type": "ptr",
+                  "value": [
+                    {"type": "string", "value": "Damage"},
+                    {"type": "string", "value": "$0"},
+                    {
+                      "type": "ptr",
+                      "value": [
+                        {{{WSLRF}}}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ptr",
+                  "value": [
+                    {"type": "string", "value": "Hit Error"},
+                    {"type": "string", "value": "Radius 15.0m"}
+                  ]
+                },
+                {
+                  "type": "ptr",
+                  "value": [
+                    {"type": "string", "value": "Reload"},
+                    {"type": "string", "value": "$0pt"},
+                    {
+                      "type": "ptr",
+                      "value": [
+                        {{{WSLRF}}}
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "ptr",
+                  "value": [
+                    {"type": "string", "value": "Shots"},
+                    {"type": "string", "value": "40×1 Units"}
+                  ]
+                },
+                {
+                  "type": "ptr",
+                  "value": [
+                    {"type": "string", "value": "Blast Area"},
+                    {"type": "string", "value": "Radius 15m"}
+                  ]
+                }
+              ]
+            }
           ]
         },
 ```
