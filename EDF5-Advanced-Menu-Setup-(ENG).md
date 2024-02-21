@@ -1,6 +1,7 @@
-The menu system for EDF 5 is connected to many files. This is meant to be a guide on helping changing the major part of the menu system.
 
-**Shortcuts**
+## The menu system for EDF 5 is connected to many files. This is meant to be a guide on helping changing the major part of the menu system.
+
+### **Shortcuts**
 
 [**Config SGO Gamemodes**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#configsgo-gamemodes)  
 [Mission Difficulty Scale](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG)#mission-difficulty-scale)  
@@ -632,7 +633,27 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
 # WEAPON TEXT
 {{{WSLRF}}} [Weapon Star Level Result Formula (WSLRF)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula) can be expresses as $ Variables as a string
 ## Understanding $ Variables
-![Damage from a Shotgun text setup](https://cdn.discordapp.com/attachments/599213952865665044/1209687957267554314/image.png?ex=65e7d4b3&is=65d55fb3&hm=75d373f2256c73c84763d563f4c950ddd5273c28785fbb64e6522e7b806d7eee&)
+![](https://cdn.discordapp.com/attachments/599213952865665044/1209687957267554314/image.png?ex=65e7d4b3&is=65d55fb3&hm=75d373f2256c73c84763d563f4c950ddd5273c28785fbb64e6522e7b806d7eee&)
+Damage from the Slaughter E20 Shotgun text setup: 
+$0 is Damage Max
+$1 is Damage Min
+$2 is Pellet Count
+## Font Coloring
+EDF uses HTML formatting to edit the colors within its text string values
+```
+RAW NO COLOR IN USE DUMMY
+<font color=%dq%       %dq%>
+
+TEXT IS CYAN, A SHADE THAT BLENDS GREEN AND BLUE.
+<font color=%dq%#00ffff%dq%>
+
+RESET TO WHITE
+</font> 
+
+EXAMPLE IN USE
+<font color=%dq%#80ff80%dq%>Pilot Seat:</font>
+``` 
+## Everything Together
 ```
 {
           "type": "ptr",
@@ -645,6 +666,19 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
             {
               "type": "ptr",
               "value": [
+	            {
+				  "type": "ptr",
+				  "value": [
+					  {"type": "string", "value": "ROF"},
+					  {"type": "string", "value": "$0/sec"},
+					  {
+                      "type": "ptr",
+                      "value": [
+                        {{{WSLRF}}}
+                      ]
+	                }
+			      ]
+				},
                 {
                   "type": "ptr",
                   "value": [
