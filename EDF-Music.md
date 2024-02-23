@@ -19,7 +19,7 @@ Exceptions are noted.
 |BGM_E5S07_EndingTelop | The music that plays after beating God offline, [in 5](https://www.youtube.com/watch?v=2iSuvQiZ2_o)
 |BGM_E5S08_EndingTelopOnline| The short jingle that plays after beating God online
 BGM_Sinkou_Edtelop | Same as BGM_E4S08_EndingTelop; Mistakenly uses EDF2017's naming scheme
-BGM_E5D01_UchujinKouka
+BGM_E5D01_UchujinKouka | Theme that you forgot existed. Plays during the first appearance of Deirois
 BGM_E5D02_Daikaiju | Same as BGM_Demo_BigMonster
 BGM_E5M01_MainBGM_BeforeHalf | Song that sounds like BUM BUM BA BA, [in 5](https://www.youtube.com/watch?v=mfcXCdhU4QE&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=7) 
 BGM_E5M02_MainBGM_AfterHalf | Sci-fi sounding theme with vocals, [in 5](https://www.youtube.com/watch?v=fSI7N0mAseY&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=9)
