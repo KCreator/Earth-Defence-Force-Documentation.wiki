@@ -21,11 +21,11 @@ Exceptions are noted.
 BGM_Sinkou_Edtelop | Same as BGM_E4S08_EndingTelop; Mistakenly uses EDF2017's naming scheme
 BGM_E5D01_UchujinKouka | Theme that you forgot existed. Plays during the first appearance of Deirois
 BGM_E5D02_Daikaiju | Same as BGM_Demo_BigMonster
-BGM_E5M01_MainBGM_BeforeHalf | Song that sounds like BUM BUM BA BA, [in 5](https://www.youtube.com/watch?v=mfcXCdhU4QE&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=7) 
+BGM_E5M01_MainBGM_BeforeHalf | Song that sounds like BUM BUM BA BA, a very idle gameplay theme, [in 5](https://www.youtube.com/watch?v=mfcXCdhU4QE&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=7) 
 BGM_E5M02_MainBGM_AfterHalf | Sci-fi sounding theme with vocals, [in 5](https://www.youtube.com/watch?v=fSI7N0mAseY&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=9)
 BGM_E5M03_ChiteiTanken | Underground theme, [in 5](https://www.youtube.com/watch?v=8-L0QnxURHg&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=22)
 BGM_E5M04_RansenGekisen | Theme chiefly associated with species gamma, [in 5](https://www.youtube.com/watch?v=njYXpor-SpU&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=18)
-BGM_E5M05_HisounaruShingun | Start of Base 228: Part 2, [in 5](https://www.youtube.com/watch?v=MT4p1skMNYE&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=10)
+BGM_E5M05_HisounaruShingun | Despairing them used when the EDF is losing or struggling, [in 5](https://www.youtube.com/watch?v=MT4p1skMNYE&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=10)
 BGM_E5M06_KirikakaruMachi | Foggy/Night battle, [in 5](https://www.youtube.com/watch?v=xeiuhovE1fg&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=14)
 BGM_E5M07_Totsugekiseyo  | That one song that plays at the end of mission 3 where the nix activate, and when the mothership's shield is broken, [in 5](https://www.youtube.com/watch?v=15Hws8BX-aI&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=5)
 BGM_E5M08_KyuuhennSuruSenjou | Intense bug battle theme, [in 5](https://www.youtube.com/watch?v=e4Dbbjn35IM&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=6)
