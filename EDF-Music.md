@@ -29,7 +29,7 @@ BGM_E5M05_HisounaruShingun | Despairing them used when the EDF is losing or stru
 BGM_E5M06_KirikakaruMachi | Foggy/Night battle, [in 5](https://www.youtube.com/watch?v=xeiuhovE1fg&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=14)
 BGM_E5M07_Totsugekiseyo  | That one song that plays at the end of mission 3 where the nix activate, and when the mothership's shield is broken, [in 5](https://www.youtube.com/watch?v=15Hws8BX-aI&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=5)
 BGM_E5M08_KyuuhennSuruSenjou | Intense bug battle theme, [in 5](https://www.youtube.com/watch?v=e4Dbbjn35IM&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=6)
-BGM_E5M09_Heion | Some underground-sounding theme, [in 5](https://www.youtube.com/watch?v=f1EvXHaI5Sw&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=16)
+BGM_E5M09_Heion | Peaceful theme, usually associated with nature or non-combat moments, [in 5](https://www.youtube.com/watch?v=f1EvXHaI5Sw&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=16)
 BGM_E5M10_Daikaiju | Kaiju theme, [in 5](https://www.youtube.com/watch?v=gcKS9FkIzxo&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=12)
 BGM_E5M11_MotherShip | Plays in mothership encounters where the mothership is non-combatant, [in 5](https://www.youtube.com/watch?v=x-9SduonkiM&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=11)
 BGM_E5M12_ShouriNoKizashi  | Triumphant music, usually plays when EDF is winning, [in 5](https://www.youtube.com/watch?v=X5h8OJdSMbc&list=PLRhdrtfC6dS-lavTuExrT3SQOSwO4EPXl&index=4)
