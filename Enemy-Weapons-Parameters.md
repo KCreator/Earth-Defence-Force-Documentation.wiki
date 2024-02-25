@@ -97,7 +97,7 @@ Int|Parameters|ValueType
 |struct|Unknown|(?)|
 |int|AmmoGravity|Gravity of the bullet|
 |struct|Unknown|(?)|
-|struct|Unknown|(?)|
+|struct|Ammo color|Int0 is red, Int1 is green, Int2 is blue|
 |struct|Unknown|(?)|
 |float|Weapon Attack Range |(?)|
 |struct|Unknown|(?)|
