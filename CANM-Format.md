@@ -29,7 +29,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 DataGroup, length is 0x08
 - 0x00 - : Int16, Bone Index.
 - 0x02 - : Int16, transform AnmPoint Index (-1 if none)
-- 0x04 - : Int16, rotation AnmPoint Index (-1 if none)
+- 0x04 - : Int16, rotation AnmPoint Index (-1 if none) (Radians!)
 - 0x06 - : Int16, transparency AnmPoint Index? (-1 if none)
 
 AnmPoint, length is 0x20
