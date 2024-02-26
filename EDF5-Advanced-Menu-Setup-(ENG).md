@@ -616,18 +616,18 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
 # WEAPON TABLE
 ```
 {
-          "type": "ptr",
-          "value": [
-            {"type": "string", "value": "WEAPONNAME"},                   |Same value
-            {"type": "string", "value": "app:/weapon/WEAPONNAME.sgo"},   |
-            {"type": "int", "value": 0},                                  Weapon category
-            {"type": "float", "value": 1},                                Unknown always 1?
-            {"type": "float", "value": 0.10000000149011612},              Weapon Level *25
-            {"type": "int", "value": 0},                                  Unknown always 0?
-            {"type": "ptr", "value": null},                               Unknown but changes
-            {"type": "int", "value": 0}                                   Weapon is a part of list, 0 is base game, 1 is DLC pack 1, & 2 is DLC pack 2
-          ]
-        },
+  "type": "ptr",
+  "value": [
+    {"type": "string", "value": "WEAPONNAME"},                   |Same value
+    {"type": "string", "value": "app:/weapon/WEAPONNAME.sgo"},   |
+    {"type": "int", "value": 0},                                  Weapon category
+    {"type": "float", "value": 1},                                Unknown always 1?
+    {"type": "float", "value": 0.10000000149011612},              Weapon Level *25
+    {"type": "int", "value": 0},                                  Unknown always 0?
+    {"type": "ptr", "value": null},                               Unknown but changes
+    {"type": "int", "value": 0}                                   Weapon is a part of list, 0 is base game, 1 is DLC pack 1, & 2 is DLC pack 2
+  ]
+}
 ```
 
 # WEAPON TEXT
