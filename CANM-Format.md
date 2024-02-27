@@ -26,11 +26,13 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x14 | 4 | UInt | DataGroup table Count |
 | 0x18 | 4 | Int | DataGroup table Offset |
 
-DataGroup, length is 0x08
-- 0x00 - : Int16, Bone Index.
-- 0x02 - : Int16, transform AnmPoint Index (-1 if none)
-- 0x04 - : Int16, rotation AnmPoint Index (-1 if none) (Radians!)
-- 0x06 - : Int16, transparency AnmPoint Index? (-1 if none)
+**DataGroup:** 8 bytes
+| Offset | Size | Type | Description |
+|-|-|-|-|
+| 0x00 | 2 | Int16 | Bone Index |
+| 0x02 | 2 | Int16 | Position AnmPoint Index (-1 if none) |
+| 0x04 | 2 | Int16 | Rotation AnmPoint Index (-1 if none) (Radians!) |
+| 0x06 | 2 | Int16 | Scaling AnmPoint Index (-1 if none) |
 
 AnmPoint, length is 0x20
 - 0x00 - : Int16, keyframe type. 0 is none, 1 has keyframe.
