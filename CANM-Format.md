@@ -3,6 +3,7 @@ Since the header is always at the beginning of the file, the offsets there are a
 
 File format largely derived from EDF5, EDF4.1 might have unknown differences.
 
+## File format description
 **Header:** 32 (0x20) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
@@ -18,40 +19,70 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Animation Data Table:** 28 (0x1C) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 4 | Int | Unknown (Loop anim if 1?) |
+| 0x00 | 4 | Int | Looping (1 == true) |
 | 0x04 | 4 | UInt | Name string offset |
-| 0x08 | 4 | Float | Animation length |
-| 0x0C | 4 | Float | Result of: 0x08 / (0x10 - 1) |
-| 0x10 | 4 | Int | Multiplier (but add one?) |
+| 0x08 | 4 | Float | Animation duration |
+| 0x0C | 4 | Float | Time between keyframes (0x08 / (0x10 - 1)) |
+| 0x10 | 4 | Int | Keyframes in animation |
 | 0x14 | 4 | UInt | DataGroup table Count |
 | 0x18 | 4 | Int | DataGroup table Offset |
 
-**DataGroup:** 8 bytes
+**DataGroup:** 8 (0x08) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
 | 0x00 | 2 | Int16 | Bone Index |
-| 0x02 | 2 | Int16 | Position AnmPoint Index (-1 if none) |
-| 0x04 | 2 | Int16 | Rotation AnmPoint Index (-1 if none) (Radians!) |
-| 0x06 | 2 | Int16 | Scaling AnmPoint Index (-1 if none) |
+| 0x02 | 2 | Int16 | Position Channel Data Index (-1 if none) |
+| 0x04 | 2 | Int16 | Rotation Channel Data Index (-1 if none) (Radians!) |
+| 0x06 | 2 | Int16 | Scaling Channel Data Index (-1 if none) |
 
-AnmPoint, length is 0x20
-- 0x00 - : Int16, keyframe type. 0 is none, 1 has keyframe.
-- 0x02 - : Int16, keyframe amount.
-- 0x04 - : Float, initial transformation axis x.
-- 0x08 - : Float, initial transformation axis y.
-- 0x0C - : Float, initial transformation axis z.
-- 0x10 - : Float, x axis transformation speed.
-- 0x14 - : Float, y axis transformation speed.
-- 0x18 - : Float, z axis transformation speed.
-- 0x1C - : Int32, keyframe offset.
+**Animation Channel Data:** 32 (0x20) bytes
+| Offset | Size | Type | Description |
+|-|-|-|-|
+| 0x00 | 2 | Int16 | Has Keyframes (1 == True) |
+| 0x02 | 2 | Int16 | Keyframe Count |
+| 0x04 | 4 | Float | Base X |
+| 0x08 | 4 | Float | Base Y |
+| 0x0C | 4 | Float | Base Z |
+| 0x10 | 4 | Float | Speed Multiplier X |
+| 0x14 | 4 | Float | Speed Multiplier Y |
+| 0x18 | 4 | Float | Speed Multiplier Z |
+| 0x1C | 4 | Int32 | Keyframe Data offset |
 
-Keyframe, length is 0x6, they are UINT16 converted to float.
-- 0x00 - : x axis maximum transformation at the current frame.
-- 0x02 - : y axis maximum transformation at the current frame.
-- 0x04 - : z axis maximum transformation at the current frame.
+**Keyframe Data:** 6 (0x06) bytes
+| Offset | Size | Type | Description |
+|-|-|-|-|
+| 0x00 | 2 | UInt16 | X Offset |
+| 0x02 | 2 | UInt16 | Y Offset |
+| 0x04 | 2 | UInt16 | Z Offset |
 
-Positional algorithm for output: next keyframe (x,y,z,1) - current keyframe (x,y,z,1) * ([rsp+30] to (x,y,z,w)) + current keyframe (x,y,z,1) * axis transformation speed (x,y,z,1) + initial axis (x,y,z,1)
-All of the above are step-by-step operations without the laws of basic arithmetic.
+**Bone Name Table:** 4 (0x04) bytes
+| Offset | Size | Type | Description |
+|-|-|-|-|
+| 0x00 | 4 | UInt32 | start offset of string (UTF-16) |
 
-BoneName, length is 0x04
-- 0x00 - : UInt32, start offset of string.
+## Calculations:
+
+The way animations are calculated for a frame is
+
+`X = Base X + Keyframe[i] X * Speed Multiplier X
+Y = Base Y + Keyframe[i] Y * Speed Multiplier Y
+Z = Base Z + Keyframe[i] Z * Speed Multiplier Z`
+
+This is repeated for every Keyframe.
+The same math is used for all Animation Channel Data's.
+For positions this will give you relative offsets and for rotations this returns Radians.
+Succesfull reconstruction was done through a 4x4 Matrix.
+Rotation X, Y, and Z, as well as Position were made into their own 4x4 Matrices, and then multiplied in the following order:
+
+`LocalTransformMatrix = Pos @ Z Rot @ Y Rot @ X Rot`
+
+This gives a local transform matrix, which can then my multiplied with it's parents global matrix, or Identity to achieve the correct bone orientation.
+
+Example code implementation: [Blender CANM Import Script](https://github.com/Smileynator/blender-mdb-addon/blob/animation/import_canm.py#L209)
+
+## Credits:
+AUK - A lot of the ground work
+
+stafern - Making the first model viewer that had working Matrices to base further work on
+
+Smileynator - Formatting and verification
