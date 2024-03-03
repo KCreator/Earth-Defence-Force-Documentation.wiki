@@ -11,8 +11,8 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x04 | 4 | UInt | Always 512 0x00020000 (Version?) |
 | 0x08 | 4 | UInt | Animation Data table count |
 | 0x0C | 4 | UInt | Animation Data table offset |
-| 0x10 | 4 | UInt | AnmPoint table count |
-| 0x14 | 4 | UInt | AnmPoint table offset |
+| 0x10 | 4 | UInt | Animation Channel Data count |
+| 0x14 | 4 | UInt | Animation Channel Data offset |
 | 0x18 | 4 | UInt | BoneName table count |
 | 0x1C | 4 | UInt | BoneName table offset |
 
