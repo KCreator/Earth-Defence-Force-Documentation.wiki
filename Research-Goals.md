@@ -1,4 +1,4 @@
-Figure out [CANM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format) Format  {unfinished}     
+~~Figure out [CANM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format) Format  {unfinished}~~    
 Figure out [CAS](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CAS-Format) Format   {unfinished}     
 Figure out [FMB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/FMB-Format) Format   {untouched}    
 Figure out [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/HKT-Format) Format   {untouched}    
