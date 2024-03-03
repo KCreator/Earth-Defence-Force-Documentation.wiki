@@ -8,7 +8,7 @@
 * [MAC](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format)
 * [MAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAB-Format)
 * [MBD - Model File](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)
-* [RAB MRAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/RAB-format)
+* [RAB/MRAB - Model Archive File](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/RAB-format)
 * [RMPA](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/RMPA-Format)
 * [SGO](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/SGO-Format-(ENG))
 * [HKT](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Havok-Export-Format) (Havok Engine Related)
