@@ -1,4 +1,4 @@
-A type of archive containing various data.
+A type of archive containing various data like models and textures.
 
 **Header:** 40 (0x28) bytes  
 | Offset | Size | Description |
