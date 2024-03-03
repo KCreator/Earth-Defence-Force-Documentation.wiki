@@ -24,10 +24,10 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x08 | 4 | Float | Animation duration |
 | 0x0C | 4 | Float | Time between keyframes (0x08 / (0x10 - 1)) |
 | 0x10 | 4 | Int | Keyframes in animation |
-| 0x14 | 4 | UInt | DataGroup table Count |
-| 0x18 | 4 | Int | DataGroup table Offset |
+| 0x14 | 4 | UInt | Bone Data Table Count |
+| 0x18 | 4 | Int | Bone Data Table Offset |
 
-**DataGroup:** 8 (0x08) bytes
+**Bone Data Table:** 8 (0x08) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
 | 0x00 | 2 | Int16 | Bone Index |
