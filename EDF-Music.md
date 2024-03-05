@@ -15,7 +15,7 @@ Exceptions are noted.
 |BGM_E5S05_Staffroll_cn| Chinese staff roll
 |BGM_E5S05_Staffroll_en| English staff roll
 |BGM_E5S05_Staffroll_kr| Korean staff roll
-|BGM_E5S06_OpTelop | 
+|BGM_E5S06_OpTelop | Weird song that starts menacing but gets victorious. Only a minute or two long, doesn't loop, unused in 5(?)
 |BGM_E5S07_EndingTelop | The music that plays after beating God offline, [in 5](https://www.youtube.com/watch?v=2iSuvQiZ2_o)
 |BGM_E5S08_EndingTelopOnline| The short jingle that plays after beating God online
 BGM_Sinkou_Edtelop | Same as BGM_E4S08_EndingTelop; Mistakenly uses EDF2017's naming scheme
