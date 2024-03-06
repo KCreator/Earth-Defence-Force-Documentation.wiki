@@ -618,17 +618,32 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
 {
   "type": "ptr",
   "value": [
-    {"type": "string", "value": "WEAPONNAME"},                   |Same value
-    {"type": "string", "value": "app:/weapon/WEAPONNAME.sgo"},   |
-    {"type": "int", "value": 0},                                  Weapon category
-    {"type": "float", "value": 1},                                Unknown always 1?
-    {"type": "float", "value": 0.10000000149011612},              Weapon Level *25
-    {"type": "int", "value": 0},                                  Unknown always 0?
-    {"type": "ptr", "value": null},                               Unknown but changes
-    {"type": "int", "value": 0}                                   Weapon is a part of list, 0 is base game, 1 is DLC pack 1, & 2 is DLC pack 2
+    {"type": "string", "value": "WEAPONNAME"},                     P0
+    {"type": "string", "value": "app:/weapon/WEAPONNAME.sgo"},     P1
+    {"type": "int", "value": 0},                                   P2
+    {"type": "float", "value": 1},                                 P3
+    {"type": "float", "value": 0.10000000149011612},               P4   
+    {"type": "int", "value": 0},                                   P5
+    {"type": "ptr", "value": null},                                P6
+    {"type": "int", "value": 0}                                    P7
   ]
 }
 ```
+P0                                  Weapon name |Same value
+P1                                  Weapon name |
+P2                                  Weapon category
+P3                                  Drop Chance as % i.e. 1 = 100%
+P4                                  Weapon Level *25
+P5                                  IS STARTER OR NEEDED TO COLLECT
+                                    Value of 0, COLLECT
+                                    Value of 1, STARTER ITEM
+                                    Value of 3, SINGLE DLC
+P6                                  Unknown but changes
+P7                                  Weapon is a part of list,
+                                    0 is base game,
+                                    1 is DLC pack 1,
+                                    2 is DLC pack 2
+
 
 # WEAPON TEXT
 {{{WSLRF}}} [Weapon Star Level Result Formula (WSLRF)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula) can be expresses as $ Variables as a string
