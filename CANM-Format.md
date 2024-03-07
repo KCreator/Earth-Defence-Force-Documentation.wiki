@@ -65,7 +65,9 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 The way animations are calculated for a frame is
 
 `X = Base X + Keyframe[i] X * Speed Multiplier X
+
 Y = Base Y + Keyframe[i] Y * Speed Multiplier Y
+
 Z = Base Z + Keyframe[i] Z * Speed Multiplier Z`
 
 This is repeated for every Keyframe.
