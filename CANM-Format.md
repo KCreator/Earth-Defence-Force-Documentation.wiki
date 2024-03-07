@@ -64,11 +64,11 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 
 The way animations are calculated for a frame is
 
-`X = Base X + Keyframe[i] X * Speed Multiplier X`
+`X = Base X + Keyframe[i].X_offset * Speed Multiplier X`
 
-`Y = Base Y + Keyframe[i] Y * Speed Multiplier Y`
+`Y = Base Y + Keyframe[i].Y_offset * Speed Multiplier Y`
 
-`Z = Base Z + Keyframe[i] Z * Speed Multiplier Z`
+`Z = Base Z + Keyframe[i].Z_offset * Speed Multiplier Z`
 
 This is repeated for every Keyframe.
 The same math is used for all Animation Channel Data's.
