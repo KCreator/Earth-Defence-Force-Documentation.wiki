@@ -51,9 +51,9 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Keyframe Data:** 6 (0x06) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 2 | Short | X Offset |
-| 0x02 | 2 | Short | Y Offset |
-| 0x04 | 2 | Short | Z Offset |
+| 0x00 | 2 | UShort | X Offset |
+| 0x02 | 2 | UShort | Y Offset |
+| 0x04 | 2 | UShort | Z Offset |
 
 **Note:** To get the above data, the following math takes place to convert a set of keyframes into this format.
 
@@ -61,8 +61,8 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
     MAX = Maximum value of all keyframes in this curve
     DIFF = MAX - MIN
     Base = MIN
-    Speed = DIFF / UINT.Max
-    Data = ((KeyframeValue - MIN) * UINT.Max) / DIFF
+    Speed = DIFF / UShort.Max
+    Data = ((KeyframeValue - MIN) * UShort.Max) / DIFF
 
 **Bone Name Table:** 4 (0x04) bytes
 | Offset | Size | Type | Description |
