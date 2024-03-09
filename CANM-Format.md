@@ -62,7 +62,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
     DIFF = MAX - MIN
     Base = MIN
     Speed = DIFF / UShort.Max
-    Data = ((KeyframeValue - MIN) * UShort.Max) / DIFF
+    Offset = ((KeyframeValue - MIN) * UShort.Max) / DIFF
 
 **Bone Name Table:** 4 (0x04) bytes
 | Offset | Size | Type | Description |
