@@ -55,15 +55,6 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x02 | 2 | UShort | Y Offset |
 | 0x04 | 2 | UShort | Z Offset |
 
-**Note:** To convert any animation curve into data for CANM, the following math takes place.
-
-    MIN = Minimum value of all keyframes in this curve
-    MAX = Maximum value of all keyframes in this curve
-    DIFF = MAX - MIN
-    Base = MIN
-    Speed = DIFF / UShort.Max
-    Offset = ((KeyframeValue - MIN) * UShort.Max) / DIFF
-
 **Bone Name Table:** 4 (0x04) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
@@ -88,6 +79,15 @@ Rotation X, Y, and Z, as well as Position were made into their own 4x4 Matrices,
 This gives a local transform matrix, which can then my multiplied with it's parents global matrix, or Identity to achieve the correct bone orientation.
 
 Example code implementation: [Blender CANM Import Script](https://github.com/Smileynator/blender-mdb-addon/blob/animation/import_canm.py#L209)
+
+To convert any animation curve back into data for CANM, the following math takes place:
+
+    MIN = Minimum value of all keyframes in this curve
+    MAX = Maximum value of all keyframes in this curve
+    DIFF = MAX - MIN
+    Base = MIN
+    Speed = DIFF / UShort.Max
+    Offset = ((KeyframeValue[i] - MIN) * UShort.Max) / DIFF
 
 ## Credits:
 AUK - A lot of the ground work
