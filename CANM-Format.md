@@ -30,7 +30,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Bone Data Table:** 8 (0x08) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 2 | Short | Bone Index |
+| 0x00 | 2 | Short | Bone Name Index |
 | 0x02 | 2 | Short | Position Animation Channel Data Index (-1 if none) |
 | 0x04 | 2 | Short | Rotation Animation Channel Data Index (-1 if none) (Radians!) |
 | 0x06 | 2 | Short | Scaling Animation Channel Data Index (-1 if none) |
