@@ -55,7 +55,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x02 | 2 | UShort | Y Offset |
 | 0x04 | 2 | UShort | Z Offset |
 
-**Note:** To get the above data, the following math takes place to convert a set of keyframes into this format.
+**Note:** To convert any animation curve into data for CANM, the following math takes place.
 
     MIN = Minimum value of all keyframes in this curve
     MAX = Maximum value of all keyframes in this curve
