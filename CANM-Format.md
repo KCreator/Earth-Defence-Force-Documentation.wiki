@@ -30,23 +30,23 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Bone Data Table:** 8 (0x08) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 2 | Int16 | Bone Index |
-| 0x02 | 2 | Int16 | Position Animation Channel Data Index (-1 if none) |
-| 0x04 | 2 | Int16 | Rotation Animation Channel Data Index (-1 if none) (Radians!) |
-| 0x06 | 2 | Int16 | Scaling Animation Channel Data Index (-1 if none) |
+| 0x00 | 2 | Short | Bone Index |
+| 0x02 | 2 | Short | Position Animation Channel Data Index (-1 if none) |
+| 0x04 | 2 | Short | Rotation Animation Channel Data Index (-1 if none) (Radians!) |
+| 0x06 | 2 | Short | Scaling Animation Channel Data Index (-1 if none) |
 
 **Animation Channel Data:** 32 (0x20) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 2 | Int16 | Has Keyframes (1 == True) |
-| 0x02 | 2 | Int16 | Keyframe Count |
+| 0x00 | 2 | Short | Has Keyframes (1 == True) |
+| 0x02 | 2 | Short | Keyframe Count |
 | 0x04 | 4 | Float | Base X |
 | 0x08 | 4 | Float | Base Y |
 | 0x0C | 4 | Float | Base Z |
 | 0x10 | 4 | Float | Speed Multiplier X |
 | 0x14 | 4 | Float | Speed Multiplier Y |
 | 0x18 | 4 | Float | Speed Multiplier Z |
-| 0x1C | 4 | Int32 | Keyframe Data offset |
+| 0x1C | 4 | Int | Keyframe Data offset (0 if 0x00 is false)|
 
 **Keyframe Data:** 6 (0x06) bytes
 | Offset | Size | Type | Description |
