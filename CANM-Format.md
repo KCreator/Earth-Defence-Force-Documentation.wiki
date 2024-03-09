@@ -51,9 +51,9 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Keyframe Data:** 6 (0x06) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 2 | UInt16 | X Offset |
-| 0x02 | 2 | UInt16 | Y Offset |
-| 0x04 | 2 | UInt16 | Z Offset |
+| 0x00 | 2 | Short | X Offset |
+| 0x02 | 2 | Short | Y Offset |
+| 0x04 | 2 | Short | Z Offset |
 
 **Note:** To get the above data, the following math takes place to convert a set of keyframes into this format.
 
@@ -67,7 +67,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 **Bone Name Table:** 4 (0x04) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
-| 0x00 | 4 | UInt32 | start offset of string (UTF-16) |
+| 0x00 | 4 | UInt | start offset of string (UTF-16) |
 
 ## Calculations:
 
