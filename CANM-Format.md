@@ -31,9 +31,9 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | Offset | Size | Type | Description |
 |-|-|-|-|
 | 0x00 | 2 | Int16 | Bone Index |
-| 0x02 | 2 | Int16 | Position Channel Data Index (-1 if none) |
-| 0x04 | 2 | Int16 | Rotation Channel Data Index (-1 if none) (Radians!) |
-| 0x06 | 2 | Int16 | Scaling Channel Data Index (-1 if none) |
+| 0x02 | 2 | Int16 | Position Animation Channel Data Index (-1 if none) |
+| 0x04 | 2 | Int16 | Rotation Animation Channel Data Index (-1 if none) (Radians!) |
+| 0x06 | 2 | Int16 | Scaling Animation Channel Data Index (-1 if none) |
 
 **Animation Channel Data:** 32 (0x20) bytes
 | Offset | Size | Type | Description |
