@@ -55,6 +55,15 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x02 | 2 | UInt16 | Y Offset |
 | 0x04 | 2 | UInt16 | Z Offset |
 
+**Note:** To get the above data, the following math takes place to convert a set of keyframes into this format.
+
+    MIN = Minimum value of all keyframes in this curve
+    MAX = Maximum value of all keyframes in this curve
+    DIFF = MAX - MIN
+    Base = MIN
+    Speed = DIFF / UINT.Max
+    Data = ((KeyframeValue - MIN) * UINT.Max) / DIFF
+
 **Bone Name Table:** 4 (0x04) bytes
 | Offset | Size | Type | Description |
 |-|-|-|-|
@@ -64,11 +73,9 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 
 The way animations are calculated for a frame is
 
-`X = Base X + Keyframe[i].X_offset * Speed Multiplier X`
-
-`Y = Base Y + Keyframe[i].Y_offset * Speed Multiplier Y`
-
-`Z = Base Z + Keyframe[i].Z_offset * Speed Multiplier Z`
+    X = Base X + Keyframe[i].X_offset * Speed Multiplier X
+    Y = Base Y + Keyframe[i].Y_offset * Speed Multiplier Y
+    Z = Base Z + Keyframe[i].Z_offset * Speed Multiplier Z
 
 This is repeated for every Keyframe.
 The same math is used for all Animation Channel Data's.
