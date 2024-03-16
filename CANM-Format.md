@@ -61,6 +61,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x00 | 4 | UInt | start offset of string (UTF-16) |
 
 **Strings**
+
 Note that at the end of the file, all the strings are appended. With the exception of "Scene_Root", all these strings are sorted in alphabetical order. Bones and Animation names, all on a pile.
 
 ## Calculations:
