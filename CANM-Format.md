@@ -62,7 +62,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 
 **Strings**
 
-Note that at the end of the file, all the strings are appended. With the exception of "Scene_Root", all these strings are sorted in alphabetical order. Bones and Animation names, all on a pile.
+Note that at the end of the file, all the strings are appended. With the exception of "Scene_Root" as the first entry, all these strings are sorted in alphabetical order. Bones and Animation names, all on a pile.
 
 ## Calculations:
 
