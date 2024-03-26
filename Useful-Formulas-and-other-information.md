@@ -37,12 +37,16 @@ Part from *SomeWeapon.SGO :
           "value": 8,
           "options": [
             "AmmoCount = 0",
+            "FireCount = 4",
             "AmmoDamage = 8",
-            "AmmoSpeed = 16",
             "FireAccuracy = 13",
+            "AmmoSpeed = 16",
             "ReloadTime = 21",
             "FireInterval = 25",
-            "AmmoExplosion = 32"
+            "AmmoExplosion = 32",
+            "LockonRange = 36",
+            "LockonTime = 41",
+            "EnergyChargeRequire = 45"
           ]
         },
         {
@@ -67,6 +71,7 @@ Part from *SomeWeapon.SGO :
         }
       ]
 ```
+If the setting type int is an odd number, such as for EnergyChargeRequired, then multiply p1 with (-1) because the value gets lower as star rating increases
 ```
 result = BASE_VALUE * (p1 * (TARGET_LEVEL / 5)^p2 - p1 + 1)
 ```
