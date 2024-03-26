@@ -513,6 +513,13 @@ Size: 1
 |---|---|---|
 |int|Controls bullet type| 0: Normal, 1: Bouncy projectile|
 
+## SolidPelletBullet01
+Size: 1
+
+|Type|Description|Behaviour|
+|---|---|---|
+|int|Regulates ammo penetration distance| Number of frames (-1) that the bullet penetrates the target if AmmoIsPenetration is set to 1. A value of `2`, for instance, results in the bullets penetrating for the first 3 frames of its lifespan, with a penetration distance of (1+`2`)*AmmoSpeed|
+
 ## SupportUnitBullet01
 Size: 2
 |Type|Name|Description|
