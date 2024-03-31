@@ -630,9 +630,9 @@ while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear 
 }
 ```
 
-P0                |                 Weapon name |Same value
+P0                |                 Weapon name | In game menu display
 
-P1                |                 Weapon name |
+P1                |                 Weapon name | AS .SGO file to be used
 
 P2                |                 Weapon category
 
