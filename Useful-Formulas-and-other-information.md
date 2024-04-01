@@ -43,6 +43,7 @@ Part from *SomeWeapon.SGO :
             "AmmoSpeed = 16",
             "ReloadTime = 21",
             "FireInterval = 25",
+            "FireBurstInterval = 29",
             "AmmoExplosion = 32",
             "LockonRange = 36",
             "LockonTime = 41",
