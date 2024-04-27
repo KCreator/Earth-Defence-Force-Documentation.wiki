@@ -48,25 +48,27 @@ Displays player damage numbers like in EDF6. Can display in fixed position or in
 [Luke S.'s EDF2P PS2 and English Texture Pack](https://www.mediafire.com/file/v41ahrvvkbh6vzx/ULJS00374_EN.zip/file)   
 ([Spanish Version](https://www.mediafire.com/file/gxekhb85m5v3y52/ULJS00374_ES.zip/file))   
 "Hi, I made a texture pack for EDF 2 Portable (PSP) to use PS2 textures and some AI upscale, it's not perfect, but does the job, also translated the critical menus to english and spanish, unfortunately this is the only release I'll make as I can't devote more time to it."
+
 ### Discord links to other mods
-[Melodica's DLC Music Changes for EDF5](https://cdn.discordapp.com/attachments/599213952865665044/858615240819212318/edf5_dlc_missions_music_edits.zip)   
+(These now link to the message itself because Discord disallows external file downloads now)
+[Melodica's DLC Music Changes for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/912493267080331335)   
 "Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." "Won't change the missions in multiplayer, that'll still use the unedited missions so that it doesn't hang up on the loading screen forever (unless the x at the start of the xDLC1_MISSIONLIST.ONLINE.LIST and xDLC2_MISSIONLIST.ONLINE.LIST files in the Mission folder are removed, but in that case every player in the lobby will need the mod for it to work)."
 
-[Kemui52's Heal as All Classes for 4.1](https://cdn.discordapp.com/attachments/599213952865665044/872220309263089684/41HealAllClasses.zip)   
+[Kemui52's Heal as All Classes for 4.1](https://discord.com/channels/207292314064781312/599213952865665044/872220309443461130)   
 Allows all classes to heal AI squadmates in 4.1. Updated to be compatible with the mod loader.
 
-[Kemui52's Comic Sans Font in 4.1](https://cdn.discordapp.com/attachments/599213952865665044/872220318784159755/41ComicSansMod.zip)   
+[Kemui52's Comic Sans Font in 4.1](https://discord.com/channels/207292314064781312/599213952865665044/872220319044210708)   
 Replaces the primary font of 4.1 to be Comic Sans bold. Uses the mod loader, place the Mods and ComicSansFont folders alongside the EXE. Does not render Japanese or full-width alphanumeric glyphs.
 
-[Kemui52's Playable Monsters Mini-Pack for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/830181630253596743) (Discord message link because lol, no readme)  
+[Kemui52's Playable Monsters Mini-Pack for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/830181630253596743)   
 A redo of Kittopia's playable monsters mod so that it only uses the default four class slots and is compatible with the mod loader.
 
 ### Cheap model edits by Kemui52
-[5's Ranger NPC Leader over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/827987803665072168/5RangerLeader_over_5Ranger_Model.zip)   
-[5's Ranger NPC over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826522220070830090/5RangerNPC_over_5Ranger_Model.zip)   
-[5's Sarge over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/826361911507025950/5Sarge_over_5Ranger_Model.zip)   
-[5's Air Raider over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/816778688107511861/Ranger2Raider_Model.zip)   
-[4.1's Ranger over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/818592144691691520/41Ranger_over_5Ranger_Model.zip)   
-[4.1's Ranger NPC Leader over 5's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/883201127787663410/41RangerLeader_over_5Ranger_Model.zip)   
+[5's Ranger NPC Leader over 5's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/827987804021063760)   
+[5's Ranger NPC over 5's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/826522220351324251)   
+[5's Sarge over 5's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/826361911678337044)   
+[5's Air Raider over 5's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/816778688255229982)   
+[4.1's Ranger over 5's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/818592145375887380)   
+[4.1's Ranger NPC Leader over 5's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/883201128748187698)   
 
-[4.1's Ranger NPC Leader over 4.1's Ranger](https://cdn.discordapp.com/attachments/599213952865665044/883193720198033448/41RangerLeader_over_41Ranger_Model.zip)   
+[4.1's Ranger NPC Leader over 4.1's Ranger](https://discord.com/channels/207292314064781312/599213952865665044/883193720214802473)   
