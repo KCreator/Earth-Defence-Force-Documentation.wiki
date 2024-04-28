@@ -51,7 +51,7 @@ Displays player damage numbers like in EDF6. Can display in fixed position or in
 
 ### Discord links to other mods
 (These now link to the message itself because Discord disallows external file downloads now)
-[Melodica's DLC Music Changes for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/912493267080331335)   
+[Melodica's DLC Music Changes for EDF5](https://discord.com/channels/207292314064781312/599213952865665044/858615241017655296)   
 "Made a small mod that swaps out the music in the DLC missions to use the unused EDF 4.1 and 2017 music that's in the game files. Also changes the menu music on the DLC mission menus to tracks from 4.1. Requires Blue's modloader." "Won't change the missions in multiplayer, that'll still use the unedited missions so that it doesn't hang up on the loading screen forever (unless the x at the start of the xDLC1_MISSIONLIST.ONLINE.LIST and xDLC2_MISSIONLIST.ONLINE.LIST files in the Mission folder are removed, but in that case every player in the lobby will need the mod for it to work)."
 
 [Kemui52's Heal as All Classes for 4.1](https://discord.com/channels/207292314064781312/599213952865665044/872220309443461130)   
