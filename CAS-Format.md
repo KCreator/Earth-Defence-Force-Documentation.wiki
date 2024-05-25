@@ -46,7 +46,7 @@ MCAnm, length is 0x24
 - 0x1C - : Int32, determines the type of the next value.
 - 0x20 - : 0x1C = 0, it is Float. 0x1C = 2, it is Int32, Like a TControl index. 0x1C = 1, it is Int32?
 
-AnmData1, length is 0x20
+AnmData1, length is 0x20. the default activation animation.
 - 0x00 - : Int32
 - 0x04 - : Float, it seems to be action time.
 - 0x08 - : Int32, start offset of CasDataGroup.
@@ -56,7 +56,15 @@ AnmData1, length is 0x20
 - 0x18 - : Int32
 - 0x1C - : Int32
 
-AnmData2, like AnmData1
+AnmData2, length is 0x203. the animation activated by which action is activated.
+- 0x00 - : Int32, MCAnm index in AnmGroup.
+- 0x04 - : Float, it seems to be action time.
+- 0x08 - : Int32, start offset of CasDataGroup.
+- 0x0C - : Int32, determines the type of the next value.
+- 0x10 - : 0xC = 0, it is Float. 0xC = 2, it is Int32, Like a TControl index. 0xC = 1, it is Int32?
+- 0x14 - : Int32
+- 0x18 - : Int32
+- 0x1C - : Int32
 
 CasDataGroup, length is 0x08
 - 0x00 - : Int32, CasDataCommon amount.
