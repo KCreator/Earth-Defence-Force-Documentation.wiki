@@ -655,6 +655,17 @@ Each parameter is a small structure added to the customparameter structure, with
 |102|float|Dash acceleration modifier.|
 |103|int|Speed Reduction During Dash (being hit) (a value of 1 seems to give you the 'best' protection, being 0% in the GUI)|
 |104|float|Obstacle Destruction during dash setting.|
+|200|float|Has 3 float values for its multipliers (Sideward, Forward, Backwards) Boost|
+|201|float|Dash Cost, IF value is 0 has no cost, 1 is about 2% of the tank's energy|
+|202|float|Affects directional control during gliding or flying, lower values reduce directional control|
+|203|float|Flight speed control, 0 results in little movement|
+|204|float|How high you can go, 0 not that high|
+|205|float|Flight energy cost, 0 has no cost|
+|206|float|Weapon Charge Speed|
+|207|?|?|
+|208|float|Passive Energy regeneration rate, 0 has no recharge|
+|209|float|Emergency Energy regeneration rate|
+|210|float|Unknow but is set at 4 on only the Big Bang Cores|
 |300|int|Consecutive Dashes|
 |301|int|Dash interval, |
 |302|int|Consecutive Boosts|
