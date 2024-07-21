@@ -7,35 +7,35 @@ Each offset starts at the beginning of the table.<br>
 |-|-|-|
 | 0x00 | 4 | "DXM" header |
 | 0x04 | 4 | 01 01 00 00 |
-| 0x08 | 4 | Group A (Material) Count |
-| 0x0C | 4 | Group A (Material) Offset |
-| 0x10 | 4 | Group B (Bone) Count |
-| 0x14 | 4 | Group B (Bone) Offset |
-| 0x18 | 4 | Group C (Object) Count |
-| 0x1C | 4 | Group C (Object) Offset |
+| 0x08 | 4 | Material Count |
+| 0x0C | 4 | Material Offset |
+| 0x10 | 4 | Bone Count |
+| 0x14 | 4 | Bone Offset |
+| 0x18 | 4 | Object Count |
+| 0x1C | 4 | Object Offset |
 
-## Group A (Material) table : 0x1C bytes
+## Material table : 0x1C bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to string |
-| 0x04 | 4 | Offset to string |
-| 0x08 | 4 | Offset to string |
-| 0x0C | 4 | Data A Count |
-| 0x10 | 4 | Data A Offset |
+| 0x00 | 4 | Offset to Material Name |
+| 0x04 | 4 | Offset to Shader Name |
+| 0x08 | 4 | Offset to Render Name |
+| 0x0C | 4 | Material Parameters Count |
+| 0x10 | 4 | Material Parameters Offset |
 | 0x14 | 4 | Unknown |
 | 0x18 | 4 | Unknown |
 
-### Data A : 0x10 bytes
+### Material Parameters : 0x10 bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to string |
+| 0x00 | 4 | Offset to Material Parameter Name |
 | 0x04 | 4 | Data Type?<br>0:RGBA(float32 * 4)<br>1:value(float32 * 1)<br>2:Offset to string(int32 * 1) |
 | 0x08 | 4 | Unknown |
 | 0x0C | 4 | Offset to Data.<br>Data size depends on the value of 0x04.|
 
-## Group B (Bone) table : 0x5C bytes
-The data of size 0x5C is repeated as many times as the number of bones, regardless of the number of Group B in the header.<br>
-Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/0x5c.<br>
+## Bone table : 0x5C bytes
+The data of size 0x5C is repeated as many times as the number of bones, regardless of **Bone Count** in the header.<br>
+Therefore, the number of bones is calculated by (Object Offset - Bone Offset)/0x5c.<br>
 
 | Offset | Size | Description (Contains a lot of speculation.) |
 |-|-|-|
@@ -61,17 +61,17 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | 0x40 | 4 | float y |
 | 0x44 | 4 | float z |
 | 0x48 | 4 | unknown |
-| 0x4C | 4 | Offset to string (Bone name) |
+| 0x4C | 4 | Offset to Bone name |
 | 0x50 | 4 | Number of Bone children |
 | 0x54 | 4 | Offset to Next Bone Data (which is a multiple of 0x5C) |
 | 0x58 | 4 | Bone ID used in BLENDINDICE |
 
-## Group C (Object) table : 0x28 bytes
+## Object table : 0x28 bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset to string |
-| 0x04 | 4 | Data C Count |
-| 0x08 | 4 | Data C Offset |
+| 0x04 | 4 | Mesh Count |
+| 0x08 | 4 | Mesh Offset |
 | 0x0C | 4 | Unknown |
 | 0x10 | 4 | Unknown |
 | 0x14 | 4 | Unknown |
@@ -80,22 +80,22 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | 0x20 | 4 | Unknown |
 | 0x24 | 4 | Unknown |
 
-### Data C : 0x2C bytes
+### Mesh : 0x2C bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to string |
+| 0x00 | 4 | Offset to Mesh Name |
 | 0x04 | 4 | Unknown |
-| 0x08 | 4 | SubDataC1(Vertex layout info) Count |
-| 0x0C | 4 | SubDataC1(Vertex layout info) Offset |
-| 0x10 | 4 | SubDataC2(Vertex data) Count |
-| 0x14 | 4 | SubDataC2(Vertex data) Offset |
-| 0x18 | 4 | SubDataC2(Vertex data) Size |
+| 0x08 | 4 | Vertex layout info Count |
+| 0x0C | 4 | Vertex layout info Offset |
+| 0x10 | 4 | Vertex data Count |
+| 0x14 | 4 | Vertex data Offset |
+| 0x18 | 4 | Vertex data Size |
 | 0x1C | 4 | Unknown |
-| 0x20 | 4 | SubDataC3(Indice data) Count |
-| 0x24 | 4 | SubDataC3(Indice data) Offset |
+| 0x20 | 4 | Indice data Count |
+| 0x24 | 4 | Indice data Offset |
 | 0x28 | 4 | Unknown |
 
-#### SubData C1 (Vertex layout info) : 0x0C bytes
+#### Vertex layout info : 0x0C bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset in vertex data |
@@ -128,15 +128,15 @@ Therefore, the number of bones is calculated by (GroupC Offset - GroupB Offset)/
 | 13 | BLENDWEIGHT(*2) |
 
 (*1)Indicates Bone ID that affects vertex.(Up to 4 bones?)<br>
-Note that Bone ID is not the one assigned in the order of appearance, but the 0x58 in GroupB<br>
+Note that Bone ID is not the one assigned in the order of appearance, but the 0x58 in Bone table<br>
 (*2)Assignment of weights that each bone affects.(The sum of the weights is 1.0)<br>
 
-#### SubData C2 (Vertex data) : Variable length
+#### Vertex data : Variable length
 | Offset | Size | Description |
 |-|-|-|
 | Variable | Variable | Vertex data |
 
-#### SubData C3 (Indice data) : 0x02 bytes
+#### Indice data : 0x02 bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 2 | Vertex index, it is an unsigned value |
