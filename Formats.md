@@ -18,3 +18,4 @@
 * [FMB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/FMB-Format)
 * [MAD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAD-Format)
 * [NVMD](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/NVMD-Format)
+* [EFARC](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EFARC-Format) EDF 6 file type
