@@ -39,14 +39,14 @@ Therefore, the number of bones is calculated by (Object Offset - Bone Offset)/0x
 
 | Offset | Size | Description (Contains a lot of speculation.) |
 |-|-|-|
-|-|-| **Transformation Matrix 1 (World transformation matrix?)** |
+|-|-| **Transformation Matrix 1** <br> Bone coordinates (position, rotation).<br> The coordinates are not relative to the parent bone, but relative to the zero point. |
 | 0x00 | 4 | position x |
 | 0x04 | 4 | position y |
 | 0x08 | 4 | position z |
 | 0x0C | 4 | Rotation angle relative to x-axis |
 | 0x10 | 4 | Rotation angle relative to y-axis |
 | 0x14 | 4 | Rotation angle relative to z-axis |
-|-|-| **Transformation Matrix 2 (Bone Offset Matrix?)** <br>In MDB, it was a matrix that returns the bone to the zero point, <br>but in DXM, it is a matrix that returns the bone to the parent bone. <br>However, the signs are reversed.|
+|-|-| **Transformation Matrix 2** <br>In MDB, it was a matrix that returns the bone to the zero point, <br>but in DXM, it is a matrix that returns the bone to the parent bone.|
 | 0x18 | 4 | position x |
 | 0x1C | 4 | position y |
 | 0x20 | 4 | position z |
