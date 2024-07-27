@@ -83,7 +83,7 @@ Therefore, the number of bones is calculated by (Object Offset - Bone Offset)/0x
 ### Mesh : 0x2C bytes
 | Offset | Size | Description |
 |-|-|-|
-| 0x00 | 4 | Offset to Mesh Name |
+| 0x00 | 4 | Offset to Material Name<br>(I assume this specifies which Material to use.) |
 | 0x04 | 4 | Unknown |
 | 0x08 | 4 | Vertex layout info Count |
 | 0x0C | 4 | Vertex layout info Offset |
