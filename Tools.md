@@ -2,7 +2,7 @@
 * [CriPakTools](https://github.com/wmltogether/CriPakTools): CPK extractor with a GUI.
 * [YACPKTool](https://github.com/Brolijah/YACpkTool): 'Yet Another CPK Tool', Non-GUI but reliable and may have success in repacking CPK files.
 ### Mod Loader
-* [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1 & EDF5 that supports a variety of functions. {OG maker BlueAmulet has left for greener pastures, thank you for laying the ground work}  
+* [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1, EDF5, & EDF6 that supports a variety of functions.
 ### Weapon/Object Tools
 * [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1 & 5
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/): A W.I.P. UI-based weapon editor for EDF5. An updated and further maintained continuation of this tool can be found [here](https://github.com/sharinganthief/edf-weapon-builder).
