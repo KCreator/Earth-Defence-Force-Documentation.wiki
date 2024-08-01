@@ -98,6 +98,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x10 | 4 | Always zero (Unused) |
 | 0x14 | 4 | Always zero (Unused) |
 | 0x18 | 4 | Unknown (Always 0.0 or -1.0 on only Regular Hornet) |
+| 0x1C | 4 | !!! EDF6 only, Unknown |
 
 
 **Object table:** 16 (0x10) bytes
