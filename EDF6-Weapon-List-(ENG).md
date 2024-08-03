@@ -1,7 +1,8 @@
 # Contents:
 PAGE UNSORTED BUT ALL FILES FOUND WITHIN THE WEAPON CONFIG TABLES ARE AT THE BOTTOM OF THIS PAGE - FevGrave
-Feel free to contribute to the sort
 
+Feel free to contribute to the sort
+WEB LINKS are broken
 
 ### Player Classes
 [Ranger](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF6-Weapon-List-(ENG)#ranger)  
@@ -30,9 +31,9 @@ Feel free to contribute to the sort
 ### Assault Rifles
 |Weapon Name|SGO Path|Link to JSON
 |---|---|---|
-| Broken PA-11 | AssultRifle01.sgo | [AssultRifle01.json](https://github.com/zeddidragon/sgott/tree/master/data/6/Weapon/ASSULTRIFLE01.json) |
-| Minion Buster | aWeapon001.sgo | [aWeapon001.json](https://github.com/zeddidragon/sgott/tree/master/data/6/Weapon/aweapon001.json) |          
-| Slugger NN1 | aWeapon002.sgo | [aWeapon002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/aWeapon002.json) |          
+| Broken PA-11 | ASSULTRIFLE01.sgo | [ASSULTRIFLE01.json](https://github.com/zeddidragon/sgott/tree/master/data/6/Weapon/ASSULTRIFLE01.json) |
+| Minion Buster | aweapon001.sgo | [aweapon001.json](https://github.com/zeddidragon/sgott/tree/master/data/6/Weapon/aweapon001.json) |          
+| Slugger NN1 | aweapon002.sgo | [aweapon002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/Weapon/aweapon002.json) |          
 | PA-11 LS | aWeapon003.sgo | [aWeapon003.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/aWeapon003.json) |          
 | G&M-21S | aWeapon004.sgo | [aWeapon004.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/aWeapon004.json) |          
 | M1 Raven | aWeapon005.sgo | [aWeapon005.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/aWeapon005.json) |          
