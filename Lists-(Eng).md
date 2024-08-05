@@ -15,4 +15,5 @@ This is a portal page for various lists.
 [5's Advanced Menu Settings](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF5-Advanced-menu-Setup-(ENG))      
 [5's Advanced Vehicles Controls Guide](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/5's-Advanced-Vehicles-Controls-Guide-(ENG))      
 [6 SGO Objects](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF6-Official-Missions-used-Object-name-SGO-table)   
-[6 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF6-Weapon-List-(ENG))   
+[6 Weapon List](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF6-Weapon-List-(ENG))         
+[6's Advanced Menu Settings](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF6-Advanced-menu-Setup-(ENG))    
