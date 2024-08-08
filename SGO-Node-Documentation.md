@@ -46,11 +46,7 @@ Size: 3
 |float|Z|Z offset|
 
 ### Star Rating Parameters
-Size: 
-
-|Type|Description|Behaviour|
-|---|---|---|
-|Varies|Value at level 5|Used as a baseline for the level equation|
+[Click Here for Star Formula](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula)
 
 ### Sub Projectile
 Note: This one is valid for EDF 5 Bombing runs
