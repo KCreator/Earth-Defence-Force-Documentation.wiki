@@ -1,6 +1,6 @@
 # Contents:
-Feel free to contribute to the sort for the DLC when they release
-WEB LINKS are broken
+Feel free to contribute to the sort for the DLC when they release!
+WEB LINKS are broken for the DLC, and Air Raider is incomplete
 
 ### Player Classes
 [Ranger](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/EDF6-Weapon-List-(ENG)#ranger)  
