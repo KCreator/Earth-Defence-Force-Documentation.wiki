@@ -615,20 +615,23 @@ The images for the loading screen tips information is stored in 2 different loca
 while the ```LOADINGIMAGESETTING.SGO``` controls how many loading images appear on the tips_max_number integer (Default is 24), also images can have alt forms if layed out as  ```LOADINGIMAGEXX.(language).DDS```
 
 # WEAPON TABLE
+Weapon Block
 ```
 {
-  "type": "ptr",
   "value": [
-    {"type": "string", "value": "WEAPONNAME"},                     P0
-    {"type": "string", "value": "app:/weapon/WEAPONNAME.sgo"},     P1
-    {"type": "int", "value": 0},                                   P2
-    {"type": "float", "value": 1},                                 P3
-    {"type": "float", "value": 0.10000000149011612},               P4   
-    {"type": "int", "value": 0},                                   P5
-    {"type": "ptr", "value": null},                                P6
-    {"type": "int", "value": 0}                                    P7
-  ]
-}
+    {"value": "Weaponname", "type": "str"},
+    {"value": "app:/weapon/Weaponname.sgo", "type": "str"},
+    {"value": 5, "type": "double"},
+    {"value": 1, "type": "double"},
+    {"value": 0.10000000149011612, "type": "double"},
+    {"value": 0, "type": "double"},
+    {
+    },
+    {"value": 1, "type": "double"},
+    {"value": 0, "type": "double"}
+  ],
+  "type": "ptr"
+},
 ```
 
 P0                |                 Weapon name | In game menu display
@@ -640,20 +643,85 @@ P2                |                 Weapon category
 P3                |                 Drop Weighting as % i.e. 1 = 100%,
 lower values decrease rarity
 
-P4                |                 Weapon Level *25
+P4                |                 Weapon Level *25?
 
-P5                |                 IS STARTER OR NEEDED TO COLLECT
+P5                |                 IS STARTER OR NEEDED TO COLLECT?
 
             Value of 0, COLLECT
             Value of 1, STARTER ITEM
             Value of 3, SINGLE DLC
-P6                |                 Unknown but changes
+P6                |                 Unknown but changes? Could be the WSRLF max levels?
 
-P7                |                 Weapon is a part of list,
+P7                |                 Weapon is a part of list,?
 
             0 is base game,
             1 is DLC pack 1,
             2 is DLC pack 2
+
+ALSO P2
+```
+Int Value: 0, String Value: "Weapon_AssaultRifle"
+Int Value: 1, String Value: "Weapon_Shotgun"
+Int Value: 2, String Value: "Weapon_SniperRifle"
+Int Value: 3, String Value: "Weapon_RocketLauncher"
+Int Value: 4, String Value: "Weapon_MissleLauncher"
+Int Value: 5, String Value: "Weapon_Grenade"
+Int Value: 6, String Value: "Weapon_Special"
+Int Value: 7, String Value: "Weapon_Support1"
+Int Value: 8, String Value: "Weapon_Ranger_Vehicle1"
+Int Value: 9, String Value: "Weapon_Ranger_Vehicle2"
+Int Value: 10, String Value: "Weapon_Ranger_Vehicle3"
+Int Value: 20, String Value: "Weapon_SupportGrenade"
+Int Value: 21, String Value: "Weapon_SupportPlaceBomb"
+Int Value: 22, String Value: "Weapon_SupportPlaceGun"
+Int Value: 23, String Value: "Weapon_SupportGrenade2"
+Int Value: 100, String Value: "Weapon_Pale_Short"
+Int Value: 101, String Value: "Weapon_Pale_MiddleLaser"
+Int Value: 102, String Value: "Weapon_Pale_MiddleThunder"
+Int Value: 103, String Value: "Weapon_Pale_MiddleBeam"
+Int Value: 104, String Value: "Weapon_Pale_Long"
+Int Value: 105, String Value: "Weapon_Pale_Explosive"
+Int Value: 106, String Value: "Weapon_Pale_Homing"
+Int Value: 110, String Value: "Weapon_Pale_SupportGrenade"
+Int Value: 111, String Value: "Weapon_Pale_SupportShort"
+Int Value: 112, String Value: "Weapon_Pale_SupportTrap"
+Int Value: 113, String Value: "Weapon_Pale_SupportShield"
+Int Value: 114, String Value: "Weapon_Pale_SupportSpecial"
+Int Value: 115, String Value: "Weapon_Pale_SupportHorming"
+Int Value: 116, String Value: "Weapon_Pale_SupportCannon"
+Int Value: 120, String Value: "Weapon_Pale_EnergyCore"
+Int Value: 200, String Value: "Weapon_Heavy_ShortHammer"
+Int Value: 201, String Value: "Weapon_Heavy_ShortPile"
+Int Value: 202, String Value: "Weapon_Heavy_Sheild"
+Int Value: 203, String Value: "Weapon_Heavy_Middle"
+Int Value: 204, String Value: "Weapon_Heavy_Cannon"
+Int Value: 205, String Value: "Weapon_Heavy_Homing"
+Int Value: 206, String Value: "Weapon_Heavy_Support_Booster"
+Int Value: 207, String Value: "Weapon_Heavy_Support_Shield"
+Int Value: 208, String Value: "Weapon_Heavy_Support_Aiming"
+Int Value: 209, String Value: "Weapon_Heavy_Support_Actuater"
+Int Value: 302, String Value: "Weapon_Engineer_Support"
+Int Value: 303, String Value: "Weapon_Engineer_Bomb"
+Int Value: 304, String Value: "Weapon_Engineer_Cannon"
+Int Value: 305, String Value: "Weapon_Engineer_Special"
+Int Value: 306, String Value: "Weapon_Engineer_Vehicle1"
+Int Value: 307, String Value: "Weapon_Engineer_Vehicle2"
+Int Value: 308, String Value: "Weapon_Engineer_Vehicle3"
+Int Value: 309, String Value: "Weapon_Engineer_Vehicle4"
+Int Value: 310, String Value: "Weapon_Engineer_Call_Cannon"
+Int Value: 311, String Value: "Weapon_Engineer_Call_Gunship"
+Int Value: 312, String Value: "Weapon_Engineer_Call_Attacker"
+Int Value: 313, String Value: "Weapon_Engineer_Call_Missile"
+Int Value: 314, String Value: "Weapon_Engineer_Call_Satellite"
+Int Value: 320, String Value: "Weapon_Engineer_Vehicle5"
+Int Value: 330, String Value: "Weapon_Engineer_SupportDrone"
+Int Value: 331, String Value: "Weapon_Engineer_SupportBomb"
+Int Value: 332, String Value: "Weapon_Engineer_TraceDrone"
+Int Value: 333, String Value: "Weapon_Engineer_ShootingDrone"
+Int Value: 334, String Value: "Weapon_Engineer_CounterDrone"
+```
+
+
 
 # WEAPON TEXT
 {{{WSLRF}}} [Weapon Star Level Result Formula (WSLRF)](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Useful-Formulas-and-other-information#star-level-result-formula) can be expresses as $ Variables as a string
