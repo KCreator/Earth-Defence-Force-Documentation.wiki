@@ -29,7 +29,7 @@ Each offset starts at the beginning of the table.<br>
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Offset to Material Parameter Name |
-| 0x04 | 4 | Data Type?<br>0:RGBA(float32 * 4)<br>1:value(float32 * 1)<br>2:Offset to string(int32 * 1) |
+| 0x04 | 4 | Data Type?<br>0:value(float32 * 1)<br>1:RGBA(float32 * 4)<br>2:Offset to string(int32 * 1) |
 | 0x08 | 4 | Unknown |
 | 0x0C | 4 | Offset to Data.<br>Data size depends on the value of 0x04.|
 
