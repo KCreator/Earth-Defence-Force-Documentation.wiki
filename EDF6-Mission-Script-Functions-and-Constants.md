@@ -1,5 +1,6 @@
 # All functions
 
+```
 void f()
 
 void f(const ::Object& in)
@@ -1054,8 +1055,10 @@ void function(int , int )
 
 ::bbb& opAssign(const ::bbb& in)
 
-# All Constants
+```
 
+# All Constants
+```
 ### TeamID
 TEAM_ID_PLAYER
 TEAM_ID_ENEMY
@@ -1291,3 +1294,5 @@ SPK_AUTO_RADIO
 SPK_FAR_AUTO_RADIO
 SPK_VEHICLE
 SPK_DEFAULT
+
+```
