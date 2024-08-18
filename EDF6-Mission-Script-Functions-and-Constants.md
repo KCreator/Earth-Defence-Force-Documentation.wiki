@@ -1,5 +1,7 @@
 # All functions
 
+Generally speaking, the word prefixing a function's name is what kind of value it returns. A function prefixed with "void" does not return any value. A prefix with an ampersand (&) means that the function requires that kind of value to be appended to it (example, seeing ``::Object&`` in front means you'd write the function as ``alien01.SetDurability(100.0f)``, the alien01 being an object variable.
+
 ```
 void f()
 
