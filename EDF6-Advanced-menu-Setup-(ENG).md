@@ -619,16 +619,25 @@ Weapon Block
 ```
 {
   "value": [
-    {"value": "Weaponname", "type": "str"},
-    {"value": "app:/weapon/Weaponname.sgo", "type": "str"},
-    {"value": 5, "type": "double"},
-    {"value": 1, "type": "double"},
-    {"value": 0.10000000149011612, "type": "double"},
-    {"value": 0, "type": "double"},
+    {"value": "Weaponname", "type": "str"},                    P0
+    {"value": "app:/weapon/Weaponname.sgo", "type": "str"},    P1
+    {"value": 5, "type": "double"},                            P2
+    {"value": 1, "type": "double"},                            P3
+    {"value": 0.10000000149011612, "type": "double"},          P4
+    {"value": 0, "type": "double"},                            P5
     {
+      "value": [                                               P6
+        {"value": 7, "type": "double"},
+        {"value": 8, "type": "double"},
+        {"value": 6, "type": "double"},
+        {"value": 8, "type": "double"},
+        {"value": 8, "type": "double"},
+        {"value": 4, "type": "double"}
+      ],
+      "type": "ptr"
     },
-    {"value": 1, "type": "double"},
-    {"value": 0, "type": "double"}
+    {"value": 1, "type": "double"},                            P7
+    {"value": 0, "type": "double"}                             P8
   ],
   "type": "ptr"
 },
@@ -657,6 +666,7 @@ P7                |                 Weapon is a part of list,?
             0 is base game,
             1 is DLC pack 1,
             2 is DLC pack 2
+P8                |                 UNKNOWN
 
 ALSO P2
 ```
