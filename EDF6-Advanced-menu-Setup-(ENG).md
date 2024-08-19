@@ -661,12 +661,14 @@ P5                |                 IS STARTER OR NEEDED TO COLLECT?
             Value of 3, SINGLE DLC
 P6                |                 Unknown but changes? Could be the WSRLF max levels?
 
-P7                |                 Weapon is a part of list,?
+P7                |                 UNKNOWN
+
+P8                |                 Weapon is a part of list,?
 
             0 is base game,
             1 is DLC pack 1,
             2 is DLC pack 2
-P8                |                 UNKNOWN
+
 
 ALSO P2
 ```
