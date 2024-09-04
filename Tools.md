@@ -11,7 +11,7 @@
 * [Unnamed EDF Tool](https://gitlab.com/kittopiacreator/edf-tools): A tool for extracting and recompiling **RAB** & **MRAB** files.
 Also can compile missions in a c-style format. An updated and further maintained continuation of this tool can be found [here](https://github.com/AUK233/edf-tools).
 * [Blender MDB Plugin](https://github.com/Smileynator/blender-mdb-addon): A plugin for importing **MDB** models into and out of Blender. 
-W.I.P (Still incomplete but mostly done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format) {OG maker BlueAmulet has left for greener pastures, thank you for laying the ground work, tool now supported by Smileynator}               
+W.I.P (Still incomplete but mostly done) [Documentation](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MDB-Format)   
 * [EDF Model Viewer](https://github.com/KCreator/EDF-MDB-Viewer): A W.I.P tool that can view Earth Defense Force models directly.
 * [CAS / CANM Converter](https://github.com/Smileynator/CAS-Processor): For Animations, Extract CANM from the CAS file. And CANM can be injected back into the CAS.
 ### Havok Physics
