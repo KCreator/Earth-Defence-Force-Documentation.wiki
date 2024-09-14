@@ -42,10 +42,8 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | 0x20 | 64 (0x40) | Local transformation matrix 4x4. Position, Rotation, and Scale for bones in parent context |
 | 0x60 | 64 (0x40) | Inverse Bind Pose Matrix. Used for GPU calculations regarding this bone |
 ||| Note: Matrices are Y-UP for default world orientation
-| 0xA0 | 16 (0x10) | float4, Contact position. As the default position for motion transforms |
-||| Note: Position in MAB is true position of bone |
-| 0xB0 | 16 (0x10) | float4, Unknown use |
-||| Note: Float 4's have been changed to all 0, and all 100 for a Frog, no change during gameplay noted. |
+| 0xA0 | 16 (0x10) | float4, Mesh Bounding Box Size (W is always 1)|
+| 0xB0 | 16 (0x10) | float4, Mesh Bounding Box Offset (W is always 1) |
 
 
 **Texture table:** 16 (0x10) bytes
