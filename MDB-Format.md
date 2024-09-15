@@ -1,13 +1,13 @@
 All offsets are relative to the beginning of their table entries.  
 Since the header is always at the beginning of the file, the offsets there are also absolute file offsets.  
 
-File format largely derived from EDF5, EDF4.1 might have unknown differences.
+File format largely derived from EDF5, and EDF6. EDF4.1 might have unknown differences.
 
 **Header:** 48 (0x30) bytes
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Always 'MDB0' |
-| 0x04 | 4 | Always 0x14 (Version?) |
+| 0x04 | 4 | version 0x14 for EDF5, 0x20 for EDF6 |
 | 0x08 | 4 | Name table count |
 | 0x0C | 4 | Name table offset (Always 0x30) |
 | 0x10 | 4 | Bone count |
