@@ -44,6 +44,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 ||| Note: Matrices are Y-UP for default world orientation
 | 0xA0 | 16 (0x10) | float4, Mesh Bounding Box Size (W is always 1)|
 | 0xB0 | 16 (0x10) | float4, Mesh Bounding Box Offset (W is always 1) |
+||| Note: Box is "child" of this bone. It inherits rotation/position! Bounds are determined by weight painted meshes vertices.
 
 
 **Texture table:** 16 (0x10) bytes
