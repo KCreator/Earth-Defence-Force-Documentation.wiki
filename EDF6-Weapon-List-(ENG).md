@@ -1678,192 +1678,192 @@ WEB LINKS are broken for the DLC, and Air Raider is incomplete
 | MR100 Fang | dayone002.sgo | [dayone002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/dayone002.json) |          
 | EXA Force Blade | dayone003.sgo | [dayone003.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/dayone003.json) |          
 | EXA Vulcan Hammer | dayone004.sgo | [dayone004.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/dayone004.json) |          
-| MA9E Slade | MPACK_A_Weapon001.sgo | [MPACK_A_Weapon001.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon001.json) |          
-| Slugger NN5 | MPACK_A_Weapon002.sgo | [MPACK_A_Weapon002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon002.json) |          
-| Buster Shot | MPACK_A_Weapon003.sgo | [MPACK_A_Weapon003.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon003.json) |          
-| SGN-DAT | MPACK_A_Weapon004.sgo | [MPACK_A_Weapon004.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon004.json) |          
-| Slugger Shot Z7 | MPACK_A_Weapon005.sgo | [MPACK_A_Weapon005.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon005.json) |          
-| Dunkel N236R | MPACK_A_Weapon006.sgo | [MPACK_A_Weapon006.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon006.json) |          
-| Planet Sniper Cannon | MPACK_A_Weapon007.sgo | [MPACK_A_Weapon007.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon007.json) |          
-| Goliath ZDMY | MPACK_A_Weapon008.sgo | [MPACK_A_Weapon008.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon008.json) |          
-| Dead Volcano | MPACK_A_Weapon009.sgo | [MPACK_A_Weapon009.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon009.json) |          
-| Flame Geyser F | MPACK_A_Weapon010.sgo | [MPACK_A_Weapon010.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon010.json) |          
-| MG60 | MPACK_A_Weapon011.sgo | [MPACK_A_Weapon011.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon011.json) |          
-| A81 Binary Round | MPACK_A_Weapon012.sgo | [MPACK_A_Weapon012.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon012.json) |          
-| YDX-F Anti- Aircraft Impulse | MPACK_A_Weapon013.sgo | [MPACK_A_Weapon013.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon013.json) |          
-| ZEX Rapid Launcher | MPACK_A_Weapon014.sgo | [MPACK_A_Weapon014.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon014.json) |          
-| Lightweight Liquid Armor E9 | MPACK_A_Weapon015.sgo | [MPACK_A_Weapon015.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon015.json) |          
-| KG6 Kepler YF-HV | MPACK_A_Weapon016.sgo | [MPACK_A_Weapon016.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon016.json) |          
-| Varius TZ4 | MPACK_A_Weapon017.sgo | [MPACK_A_Weapon017.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon017.json) |          
-| Rapier Supernova | MPACK_A_Weapon018.sgo | [MPACK_A_Weapon018.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon018.json) |          
-| Spark Whip ZAM | MPACK_A_Weapon019.sgo | [MPACK_A_Weapon019.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon019.json) |          
-| Mag Blaster FDX | MPACK_A_Weapon020.sgo | [MPACK_A_Weapon020.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon020.json) |          
-| Reflectron 3-Way Blaster | MPACK_A_Weapon021.sgo | [MPACK_A_Weapon021.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon021.json) |          
-| Stardust Fall | MPACK_A_Weapon022.sgo | [MPACK_A_Weapon022.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon022.json) |          
-| Lightning Bow ZAMD | MPACK_A_Weapon023.sgo | [MPACK_A_Weapon023.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon023.json) |          
-| Thunder Crossbow RZ-W | MPACK_A_Weapon024.sgo | [MPACK_A_Weapon024.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon024.json) |          
-| Closed Laser Delta | MPACK_A_Weapon025.sgo | [MPACK_A_Weapon025.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon025.json) |          
-| Monster GZX | MPACK_A_Weapon026.sgo | [MPACK_A_Weapon026.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon026.json) |          
-| Mirage 5-Way Z | MPACK_A_Weapon027.sgo | [MPACK_A_Weapon027.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon027.json) |          
-| Geist G | MPACK_A_Weapon028.sgo | [MPACK_A_Weapon028.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon028.json) |          
-| Plasma Cannon G | MPACK_A_Weapon029.sgo | [MPACK_A_Weapon029.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon029.json) |          
-| Plasma Big Cannon M4 | MPACK_A_Weapon030.sgo | [MPACK_A_Weapon030.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon030.json) |          
-| Split Ball ZT | MPACK_A_Weapon031.sgo | [MPACK_A_Weapon031.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon031.json) |          
-| Hyper Blink Ball | MPACK_A_Weapon032.sgo | [MPACK_A_Weapon032.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon032.json) |          
-| Planet Saber | MPACK_A_Weapon033.sgo | [MPACK_A_Weapon033.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon033.json) |          
-| Guided Grenade 4D | MPACK_A_Weapon034.sgo | [MPACK_A_Weapon034.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon034.json) |          
-| Electromagnetic Shaft 2L〔←－－→〕 | MPACK_A_Weapon035.sgo | [MPACK_A_Weapon035.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon035.json) |          
-| Glow Spear Twin | MPACK_A_Weapon036.sgo | [MPACK_A_Weapon036.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon036.json) |          
-| Loading Core G | MPACK_A_Weapon037.sgo | [MPACK_A_Weapon037.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon037.json) |          
-| VG Rush Core | MPACK_A_Weapon038.sgo | [MPACK_A_Weapon038.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon038.json) |          
-| Force Blade MAXE | MPACK_A_Weapon039.sgo | [MPACK_A_Weapon039.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon039.json) |          
-| Jackhammer MBF | MPACK_A_Weapon040.sgo | [MPACK_A_Weapon040.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon040.json) |          
-| Blast Twin Spears M5 | MPACK_A_Weapon041.sgo | [MPACK_A_Weapon041.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon041.json) |          
-| Power Blade Omega | MPACK_A_Weapon042.sgo | [MPACK_A_Weapon042.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon042.json) |          
-| Flashing Spear MW6 | MPACK_A_Weapon043.sgo | [MPACK_A_Weapon043.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon043.json) |          
-| Dexter Automatic Shotgun ZGXE | MPACK_A_Weapon044.sgo | [MPACK_A_Weapon044.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon044.json) |          
-| Red Blast Gatling | MPACK_A_Weapon045.sgo | [MPACK_A_Weapon045.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon045.json) |          
-| Galleon No-Recoil Machine Gun | MPACK_A_Weapon046.sgo | [MPACK_A_Weapon046.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon046.json) |          
-| 38mm Rage Cannon | MPACK_A_Weapon047.sgo | [MPACK_A_Weapon047.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon047.json) |          
-| NC300 Hand Cannon | MPACK_A_Weapon048.sgo | [MPACK_A_Weapon048.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon048.json) |          
-| Planet Cannon | MPACK_A_Weapon049.sgo | [MPACK_A_Weapon049.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon049.json) |          
-| FH29RE Mortar | MPACK_A_Weapon050.sgo | [MPACK_A_Weapon050.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon050.json) |          
-| M4 Blood Storm | MPACK_A_Weapon051.sgo | [MPACK_A_Weapon051.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon051.json) |          
-| Perfect Reflector | MPACK_A_Weapon052.sgo | [MPACK_A_Weapon052.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon052.json) |          
-| Perfect Shield | MPACK_A_Weapon053.sgo | [MPACK_A_Weapon053.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon053.json) |          
-| Deflect Cell AXE | MPACK_A_Weapon054.sgo | [MPACK_A_Weapon054.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon054.json) |          
-| Battle Exoskeleton | MPACK_A_Weapon055.sgo | [MPACK_A_Weapon055.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon055.json) |          
-| Gale Exoskeleton | MPACK_A_Weapon056.sgo | [MPACK_A_Weapon056.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon056.json) |          
-| B10R Mortar | MPACK_A_Weapon057.sgo | [MPACK_A_Weapon057.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon057.json) |          
-| Heavy Bomber Phobos J Cluster Round | MPACK_A_Weapon058.sgo | [MPACK_A_Weapon058.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon058.json) |          
-| Lionic UA45XF | MPACK_A_Weapon059.sgo | [MPACK_A_Weapon059.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon059.json) |          
-| Spritefall Super Destroy | MPACK_A_Weapon060.sgo | [MPACK_A_Weapon060.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon060.json) |          
-| Heavy Armed Multicopter MHF (Mortars) | MPACK_A_Weapon061.sgo | [MPACK_A_Weapon061.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon061.json) |          
-| N1γ Silent Copter (Sniper) | MPACK_A_Weapon062.sgo | [MPACK_A_Weapon062.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon062.json) |          
-| H2α Metal Shot Copter (Iron Shot) | MPACK_A_Weapon063.sgo | [MPACK_A_Weapon063.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon063.json) |          
-| F1β Portable Flamethrower (Fire) | MPACK_A_Weapon064.sgo | [MPACK_A_Weapon064.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon064.json) |          
-| B1γ Portable Bomber (Bomber) | MPACK_A_Weapon065.sgo | [MPACK_A_Weapon065.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon065.json) |          
-| Killer Attack Copter | MPACK_A_Weapon066.sgo | [MPACK_A_Weapon066.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon066.json) |          
-| Planet Beam Carrier | MPACK_A_Weapon067.sgo | [MPACK_A_Weapon067.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon067.json) |          
-| Planet Death Bird | MPACK_A_Weapon068.sgo | [MPACK_A_Weapon068.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon068.json) |          
-| Tracer Capsule A12α | MPACK_A_Weapon069.sgo | [MPACK_A_Weapon069.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon069.json) |          
-| Assault Aircraft Z4 | MPACK_A_Weapon070.sgo | [MPACK_A_Weapon070.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon070.json) |          
-| Caliban Armored Vehicle SA Turbo | MPACK_A_Weapon071.sgo | [MPACK_A_Weapon071.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon071.json) |          
-| Blacker E10 | MPACK_A_Weapon072.sgo | [MPACK_A_Weapon072.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon072.json) |          
-| Powered Titan | MPACK_A_Weapon073.sgo | [MPACK_A_Weapon073.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon073.json) |          
-| Depth Crawler V | MPACK_A_Weapon074.sgo | [MPACK_A_Weapon074.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon074.json) |          
-| Powered Exoskeleton Gravis | MPACK_A_Weapon075.sgo | [MPACK_A_Weapon075.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon075.json) |          
-| Saber Eiren | MPACK_A_Weapon076.sgo | [MPACK_A_Weapon076.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_Weapon076.json) |          
-| MA10E Slade | MPACK_B_Weapon001.sgo | [MPACK_B_Weapon001.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon001.json) |          
-| M9 Raven | MPACK_B_Weapon002.sgo | [MPACK_B_Weapon002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon002.json) |          
-| Planet Blazer | MPACK_B_Weapon003.sgo | [MPACK_B_Weapon003.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon003.json) |          
-| Flamethrower Omega | MPACK_B_Weapon004.sgo | [MPACK_B_Weapon004.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon004.json) |          
-| Fracture | MPACK_B_Weapon005.sgo | [MPACK_B_Weapon005.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon005.json) |          
-| Burst Blazer | MPACK_B_Weapon006.sgo | [MPACK_B_Weapon006.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon006.json) |          
-| KFF 71S | MPACK_B_Weapon007.sgo | [MPACK_B_Weapon007.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon007.json) |          
-| Lysander ZF | MPACK_B_Weapon008.sgo | [MPACK_B_Weapon008.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon008.json) |          
-| Planet Super Cannon | MPACK_B_Weapon009.sgo | [MPACK_B_Weapon009.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon009.json) |          
-| E21 Hornet | MPACK_B_Weapon010.sgo | [MPACK_B_Weapon010.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon010.json) |          
-| Grant MTZ | MPACK_B_Weapon011.sgo | [MPACK_B_Weapon011.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon011.json) |          
-| Grenade Launcher UMFF-J | MPACK_B_Weapon012.sgo | [MPACK_B_Weapon012.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon012.json) |          
-| Stampede XAM | MPACK_B_Weapon013.sgo | [MPACK_B_Weapon013.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon013.json) |          
-| MS Falcon | MPACK_B_Weapon014.sgo | [MPACK_B_Weapon014.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon014.json) |          
-| FORK-Z20 | MPACK_B_Weapon015.sgo | [MPACK_B_Weapon015.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon015.json) |          
-| Extreme Acid Gun | MPACK_B_Weapon016.sgo | [MPACK_B_Weapon016.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon016.json) |          
-| High-Metathermite Round | MPACK_B_Weapon017.sgo | [MPACK_B_Weapon017.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon017.json) |          
-| Aerial Reverser MX | MPACK_B_Weapon018.sgo | [MPACK_B_Weapon018.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon018.json) |          
-| ZE Sniper S | MPACK_B_Weapon019.sgo | [MPACK_B_Weapon019.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon019.json) |          
-| ZE Blaster | MPACK_B_Weapon020.sgo | [MPACK_B_Weapon020.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon020.json) |          
-| Firecracker 1001 | MPACK_B_Weapon021.sgo | [MPACK_B_Weapon021.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon021.json) |          
-| YA22 Impulse | MPACK_B_Weapon022.sgo | [MPACK_B_Weapon022.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon022.json) |          
-| Special First-Aid Kit | MPACK_B_Weapon023.sgo | [MPACK_B_Weapon023.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon023.json) |          
-| Hybrid Protector XE | MPACK_B_Weapon024.sgo | [MPACK_B_Weapon024.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon024.json) |          
-| KG7 Volus | MPACK_B_Weapon025.sgo | [MPACK_B_Weapon025.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon025.json) |          
-| Varius TZ4-R | MPACK_B_Weapon026.sgo | [MPACK_B_Weapon026.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon026.json) |          
-| Nu Epsilon Self-Propelled Railgun | MPACK_B_Weapon027.sgo | [MPACK_B_Weapon027.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon027.json) |          
-| KG7 Volus B | MPACK_B_Weapon028.sgo | [MPACK_B_Weapon028.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon028.json) |          
-| Varius TZ4-S | MPACK_B_Weapon029.sgo | [MPACK_B_Weapon029.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon029.json) |          
-| Phalanx ZAT | MPACK_B_Weapon030.sgo | [MPACK_B_Weapon030.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon030.json) |          
-| Power Lance Z-EXT | MPACK_B_Weapon031.sgo | [MPACK_B_Weapon031.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon031.json) |          
-| Dragoon Lance Z-EXT | MPACK_B_Weapon032.sgo | [MPACK_B_Weapon032.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon032.json) |          
-| Monster Lance | MPACK_B_Weapon033.sgo | [MPACK_B_Weapon033.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon033.json) |          
-| Spine Blaster ZAM4 | MPACK_B_Weapon034.sgo | [MPACK_B_Weapon034.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon034.json) |          
-| Maximum Mag Blaster | MPACK_B_Weapon035.sgo | [MPACK_B_Weapon035.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon035.json) |          
-| High-Pulse Machine Gun | MPACK_B_Weapon036.sgo | [MPACK_B_Weapon036.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon036.json) |          
-| 8-Way High-Pulse Machine Gun | MPACK_B_Weapon037.sgo | [MPACK_B_Weapon037.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon037.json) |          
-| Bolt Break Gun | MPACK_B_Weapon038.sgo | [MPACK_B_Weapon038.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon038.json) |          
-| Thunder Crossbow RZAM | MPACK_B_Weapon039.sgo | [MPACK_B_Weapon039.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon039.json) |          
-| Cosmic Laser | MPACK_B_Weapon040.sgo | [MPACK_B_Weapon040.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon040.json) |          
-| Raijin Limit Custom | MPACK_B_Weapon041.sgo | [MPACK_B_Weapon041.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon041.json) |          
-| Cosmic Laser EXT | MPACK_B_Weapon042.sgo | [MPACK_B_Weapon042.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon042.json) |          
-| Fenrir 5-Way | MPACK_B_Weapon043.sgo | [MPACK_B_Weapon043.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon043.json) |          
-| Starmine Z-EXT | MPACK_B_Weapon044.sgo | [MPACK_B_Weapon044.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon044.json) |          
-| Extreme Blink Ball | MPACK_B_Weapon045.sgo | [MPACK_B_Weapon045.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon045.json) |          
-| Power Spear EX3 | MPACK_B_Weapon046.sgo | [MPACK_B_Weapon046.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon046.json) |          
-| Psi Blast Wall | MPACK_B_Weapon047.sgo | [MPACK_B_Weapon047.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon047.json) |          
-| Galactic Saber | MPACK_B_Weapon048.sgo | [MPACK_B_Weapon048.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon048.json) |          
-| Volcanic Firecracker ZM | MPACK_B_Weapon049.sgo | [MPACK_B_Weapon049.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon049.json) |          
-| Electromagnetic Shaft 5L 〔←＼↑／→〕 | MPACK_B_Weapon050.sgo | [MPACK_B_Weapon050.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon050.json) |          
-| Luminous Shield ZR3 | MPACK_B_Weapon051.sgo | [MPACK_B_Weapon051.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon051.json) |          
-| Harmonic Shield SX3 | MPACK_B_Weapon052.sgo | [MPACK_B_Weapon052.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon052.json) |          
-| EXAM Bird Core | MPACK_B_Weapon053.sgo | [MPACK_B_Weapon053.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon053.json) |          
-| Return Core G | MPACK_B_Weapon054.sgo | [MPACK_B_Weapon054.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon054.json) |          
-| Mighty Core | MPACK_B_Weapon055.sgo | [MPACK_B_Weapon055.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon055.json) |          
-| EXAM Jet Core | MPACK_B_Weapon056.sgo | [MPACK_B_Weapon056.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon056.json) |          
-| EXAM Plasma Core | MPACK_B_Weapon057.sgo | [MPACK_B_Weapon057.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon057.json) |          
-| Quake Haken ZDXE | MPACK_B_Weapon058.sgo | [MPACK_B_Weapon058.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon058.json) |          
-| Finest Hammer XE | MPACK_B_Weapon059.sgo | [MPACK_B_Weapon059.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon059.json) |          
-| Blasthole Spear MSXX | MPACK_B_Weapon060.sgo | [MPACK_B_Weapon060.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon060.json) |          
-| Flashing Spear M7L | MPACK_B_Weapon061.sgo | [MPACK_B_Weapon061.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon061.json) |          
-| Spine Driver 3-Attack | MPACK_B_Weapon062.sgo | [MPACK_B_Weapon062.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon062.json) |          
-| Power Blade 8 | MPACK_B_Weapon063.sgo | [MPACK_B_Weapon063.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon063.json) |          
-| FGZF Hand Gatling | MPACK_B_Weapon064.sgo | [MPACK_B_Weapon064.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon064.json) |          
-| Dexter Automatic Shotgun ZGXX | MPACK_B_Weapon065.sgo | [MPACK_B_Weapon065.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon065.json) |          
-| Fire Blast Gatling | MPACK_B_Weapon066.sgo | [MPACK_B_Weapon066.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon066.json) |          
-| NCXE Cannon Shot | MPACK_B_Weapon067.sgo | [MPACK_B_Weapon067.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon067.json) |          
-| FHEZZZ Super-Heavy Mortar | MPACK_B_Weapon068.sgo | [MPACK_B_Weapon068.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon068.json) |          
-| Planet Buster Cannon | MPACK_B_Weapon069.sgo | [MPACK_B_Weapon069.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon069.json) |          
-| High-Cycle Hound | MPACK_B_Weapon070.sgo | [MPACK_B_Weapon070.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon070.json) |          
-| Lonely Phoenix | MPACK_B_Weapon071.sgo | [MPACK_B_Weapon071.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon071.json) |          
-| FGXR High Altitude Impact Launcher | MPACK_B_Weapon072.sgo | [MPACK_B_Weapon072.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon072.json) |          
-| Lone Leviathan | MPACK_B_Weapon073.sgo | [MPACK_B_Weapon073.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon073.json) |          
-| Ion Mirror Shield WE | MPACK_B_Weapon074.sgo | [MPACK_B_Weapon074.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon074.json) |          
-| Nu Tower Shield | MPACK_B_Weapon075.sgo | [MPACK_B_Weapon075.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon075.json) |          
-| Dash Cell G | MPACK_B_Weapon076.sgo | [MPACK_B_Weapon076.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon076.json) |          
-| Add Booster G | MPACK_B_Weapon077.sgo | [MPACK_B_Weapon077.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon077.json) |          
-| Bombard Exoskeleton | MPACK_B_Weapon078.sgo | [MPACK_B_Weapon078.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon078.json) |          
-| Tiger Exoskeleton | MPACK_B_Weapon079.sgo | [MPACK_B_Weapon079.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon079.json) |          
-| Radar Exoskeleton | MPACK_B_Weapon080.sgo | [MPACK_B_Weapon080.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon080.json) |          
-| Rescue Exoskeleton | MPACK_B_Weapon081.sgo | [MPACK_B_Weapon081.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon081.json) |          
-| Tiger Exoskeleton 2 | MPACK_B_Weapon082.sgo | [MPACK_B_Weapon082.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon082.json) |          
-| T2HS Rocket Cannon | MPACK_B_Weapon083.sgo | [MPACK_B_Weapon083.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon083.json) |          
-| Combat Bomber KM6 Plan X18 | MPACK_B_Weapon084.sgo | [MPACK_B_Weapon084.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon084.json) |          
-| Heavy Bomber Vesta E Plan X2 | MPACK_B_Weapon085.sgo | [MPACK_B_Weapon085.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon085.json) |          
-| Limpet Splendor ZAM | MPACK_B_Weapon086.sgo | [MPACK_B_Weapon086.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon086.json) |          
-| Absolute DZ Bunker | MPACK_B_Weapon087.sgo | [MPACK_B_Weapon087.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon087.json) |          
-| LR4 Light Armed Multicopter (Laser Gun) | MPACK_B_Weapon088.sgo | [MPACK_B_Weapon088.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon088.json) |          
-| E4 Stun Copter (Shock) | MPACK_B_Weapon089.sgo | [MPACK_B_Weapon089.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon089.json) |          
-| T4 Delta Hammer Copter (Large Caliber) | MPACK_B_Weapon090.sgo | [MPACK_B_Weapon090.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon090.json) |          
-| LA8 Armed Multicopter (Laser Gun) | MPACK_B_Weapon091.sgo | [MPACK_B_Weapon091.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon091.json) |          
-| G4 Delta Portable Attack Aircraft (Machine Gun) | MPACK_B_Weapon092.sgo | [MPACK_B_Weapon092.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon092.json) |          
-| LG10U Portable Low-Speed Strafer (Laser Gun) | MPACK_B_Weapon093.sgo | [MPACK_B_Weapon093.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon093.json) |          
-| Magnum Copter 24+ | MPACK_B_Weapon094.sgo | [MPACK_B_Weapon094.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon094.json) |          
-| Gigantocopter 3 Delta | MPACK_B_Weapon095.sgo | [MPACK_B_Weapon095.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon095.json) |          
-| Electron Copter M6 (Shock) | MPACK_B_Weapon096.sgo | [MPACK_B_Weapon096.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon096.json) |          
-| Heavy Armed Multicopter EC (Shock Bomb) | MPACK_B_Weapon097.sgo | [MPACK_B_Weapon097.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon097.json) |          
-| Master Shooter Capsule A8S | MPACK_B_Weapon098.sgo | [MPACK_B_Weapon098.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon098.json) |          
-| Master Tracer Capsule Z6S | MPACK_B_Weapon099.sgo | [MPACK_B_Weapon099.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon099.json) |          
-| Battle Array Capsule Z4 | MPACK_B_Weapon100.sgo | [MPACK_B_Weapon100.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon100.json) |          
-| Master Guard Capsule A5W | MPACK_B_Weapon101.sgo | [MPACK_B_Weapon101.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon101.json) |          
-| Armored Vehicle Grape Early | MPACK_B_Weapon102.sgo | [MPACK_B_Weapon102.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon102.json) |          
-| Blacker E11 Early | MPACK_B_Weapon103.sgo | [MPACK_B_Weapon103.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon103.json) |          
-| N9 Eros Vulture ZAM | MPACK_B_Weapon104.sgo | [MPACK_B_Weapon104.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon104.json) |          
-| Armament Barga | MPACK_B_Weapon105.sgo | [MPACK_B_Weapon105.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon105.json) |          
-| Combat Wagon | MPACK_B_Weapon106.sgo | [MPACK_B_Weapon106.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon106.json) |          
-| Caliban Armored Vehicle Early | MPACK_B_Weapon107.sgo | [MPACK_B_Weapon107.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon107.json) |          
-| Trinity Self-Propelled Wave Cannon | MPACK_B_Weapon108.sgo | [MPACK_B_Weapon108.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon108.json) |          
-| Eiren Assault | MPACK_B_Weapon109.sgo | [MPACK_B_Weapon109.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon109.json) |          
-| Depth Crawler V2 | MPACK_B_Weapon110.sgo | [MPACK_B_Weapon110.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_Weapon110.json) |          
+| MA9E Slade | MPACK_A_WEAPON001.sgo | [MPACK_A_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON001.json) |          
+| Slugger NN5 | MPACK_A_WEAPON002.sgo | [MPACK_A_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON002.json) |          
+| Buster Shot | MPACK_A_WEAPON003.sgo | [MPACK_A_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON003.json) |          
+| SGN-DAT | MPACK_A_WEAPON004.sgo | [MPACK_A_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON004.json) |          
+| Slugger Shot Z7 | MPACK_A_WEAPON005.sgo | [MPACK_A_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON005.json) |          
+| Dunkel N236R | MPACK_A_WEAPON006.sgo | [MPACK_A_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON006.json) |          
+| Planet Sniper Cannon | MPACK_A_WEAPON007.sgo | [MPACK_A_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON007.json) |          
+| Goliath ZDMY | MPACK_A_WEAPON008.sgo | [MPACK_A_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON008.json) |          
+| Dead Volcano | MPACK_A_WEAPON009.sgo | [MPACK_A_WEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON009.json) |          
+| Flame Geyser F | MPACK_A_WEAPON010.sgo | [MPACK_A_WEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON010.json) |          
+| MG60 | MPACK_A_WEAPON011.sgo | [MPACK_A_WEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON011.json) |          
+| A81 Binary Round | MPACK_A_WEAPON012.sgo | [MPACK_A_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON012.json) |          
+| YDX-F Anti- Aircraft Impulse | MPACK_A_WEAPON013.sgo | [MPACK_A_WEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON013.json) |          
+| ZEX Rapid Launcher | MPACK_A_WEAPON014.sgo | [MPACK_A_WEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON014.json) |          
+| Lightweight Liquid Armor E9 | MPACK_A_WEAPON015.sgo | [MPACK_A_WEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON015.json) |          
+| KG6 Kepler YF-HV | MPACK_A_WEAPON016.sgo | [MPACK_A_WEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON016.json) |          
+| Varius TZ4 | MPACK_A_WEAPON017.sgo | [MPACK_A_WEAPON017.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON017.json) |          
+| Rapier Supernova | MPACK_A_WEAPON018.sgo | [MPACK_A_WEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON018.json) |          
+| Spark Whip ZAM | MPACK_A_WEAPON019.sgo | [MPACK_A_WEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON019.json) |          
+| Mag Blaster FDX | MPACK_A_WEAPON020.sgo | [MPACK_A_WEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON020.json) |          
+| Reflectron 3-Way Blaster | MPACK_A_WEAPON021.sgo | [MPACK_A_WEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON021.json) |          
+| Stardust Fall | MPACK_A_WEAPON022.sgo | [MPACK_A_WEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON022.json) |          
+| Lightning Bow ZAMD | MPACK_A_WEAPON023.sgo | [MPACK_A_WEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON023.json) |          
+| Thunder Crossbow RZ-W | MPACK_A_WEAPON024.sgo | [MPACK_A_WEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON024.json) |          
+| Closed Laser Delta | MPACK_A_WEAPON025.sgo | [MPACK_A_WEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON025.json) |          
+| Monster GZX | MPACK_A_WEAPON026.sgo | [MPACK_A_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON026.json) |          
+| Mirage 5-Way Z | MPACK_A_WEAPON027.sgo | [MPACK_A_WEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON027.json) |          
+| Geist G | MPACK_A_WEAPON028.sgo | [MPACK_A_WEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON028.json) |          
+| Plasma Cannon G | MPACK_A_WEAPON029.sgo | [MPACK_A_WEAPON029.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON029.json) |          
+| Plasma Big Cannon M4 | MPACK_A_WEAPON030.sgo | [MPACK_A_WEAPON030.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON030.json) |          
+| Split Ball ZT | MPACK_A_WEAPON031.sgo | [MPACK_A_WEAPON031.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON031.json) |          
+| Hyper Blink Ball | MPACK_A_WEAPON032.sgo | [MPACK_A_WEAPON032.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON032.json) |          
+| Planet Saber | MPACK_A_WEAPON033.sgo | [MPACK_A_WEAPON033.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON033.json) |          
+| Guided Grenade 4D | MPACK_A_WEAPON034.sgo | [MPACK_A_WEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON034.json) |          
+| Electromagnetic Shaft 2L〔←－－→〕 | MPACK_A_WEAPON035.sgo | [MPACK_A_WEAPON035.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON035.json) |          
+| Glow Spear Twin | MPACK_A_WEAPON036.sgo | [MPACK_A_WEAPON036.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON036.json) |          
+| Loading Core G | MPACK_A_WEAPON037.sgo | [MPACK_A_WEAPON037.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON037.json) |          
+| VG Rush Core | MPACK_A_WEAPON038.sgo | [MPACK_A_WEAPON038.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON038.json) |          
+| Force Blade MAXE | MPACK_A_WEAPON039.sgo | [MPACK_A_WEAPON039.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON039.json) |          
+| Jackhammer MBF | MPACK_A_WEAPON040.sgo | [MPACK_A_WEAPON040.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON040.json) |          
+| Blast Twin Spears M5 | MPACK_A_WEAPON041.sgo | [MPACK_A_WEAPON041.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON041.json) |          
+| Power Blade Omega | MPACK_A_WEAPON042.sgo | [MPACK_A_WEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON042.json) |          
+| Flashing Spear MW6 | MPACK_A_WEAPON043.sgo | [MPACK_A_WEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON043.json) |          
+| Dexter Automatic Shotgun ZGXE | MPACK_A_WEAPON044.sgo | [MPACK_A_WEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON044.json) |          
+| Red Blast Gatling | MPACK_A_WEAPON045.sgo | [MPACK_A_WEAPON045.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON045.json) |          
+| Galleon No-Recoil Machine Gun | MPACK_A_WEAPON046.sgo | [MPACK_A_WEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON046.json) |          
+| 38mm Rage Cannon | MPACK_A_WEAPON047.sgo | [MPACK_A_WEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON047.json) |          
+| NC300 Hand Cannon | MPACK_A_WEAPON048.sgo | [MPACK_A_WEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON048.json) |          
+| Planet Cannon | MPACK_A_WEAPON049.sgo | [MPACK_A_WEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON049.json) |          
+| FH29RE Mortar | MPACK_A_WEAPON050.sgo | [MPACK_A_WEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON050.json) |          
+| M4 Blood Storm | MPACK_A_WEAPON051.sgo | [MPACK_A_WEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON051.json) |          
+| Perfect Reflector | MPACK_A_WEAPON052.sgo | [MPACK_A_WEAPON052.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON052.json) |          
+| Perfect Shield | MPACK_A_WEAPON053.sgo | [MPACK_A_WEAPON053.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON053.json) |          
+| Deflect Cell AXE | MPACK_A_WEAPON054.sgo | [MPACK_A_WEAPON054.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON054.json) |          
+| Battle Exoskeleton | MPACK_A_WEAPON055.sgo | [MPACK_A_WEAPON055.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON055.json) |          
+| Gale Exoskeleton | MPACK_A_WEAPON056.sgo | [MPACK_A_WEAPON056.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON056.json) |          
+| B10R Mortar | MPACK_A_WEAPON057.sgo | [MPACK_A_WEAPON057.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON057.json) |          
+| Heavy Bomber Phobos J Cluster Round | MPACK_A_WEAPON058.sgo | [MPACK_A_WEAPON058.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON058.json) |          
+| Lionic UA45XF | MPACK_A_WEAPON059.sgo | [MPACK_A_WEAPON059.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON059.json) |          
+| Spritefall Super Destroy | MPACK_A_WEAPON060.sgo | [MPACK_A_WEAPON060.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON060.json) |          
+| Heavy Armed Multicopter MHF (Mortars) | MPACK_A_WEAPON061.sgo | [MPACK_A_WEAPON061.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON061.json) |          
+| N1γ Silent Copter (Sniper) | MPACK_A_WEAPON062.sgo | [MPACK_A_WEAPON062.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON062.json) |          
+| H2α Metal Shot Copter (Iron Shot) | MPACK_A_WEAPON063.sgo | [MPACK_A_WEAPON063.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON063.json) |          
+| F1β Portable Flamethrower (Fire) | MPACK_A_WEAPON064.sgo | [MPACK_A_WEAPON064.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON064.json) |          
+| B1γ Portable Bomber (Bomber) | MPACK_A_WEAPON065.sgo | [MPACK_A_WEAPON065.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON065.json) |          
+| Killer Attack Copter | MPACK_A_WEAPON066.sgo | [MPACK_A_WEAPON066.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON066.json) |          
+| Planet Beam Carrier | MPACK_A_WEAPON067.sgo | [MPACK_A_WEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON067.json) |          
+| Planet Death Bird | MPACK_A_WEAPON068.sgo | [MPACK_A_WEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON068.json) |          
+| Tracer Capsule A12α | MPACK_A_WEAPON069.sgo | [MPACK_A_WEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON069.json) |          
+| Assault Aircraft Z4 | MPACK_A_WEAPON070.sgo | [MPACK_A_WEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON070.json) |          
+| Caliban Armored Vehicle SA Turbo | MPACK_A_WEAPON071.sgo | [MPACK_A_WEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON071.json) |          
+| Blacker E10 | MPACK_A_WEAPON072.sgo | [MPACK_A_WEAPON072.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON072.json) |          
+| Powered Titan | MPACK_A_WEAPON073.sgo | [MPACK_A_WEAPON073.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON073.json) |          
+| Depth Crawler V | MPACK_A_WEAPON074.sgo | [MPACK_A_WEAPON074.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON074.json) |          
+| Powered Exoskeleton Gravis | MPACK_A_WEAPON075.sgo | [MPACK_A_WEAPON075.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON075.json) |          
+| Saber Eiren | MPACK_A_WEAPON076.sgo | [MPACK_A_WEAPON076.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_A_WEAPON076.json) |          
+| MA10E Slade | MPACK_B_WEAPON001.sgo | [MPACK_B_WEAPON001.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON001.json) |          
+| M9 Raven | MPACK_B_WEAPON002.sgo | [MPACK_B_WEAPON002.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON002.json) |          
+| Planet Blazer | MPACK_B_WEAPON003.sgo | [MPACK_B_WEAPON003.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON003.json) |          
+| Flamethrower Omega | MPACK_B_WEAPON004.sgo | [MPACK_B_WEAPON004.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON004.json) |          
+| Fracture | MPACK_B_WEAPON005.sgo | [MPACK_B_WEAPON005.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON005.json) |          
+| Burst Blazer | MPACK_B_WEAPON006.sgo | [MPACK_B_WEAPON006.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON006.json) |          
+| KFF 71S | MPACK_B_WEAPON007.sgo | [MPACK_B_WEAPON007.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON007.json) |          
+| Lysander ZF | MPACK_B_WEAPON008.sgo | [MPACK_B_WEAPON008.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON008.json) |          
+| Planet Super Cannon | MPACK_B_WEAPON009.sgo | [MPACK_B_WEAPON009.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON009.json) |          
+| E21 Hornet | MPACK_B_WEAPON010.sgo | [MPACK_B_WEAPON010.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON010.json) |          
+| Grant MTZ | MPACK_B_WEAPON011.sgo | [MPACK_B_WEAPON011.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON011.json) |          
+| Grenade Launcher UMFF-J | MPACK_B_WEAPON012.sgo | [MPACK_B_WEAPON012.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON012.json) |          
+| Stampede XAM | MPACK_B_WEAPON013.sgo | [MPACK_B_WEAPON013.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON013.json) |          
+| MS Falcon | MPACK_B_WEAPON014.sgo | [MPACK_B_WEAPON014.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON014.json) |          
+| FORK-Z20 | MPACK_B_WEAPON015.sgo | [MPACK_B_WEAPON015.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON015.json) |          
+| Extreme Acid Gun | MPACK_B_WEAPON016.sgo | [MPACK_B_WEAPON016.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON016.json) |          
+| High-Metathermite Round | MPACK_B_WEAPON017.sgo | [MPACK_B_WEAPON017.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON017.json) |          
+| Aerial Reverser MX | MPACK_B_WEAPON018.sgo | [MPACK_B_WEAPON018.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON018.json) |          
+| ZE Sniper S | MPACK_B_WEAPON019.sgo | [MPACK_B_WEAPON019.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON019.json) |          
+| ZE Blaster | MPACK_B_WEAPON020.sgo | [MPACK_B_WEAPON020.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON020.json) |          
+| Firecracker 1001 | MPACK_B_WEAPON021.sgo | [MPACK_B_WEAPON021.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON021.json) |          
+| YA22 Impulse | MPACK_B_WEAPON022.sgo | [MPACK_B_WEAPON022.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON022.json) |          
+| Special First-Aid Kit | MPACK_B_WEAPON023.sgo | [MPACK_B_WEAPON023.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON023.json) |          
+| Hybrid Protector XE | MPACK_B_WEAPON024.sgo | [MPACK_B_WEAPON024.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON024.json) |          
+| KG7 Volus | MPACK_B_WEAPON025.sgo | [MPACK_B_WEAPON025.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON025.json) |          
+| Varius TZ4-R | MPACK_B_WEAPON026.sgo | [MPACK_B_WEAPON026.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON026.json) |          
+| Nu Epsilon Self-Propelled Railgun | MPACK_B_WEAPON027.sgo | [MPACK_B_WEAPON027.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON027.json) |          
+| KG7 Volus B | MPACK_B_WEAPON028.sgo | [MPACK_B_WEAPON028.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON028.json) |          
+| Varius TZ4-S | MPACK_B_WEAPON029.sgo | [MPACK_B_WEAPON029.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON029.json) |          
+| Phalanx ZAT | MPACK_B_WEAPON030.sgo | [MPACK_B_WEAPON030.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON030.json) |          
+| Power Lance Z-EXT | MPACK_B_WEAPON031.sgo | [MPACK_B_WEAPON031.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON031.json) |          
+| Dragoon Lance Z-EXT | MPACK_B_WEAPON032.sgo | [MPACK_B_WEAPON032.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON032.json) |          
+| Monster Lance | MPACK_B_WEAPON033.sgo | [MPACK_B_WEAPON033.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON033.json) |          
+| Spine Blaster ZAM4 | MPACK_B_WEAPON034.sgo | [MPACK_B_WEAPON034.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON034.json) |          
+| Maximum Mag Blaster | MPACK_B_WEAPON035.sgo | [MPACK_B_WEAPON035.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON035.json) |          
+| High-Pulse Machine Gun | MPACK_B_WEAPON036.sgo | [MPACK_B_WEAPON036.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON036.json) |          
+| 8-Way High-Pulse Machine Gun | MPACK_B_WEAPON037.sgo | [MPACK_B_WEAPON037.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON037.json) |          
+| Bolt Break Gun | MPACK_B_WEAPON038.sgo | [MPACK_B_WEAPON038.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON038.json) |          
+| Thunder Crossbow RZAM | MPACK_B_WEAPON039.sgo | [MPACK_B_WEAPON039.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON039.json) |          
+| Cosmic Laser | MPACK_B_WEAPON040.sgo | [MPACK_B_WEAPON040.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON040.json) |          
+| Raijin Limit Custom | MPACK_B_WEAPON041.sgo | [MPACK_B_WEAPON041.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON041.json) |          
+| Cosmic Laser EXT | MPACK_B_WEAPON042.sgo | [MPACK_B_WEAPON042.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON042.json) |          
+| Fenrir 5-Way | MPACK_B_WEAPON043.sgo | [MPACK_B_WEAPON043.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON043.json) |          
+| Starmine Z-EXT | MPACK_B_WEAPON044.sgo | [MPACK_B_WEAPON044.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON044.json) |          
+| Extreme Blink Ball | MPACK_B_WEAPON045.sgo | [MPACK_B_WEAPON045.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON045.json) |          
+| Power Spear EX3 | MPACK_B_WEAPON046.sgo | [MPACK_B_WEAPON046.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON046.json) |          
+| Psi Blast Wall | MPACK_B_WEAPON047.sgo | [MPACK_B_WEAPON047.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON047.json) |          
+| Galactic Saber | MPACK_B_WEAPON048.sgo | [MPACK_B_WEAPON048.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON048.json) |          
+| Volcanic Firecracker ZM | MPACK_B_WEAPON049.sgo | [MPACK_B_WEAPON049.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON049.json) |          
+| Electromagnetic Shaft 5L 〔←＼↑／→〕 | MPACK_B_WEAPON050.sgo | [MPACK_B_WEAPON050.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON050.json) |          
+| Luminous Shield ZR3 | MPACK_B_WEAPON051.sgo | [MPACK_B_WEAPON051.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON051.json) |          
+| Harmonic Shield SX3 | MPACK_B_WEAPON052.sgo | [MPACK_B_WEAPON052.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON052.json) |          
+| EXAM Bird Core | MPACK_B_WEAPON053.sgo | [MPACK_B_WEAPON053.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON053.json) |          
+| Return Core G | MPACK_B_WEAPON054.sgo | [MPACK_B_WEAPON054.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON054.json) |          
+| Mighty Core | MPACK_B_WEAPON055.sgo | [MPACK_B_WEAPON055.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON055.json) |          
+| EXAM Jet Core | MPACK_B_WEAPON056.sgo | [MPACK_B_WEAPON056.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON056.json) |          
+| EXAM Plasma Core | MPACK_B_WEAPON057.sgo | [MPACK_B_WEAPON057.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON057.json) |          
+| Quake Haken ZDXE | MPACK_B_WEAPON058.sgo | [MPACK_B_WEAPON058.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON058.json) |          
+| Finest Hammer XE | MPACK_B_WEAPON059.sgo | [MPACK_B_WEAPON059.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON059.json) |          
+| Blasthole Spear MSXX | MPACK_B_WEAPON060.sgo | [MPACK_B_WEAPON060.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON060.json) |          
+| Flashing Spear M7L | MPACK_B_WEAPON061.sgo | [MPACK_B_WEAPON061.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON061.json) |          
+| Spine Driver 3-Attack | MPACK_B_WEAPON062.sgo | [MPACK_B_WEAPON062.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON062.json) |          
+| Power Blade 8 | MPACK_B_WEAPON063.sgo | [MPACK_B_WEAPON063.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON063.json) |          
+| FGZF Hand Gatling | MPACK_B_WEAPON064.sgo | [MPACK_B_WEAPON064.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON064.json) |          
+| Dexter Automatic Shotgun ZGXX | MPACK_B_WEAPON065.sgo | [MPACK_B_WEAPON065.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON065.json) |          
+| Fire Blast Gatling | MPACK_B_WEAPON066.sgo | [MPACK_B_WEAPON066.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON066.json) |          
+| NCXE Cannon Shot | MPACK_B_WEAPON067.sgo | [MPACK_B_WEAPON067.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON067.json) |          
+| FHEZZZ Super-Heavy Mortar | MPACK_B_WEAPON068.sgo | [MPACK_B_WEAPON068.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON068.json) |          
+| Planet Buster Cannon | MPACK_B_WEAPON069.sgo | [MPACK_B_WEAPON069.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON069.json) |          
+| High-Cycle Hound | MPACK_B_WEAPON070.sgo | [MPACK_B_WEAPON070.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON070.json) |          
+| Lonely Phoenix | MPACK_B_WEAPON071.sgo | [MPACK_B_WEAPON071.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON071.json) |          
+| FGXR High Altitude Impact Launcher | MPACK_B_WEAPON072.sgo | [MPACK_B_WEAPON072.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON072.json) |          
+| Lone Leviathan | MPACK_B_WEAPON073.sgo | [MPACK_B_WEAPON073.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON073.json) |          
+| Ion Mirror Shield WE | MPACK_B_WEAPON074.sgo | [MPACK_B_WEAPON074.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON074.json) |          
+| Nu Tower Shield | MPACK_B_WEAPON075.sgo | [MPACK_B_WEAPON075.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON075.json) |          
+| Dash Cell G | MPACK_B_WEAPON076.sgo | [MPACK_B_WEAPON076.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON076.json) |          
+| Add Booster G | MPACK_B_WEAPON077.sgo | [MPACK_B_WEAPON077.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON077.json) |          
+| Bombard Exoskeleton | MPACK_B_WEAPON078.sgo | [MPACK_B_WEAPON078.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON078.json) |          
+| Tiger Exoskeleton | MPACK_B_WEAPON079.sgo | [MPACK_B_WEAPON079.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON079.json) |          
+| Radar Exoskeleton | MPACK_B_WEAPON080.sgo | [MPACK_B_WEAPON080.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON080.json) |          
+| Rescue Exoskeleton | MPACK_B_WEAPON081.sgo | [MPACK_B_WEAPON081.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON081.json) |          
+| Tiger Exoskeleton 2 | MPACK_B_WEAPON082.sgo | [MPACK_B_WEAPON082.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON082.json) |          
+| T2HS Rocket Cannon | MPACK_B_WEAPON083.sgo | [MPACK_B_WEAPON083.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON083.json) |          
+| Combat Bomber KM6 Plan X18 | MPACK_B_WEAPON084.sgo | [MPACK_B_WEAPON084.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON084.json) |          
+| Heavy Bomber Vesta E Plan X2 | MPACK_B_WEAPON085.sgo | [MPACK_B_WEAPON085.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON085.json) |          
+| Limpet Splendor ZAM | MPACK_B_WEAPON086.sgo | [MPACK_B_WEAPON086.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON086.json) |          
+| Absolute DZ Bunker | MPACK_B_WEAPON087.sgo | [MPACK_B_WEAPON087.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON087.json) |          
+| LR4 Light Armed Multicopter (Laser Gun) | MPACK_B_WEAPON088.sgo | [MPACK_B_WEAPON088.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON088.json) |          
+| E4 Stun Copter (Shock) | MPACK_B_WEAPON089.sgo | [MPACK_B_WEAPON089.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON089.json) |          
+| T4 Delta Hammer Copter (Large Caliber) | MPACK_B_WEAPON090.sgo | [MPACK_B_WEAPON090.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON090.json) |          
+| LA8 Armed Multicopter (Laser Gun) | MPACK_B_WEAPON091.sgo | [MPACK_B_WEAPON091.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON091.json) |          
+| G4 Delta Portable Attack Aircraft (Machine Gun) | MPACK_B_WEAPON092.sgo | [MPACK_B_WEAPON092.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON092.json) |          
+| LG10U Portable Low-Speed Strafer (Laser Gun) | MPACK_B_WEAPON093.sgo | [MPACK_B_WEAPON093.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON093.json) |          
+| Magnum Copter 24+ | MPACK_B_WEAPON094.sgo | [MPACK_B_WEAPON094.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON094.json) |          
+| Gigantocopter 3 Delta | MPACK_B_WEAPON095.sgo | [MPACK_B_WEAPON095.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON095.json) |          
+| Electron Copter M6 (Shock) | MPACK_B_WEAPON096.sgo | [MPACK_B_WEAPON096.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON096.json) |          
+| Heavy Armed Multicopter EC (Shock Bomb) | MPACK_B_WEAPON097.sgo | [MPACK_B_WEAPON097.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON097.json) |          
+| Master Shooter Capsule A8S | MPACK_B_WEAPON098.sgo | [MPACK_B_WEAPON098.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON098.json) |          
+| Master Tracer Capsule Z6S | MPACK_B_WEAPON099.sgo | [MPACK_B_WEAPON099.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON099.json) |          
+| Battle Array Capsule Z4 | MPACK_B_WEAPON100.sgo | [MPACK_B_WEAPON100.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON100.json) |          
+| Master Guard Capsule A5W | MPACK_B_WEAPON101.sgo | [MPACK_B_WEAPON101.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON101.json) |          
+| Armored Vehicle Grape Early | MPACK_B_WEAPON102.sgo | [MPACK_B_WEAPON102.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON102.json) |          
+| Blacker E11 Early | MPACK_B_WEAPON103.sgo | [MPACK_B_WEAPON103.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON103.json) |          
+| N9 Eros Vulture ZAM | MPACK_B_WEAPON104.sgo | [MPACK_B_WEAPON104.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON104.json) |          
+| Armament Barga | MPACK_B_WEAPON105.sgo | [MPACK_B_WEAPON105.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON105.json) |          
+| Combat Wagon | MPACK_B_WEAPON106.sgo | [MPACK_B_WEAPON106.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON106.json) |          
+| Caliban Armored Vehicle Early | MPACK_B_WEAPON107.sgo | [MPACK_B_WEAPON107.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON107.json) |          
+| Trinity Self-Propelled Wave Cannon | MPACK_B_WEAPON108.sgo | [MPACK_B_WEAPON108.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON108.json) |          
+| Eiren Assault | MPACK_B_WEAPON109.sgo | [MPACK_B_WEAPON109.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON109.json) |          
+| Depth Crawler V2 | MPACK_B_WEAPON110.sgo | [MPACK_B_WEAPON110.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/MPACK_B_WEAPON110.json) |          
 | Recruiter (Gawr Gura) | INDLC_holo_decoy_gura.sgo | [INDLC_holo_decoy_gura.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/INDLC_holo_decoy_gura.json) |          
 | Recruiter (Takanashi Kiara) | INDLC_holo_decoy_kiara.sgo | [INDLC_holo_decoy_kiara.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/INDLC_holo_decoy_kiara.json) |          
 | Recruiter (IRyS) | INDLC_holo_decoy_irys.sgo | [INDLC_holo_decoy_irys.json](https://github.com/zeddidragon/sgott/tree/master/data/6/weapon/INDLC_holo_decoy_irys.json) |          
