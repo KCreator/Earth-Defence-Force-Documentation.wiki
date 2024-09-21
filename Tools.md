@@ -4,7 +4,7 @@
 ### Mod Loader
 * [BlueAmulet's Mod Loader](https://github.com/BlueAmulet/EDF5ModLoader): A mod loader for EDF4.1, EDF5, & EDF6 that supports a variety of functions.
 ### Weapon/Object Tools
-* [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1 & 5
+* [SGOTT](https://github.com/zeddidragon/sgott): A series of tools related to the SGO format. Includes examples of custom and rebalanced weapons for EDF 4.1, 5, & 6 (4 byte data not included yet)
 * [Big Racer's Weapon Builder](https://bitbucket.org/Big-Racer/edf-weapon-builder/src/main/): A W.I.P. UI-based weapon editor for EDF5. An updated and further maintained continuation of this tool can be found [here](https://github.com/sharinganthief/edf-weapon-builder).
 * [Aelbannan's Direct SGO Editor](https://github.com/Aelbannan/edf-mod-tool/): An SGO editor that incorporates SGOTT to skip the conversion process.
 ### Texture, Model, & Animation Tools
