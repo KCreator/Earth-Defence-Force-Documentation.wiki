@@ -35,8 +35,44 @@ The final step is to rename the generated .HKT to same name as the original file
 
 ![Animation4](https://github.com/KCreator/Earth-Defence-Force-Documentation/assets/49492152/8333e349-8563-43e7-b7a0-cab092c94532)
 
+<br>
+
+# SHKT format structure
+The structure of the SHKT format, which is not necessary if you can find a havoc tool for EDF5,6.<br>
+* The first 4 bytes indicate the end-of-file position.
+* The bottom row has blocks beginning with “TPAD”.
+
+## TPAD table
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 4 | "TPAD" header |
+| 0x04 | 4 | Offset to TPAD table end |
+| 0x08 | 4 | Unknown |
+| 0x0C | 4 | Unknown |
+| 0x10 | 4 | Unknown |
+| 0x14- | - | TPAD data |
 
 
+### TPAD data : 0x0C bytes
+| Offset | Size | Description |
+|-|-|-|
+| 0x00 | 1 | Data type |
+| 0x01 | 1 | 00 |
+| 0x02 | 1 | 00 |
+| 0x03 | 1 | 10 or 20 (Data start position? Header size?)|
+| 0x04 | 4 | Data address(absolute) |
+| 0x08 | 4 | Data count (Depending on the data type, it may be the number of blocks or the number of characters.) |
 
+#### Data type (this is not all) : EDF5
+| Value | Data size | Description |
+|-|-|-|
+| 0x95 | 0x04 * 12 | Body collision setting |
+| 0x14 | 0x04 * 4 | Bullet collision setting |
+| 0x0D | 0x01 | string data |
 
-
+#### Data type (this is not all) : EDF6
+| Value | Data size | Description |
+|-|-|-|
+| 0x76 | 0x04 * 3 | Body collision setting |
+| 0x3E | 0x04 * 4 | Bullet collision setting |
+| 0x0C | 0x01 | string data |
