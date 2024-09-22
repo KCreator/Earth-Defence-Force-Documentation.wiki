@@ -37,14 +37,14 @@ File format largely derived from EDF5, and EDF6. EDF4.1 might have unknown diffe
 | 0x14 | 4 | Child Bone Count|
 | 0x18 | 1 | Unknown Byte, possibly control groups (0=None, 1=??? 2=EmptyBones 3=SkinnedBones)? |
 | 0x19 | 1 | Unknown Byte, Values below 10, and 250-255 (2=Camera aim?, 4=Aim point?)? |
-| 0x1A | 1 | Meshes/WeightPaint Bool (value == 1). True if 0xA0 and 0xB0 contain bounding box data. Bone might not render if false. |
+| 0x1A | 1 | Has Bounding Box (value == 1). True when 0xA0 and 0xB0 contain bounding box data. |
 | 0x1B | 5 | Always zero (Alignment padding to 8 bytes) |
 | 0x20 | 64 (0x40) | Local transformation matrix 4x4. Position, Rotation, and Scale for bones in parent context |
 | 0x60 | 64 (0x40) | Inverse Bind Pose Matrix. Used for GPU calculations regarding this bone |
 ||| Note: Matrices are Y-UP for default world orientation
 | 0xA0 | 16 (0x10) | float4, Mesh Bounding Box Size (W is always 1)|
 | 0xB0 | 16 (0x10) | float4, Mesh Bounding Box Offset (W is always 1) |
-||| Note: Box is "child" of this bone. It inherits rotation/position! Bounds are determined by weight painted meshes vertices.
+||| Note: Box is "child" of this bone. It inherits rotation/position! Bounds are determined by weight painted meshes vertices on normal models. However on UI elements there are objects with bounding box, but no weight paint. Current assumption is that if there is a Mesh with the same name as the Bone, it will create a bounding box for that entire mesh. |
 
 
 **Texture table:** 16 (0x10) bytes
