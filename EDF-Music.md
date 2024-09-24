@@ -4,7 +4,7 @@ All listed names are in EDF5.
 EDF4.1 includes everything that's not in 5.
 Exceptions are noted.
 
-* EDF 6 Music
+# EDF 6 Music
 |Music Name|Notes|
 |---|---|
 |BGM_E6M16_Title|Title theme, in 6
