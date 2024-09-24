@@ -4,6 +4,48 @@ All listed names are in EDF5.
 EDF4.1 includes everything that's not in 5.
 Exceptions are noted.
 
+* EDF 6 Music
+|Music Name|Notes|
+|---|---|
+|BGM_E6M16_Title | Title theme, in 6|
+|BGM_E6M23_MissionDystopia | Mission select theme for Brown UI|
+|BGM_E6M24_MissionZetsumetsu | Mission select theme for Orange/Purple creepy UI|
+|BGM_E6M25_MissionYusei | Mission select theme for late blue UI|
+|BGM_E6M29_MissionEDF5 | That epic remix of the EDF 5 mission select theme|
+|BGM_E6M03_YomigaettaMirai | Overused mission select theme for futuristic Green UI|
+|BGM_E6M28_MissionClimax | Mission select theme for the last few missions|
+|BGM_E6M27_MissionFinal | Mission select theme for the final mission|
+|BGM_E6M19_OnlineLobby | Lobby selection screen, in 6|
+|BGM_E6M20_StaffRoll | Credits theme, in 6|
+|Jingle_E6_MissionCleared | Mission cleared sound|
+|Jingle_E6_MissionFailed | Mission failure sound|
+|Jingle_E6_MissionEscape | Another Mission cleared sound, usually plays when the EDF fails|
+|Jingle_E6_MissionClearedTimeMachine | Mission cleared sound for an ominous threat|
+|Jingle_E6_MissionClearedKaihen | Weird Mission cleared sound|
+|Jingle_E6_MissionClearedFinal | Mission cleared sound for the final level|
+|BGM_E6M21_OpTelop2 | Probably plays during the opening cutscene |
+|BGM_E6M21_OpTelop | Unknown|
+|BGM_E6M22_EdTelopOnline | Ending tiny "Congratulations!" cutscene, if online|
+|BGM_E6M22_EdTelop | Unknown|
+|BGM_E6M01_KaikyoNoGendai | Ruined city combat music|
+|BGM_E6M02_KaibutsuShigaisen | Ruined city ominous music|
+|BGM_E6M04_KondakusuruJikuu | Crushing music, plays during the first appearance of Kruuls|
+|BGM_E6M05_NonBattle_Haikyo | Ruined city idle music|
+|BGM_E6M06_NonBattle_Shigaichi | Usually used when attacking The Ring|
+|BGM_E6M07_NonBattle_Chitei | Idle cave music for orange/purple UI's world|
+|BGM_E6M08_NonBattle_ZetsubouChikagai | Idle, ominous apocalypse music|
+|BGM_E6M09_Yusei_Gi | Triumphant future music that plays when the future EDF is winning|
+|BGM_E6M10_Yusei | Triumphant music, plays near the end of the first Future mission|
+|BGM_E6M11_KikiSemaruSenjou | Monsters approaching|
+|BGM_E6M12_ZetsuboutekinaSenkyou | Ominous music often played when enemies receive reinforcements|
+|BGM_E6M13_TimeTravelMotherShip | NO WAY NO HOW IT CAN'T BE!|
+|BGM_E6M14_IgyounoJashin | Cave-sounding music|
+|BGM_E6M15_HonoonoKaichou | Theme usually associated with Siren|
+|BGM_E6M26_Sentou | Futuristic music usually associated with an approaching enemy army|
+|BGM_E6M90_Introduction | You kept me waiting. Don't worry me like that.|
+|BGM_E6M91_Gunsou | The Corporal arrives|
+|BGM_E6M92_Tutorial | The Corporal's training|
+
 # EDF5 Music
 |Music Name|Notes|
 |---|---|
