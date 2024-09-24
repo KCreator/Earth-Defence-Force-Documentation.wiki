@@ -44,7 +44,7 @@ Exceptions are noted.
 |BGM_E6M26_Sentou | Futuristic music usually associated with an approaching enemy army
 |BGM_E6M90_Introduction | You kept me waiting. Don't worry me like that.
 |BGM_E6M91_Gunsou | The Corporal arrives
-|BGM_E6M92_Tutorial | The Corporal's training
+|BGM_E6M92_Tutorial| The Corporal's training
 
 # EDF5 Music
 |Music Name|Notes|
