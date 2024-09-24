@@ -7,7 +7,7 @@ Exceptions are noted.
 * EDF 6 Music
 |Music Name|Notes|
 |---|---|
-|BGM_E6M16_Title| Title theme, in 6
+|BGM_E6M16_Title|Title theme, in 6
 |BGM_E6M23_MissionDystopia| Mission select theme for Brown UI
 |BGM_E6M24_MissionZetsumetsu| Mission select theme for Orange/Purple creepy UI
 |BGM_E6M25_MissionYusei| Mission select theme for late blue UI
