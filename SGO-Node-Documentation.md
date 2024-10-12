@@ -301,15 +301,15 @@ Size: 9
 
 |Type|Description|Behaviour|
 |---|---|---|
-|Int|Unknown||
+|Int|Unknown|6: 0 - No homing, 1 - Angular homing path, 2 - Smoothed homing path |
 |Int|Unknown||
 |Int|Trail Length|Length of the laser "trail"|
-|Float|Unknown||
-|Float|Unknown||
-|Float|Speed Scale?||
+|Float|Unknown|6: Acceleration rate|
+|Float|Unknown|6: Turning rate|
+|Float|Speed Scale?|6: Top speed|
 |Int|Homing Delay||
-|Int|Unknown||
-|Float|Unknown||
+|Int|Unknown|6: Value above 0 disables retargeting|
+|Float|Unknown|6: Bullet hit vfx duration|
 
 ## LaserBullet01
 NOTE 4.1 behaviour. 5 May have changed it slightly.   
