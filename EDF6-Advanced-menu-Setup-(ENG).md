@@ -711,7 +711,7 @@ P2                |                 Weapon category
 
 
 P3                |                 Drop Weighting as % i.e. 1 = 100%,
-lower values decrease rarity
+lower values increase rarity, higher values increase common hood
 
 P4                |                 Weapon Level *25?
 
@@ -722,9 +722,9 @@ P5                |                 IS STARTER OR NEEDED TO COLLECT?
             Value of 3, SINGLE DLC
 P6                |                 WSRLF max level stats in order of leveled ptrs
 
-P7                |                 Rounds Float to whole number
+P7                |                 Rounds Float to whole number,
 
-P8                |                 Weapon is a part of  Mission pack list?
+P8                |                 Weapon is a part of  Mission pack list
 
             0 is base game,
             1 is DLC pack 1,
