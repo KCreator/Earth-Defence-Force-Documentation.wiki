@@ -722,7 +722,7 @@ P5                |                 IS STARTER OR NEEDED TO COLLECT?
             Value of 3, SINGLE DLC
 P6                |                 WSRLF max level stats in order of leveled ptrs
 
-P7                |                 Rounds Float to whole number,
+P7                |                 Weapon lock FOR DESTROYED FUTURE
 
 P8                |                 Weapon is a part of  Mission pack list
 
