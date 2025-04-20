@@ -5,7 +5,7 @@ Educated guess suggests this might be animation sequencer data (flow from animat
 CANM file is appended after all CAS data, with exception to the strings from the CAS data, they some after the strings from the CANM file.
 
 header is 43415300, length is 0x30
-- 0x04 - : version, 4.1 is 00020000, 5 is 03020000.
+- 0x04 - : version, 4.1 is 00020000, 5 is 03020000, 6 is 04020000
 - 0x08 - : Int32, start offset of CANM data.
 - 0x0C - : Int32, TControl amount
 - 0x10 - : Int32, start offset of TControl block.
