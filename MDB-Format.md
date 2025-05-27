@@ -7,7 +7,7 @@ File format largely derived from EDF5, and EDF6. EDF4.1 might have unknown diffe
 | Offset | Size | Description |
 |-|-|-|
 | 0x00 | 4 | Always 'MDB0' |
-| 0x04 | 4 | version 0x14 for EDF5, 0x20 for EDF6 |
+| 0x04 | 4 | version 0x14 for EDF(4.1\5), 0x20 for EDF6 |
 | 0x08 | 4 | Name table count |
 | 0x0C | 4 | Name table offset (Always 0x30) |
 | 0x10 | 4 | Bone count |
