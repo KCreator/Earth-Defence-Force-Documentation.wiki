@@ -5,6 +5,7 @@
 * [BVM](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/BVM-format)
 * [CAS](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CAS-Format)
   * [CANM - Model Animations](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/CANM-Format)
+* [GST](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/GST-Format) EDF Save file
 * [MAC](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAC-Format)
 * [MAB](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/MAB-Format)
 * [RAB/MRAB - Model Archive File](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/RAB-format)
