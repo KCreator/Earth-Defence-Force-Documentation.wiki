@@ -14,7 +14,7 @@ EDF uses the same IV and keys for encryption 4.1-6
 |0x18|0x4|Wing Diver Armor Points as total crate picked up in total|
 |0x1C|0x4|Air Raider Armor Points as total crate picked up in total|
 |0x20|0x4|Fencer Armor Points as total crate picked up in total|
-
+|-|-|-|
 |0x134|0x4|Ranger Armor Points as current AP amount available|
 |0x138|0x4|Wing Diver Armor Points as current AP amount available|
 |0x13C|0x4|Air Raider Armor Points as current AP amount available|
