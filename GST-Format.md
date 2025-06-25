@@ -19,6 +19,8 @@ EDF uses the same IV and keys for encryption 4.1-6
 |0x138|0x4|Wing Diver Armor Points as current AP amount available|
 |0x13C|0x4|Air Raider Armor Points as current AP amount available|
 |0x140|0x4|Fencer Armor Points as current AP amount available|
+|0X7CFC|0xDCFC| WEAPON STAT LEVEL UNLOCK DATA |
+|0XC6AA|||
 
 # Common.cfg
 ## Header
@@ -26,6 +28,9 @@ EDF uses the same IV and keys for encryption 4.1-6
 |-|-|-|
 |0x0|0x4|File Type, MDB0|
 |0x4|0x4|DAT Version EDF6=3?|
+|-|-|-|
+|0x5014|0x28| Save Profile Name|
+|-|-|-|
 
 # Trophy.dat
 ## Header
