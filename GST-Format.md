@@ -8,7 +8,7 @@ EDF uses the same IV and keys for encryption 4.1-6
 |0x0|0x4|File Type, MDB0|
 |0x4|0x4|GST Version EDF6=3?|
 |0x8|0x4|Unknown|
-|0xc|0x4|Unknown|
+|0xC|0x4|CRC32C checksum|
 |0x10|0x4|Unknown|
 |0x14|0x4|Ranger Armor Points as total crate picked up in total|
 |0x18|0x4|Wing Diver Armor Points as total crate picked up in total|
@@ -19,8 +19,11 @@ EDF uses the same IV and keys for encryption 4.1-6
 |0x138|0x4|Wing Diver Armor Points as current AP amount available|
 |0x13C|0x4|Air Raider Armor Points as current AP amount available|
 |0x140|0x4|Fencer Armor Points as current AP amount available|
-|0X7CFC|0xDCFC| WEAPON STAT LEVEL UNLOCK DATA |
-|0XC6AA|||
+|-|-|-|
+|0x7CFC | 0x60F0 | Weapon Stat Level Unlock Table (2068 entries × 0xC)|
+|Per Entry | 0x4 | Weapon Index / ID (or average level byte + 3 padding?)|
+|  | 0x8 | 8 stat level values (1 byte each)|
+|0xDCEB |   | Last byte of this file |
 
 # Common.cfg
 ## Header
