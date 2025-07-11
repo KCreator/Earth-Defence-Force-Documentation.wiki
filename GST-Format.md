@@ -148,7 +148,7 @@ EDF uses the same IV and keys for encryption 4.1-6
 |0x21C|0x200| Wing Diver Mission Save Table|
 |0x41C|0x200| Air Raider Mission Save Table|
 |0x61C|0x200| Fencer Mission Save Table|
-|0x81C|0x3070| UNKNOWN VOID|
+|0x81C|0xC00| UNKNOWN VOID|
 |0x141B|0x5C| Lobby Name (UTF-16LE, max 92 bytes)|
 |0x1477|0x04| Flag 1 unknown |
 |0x147B|0x04| Flag 2 unknown |
