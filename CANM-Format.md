@@ -8,7 +8,7 @@ File format largely derived from EDF5, EDF4.1 might have unknown differences.
 | Offset | Size | Type | Description |
 |-|-|-|-|
 | 0x00 | 4 | String | Always 'CANM' |
-| 0x04 | 4 | UInt | Always 512 0x00020000 (Version?) |
+| 0x04 | 4 | UInt | Always 512 0x00020000 (Version?) EDF 6: 768 0x00030000|
 | 0x08 | 4 | UInt | Animation Data table count |
 | 0x0C | 4 | UInt | Animation Data table offset |
 | 0x10 | 4 | UInt | Animation Channel Data count |
