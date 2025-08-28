@@ -1,9 +1,9 @@
 [English](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki#English) | [日本語](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki#%E6%97%A5%E6%9C%AC%E8%AA%9E) | [中文](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki#%E4%B8%AD%E6%96%87)
 # English
 Welcome to the prototype EDF Modding wiki!
-As it stands right now, this is a placeholder for some future time when we get an actual wiki. We may upload documentation to the main git project, and update this wiki with knowledge.
-
+As it stands right now, WE FINNALLY GOT A NEW WIKI,
 To anyone contributing: feel free to create pages and add information in your native language. Thank you in advance for your contributions.
+[edfmodding.miraheze.org](https://edfmodding.miraheze.org/wiki/Main_Page)
 
 ## Pages
 [**Getting Started**](https://github.com/KCreator/Earth-Defence-Force-Documentation/wiki/Getting-Started-(ENG))                                
