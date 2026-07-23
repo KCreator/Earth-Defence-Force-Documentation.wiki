@@ -75,7 +75,7 @@ The loader retains `0x18` in the resource-bone record, but normal animation/rend
 | 0x10 | 4 | uint32 | Material-parameter count |
 | 0x14 | 4 | uint32 | Material-texture/sampler table offset |
 | 0x18 | 4 | uint32 | Material-texture/sampler count |
-| 0x1C | 1 | uint8 | Render type. Normally 3; value 2 observed on UI and barrier objects. Exact semantics unverified |
+| 0x1C | 1 | uint8 | Engine render-participation flags. Bit 0 enables it as a shadow caster when true. Normally 3; value 2 is observed on UI and barrier (transparent) materials. Other bits have no confirmed readers |
 | 0x1D | 3 | uint8[3] | Ignored/padding. |
 
 
