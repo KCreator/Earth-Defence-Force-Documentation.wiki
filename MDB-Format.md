@@ -35,9 +35,9 @@ File format largely derived from EDF5, and EDF6. EDF4.1 might have unknown diffe
 | 0x0C | 4 | int32 | First child bone index (`-1` for none) |
 | 0x10 | 4 | int32 | Bone name (name-table index) |
 | 0x14 | 4 | int32 | Child bone count |
-| 0x18 | 1 | uint8 | Unknown Byte, possibly control groups (0=None, 1=??? 2=EmptyBones 3=SkinnedBones)? |
-| 0x19 | 1 | int8 | Unknown Byte, Values below 10, and 250-255 (2=Camera aim?, 4=Aim point?)? |
-| 0x1A | 1 | uint8 | Has bounding box (`value == 1`). True when `0xA0` and `0xB0` contain bounding-box data |
+| 0x18 | 1 | uint8 | Unused bone participation metadata (exact original meaning unverified). |
+| 0x19 | 1 | int8 | Unused Signed bone semantic/role metadata; no reader of the copied role integer has been found |
+| 0x1A | 1 | uint8 (Boolean encoding) | Loader stores `(raw value == 1)`, so only literal 1 becomes true. True when Bound box values are present, but not a confirmed relation found. |
 | 0x1B | 5 | uint8[5] | Zero padding/alignment |
 | 0x20 | 64 (0x40) | float32[16] | Local transformation matrix (4x4): position, rotation and scale in parent-bone space |
 | 0x60 | 64 (0x40) | float32[16] | Inverse bind-pose matrix used for GPU skinning |
@@ -48,6 +48,11 @@ Matrices are Y-up for the default world orientation.
 
 The bounding box is a child of this bone and inherits its rotation and position. The `offset + size` interpretation has been independently validated in Blender: it exactly encloses the visible mesh of tested humanoid models. Bounds on ordinary models appear to be determined by vertices weight-painted to the bone. Some UI elements have bounding boxes without weight paint; a current hypothesis is that a mesh sharing the bone's name supplies the bounds in that case.
 
+The loader retains `0x18` in the resource-bone record, but normal animation/render-bone construction does not copy it. It is copied only while allocating/resizing the resource-bone array, no comparison has been found, and controlled edits had no in-game effect. It should currently be treated as unused, legacy or authoring metadata rather than a runtime rendering flag.  Observed: 3 throughout the ordinary deform/mesh-weighted hierarchy, 2 throughout a separate hierarchy rooted at `A_under_geo`, and 0 on nonessential/control/helper nodes. Controlled in-game edits produced no visible or functional change. The field is retained in the resource record but is not copied into standard animation-bone records, and no runtime consumer has been found.
+
+`0x19` is sign-extended and copied into every animation-bone record, but preservation alone does not prove consumption. High-level enemy, human, aim and weapon initialization resolves important bones through hashed name lookups using names supplied by configuration data. Identifiable IK setup uses CAS values such as `v_weapon_grip_ik_target` and configured lists such as `ik_control_info`; those paths do not select bones through `0x19`. The executable also contains Havok Behavior foot-IK support, so an optional consumer cannot be completely excluded, but the signed left/right foot and helper patterns may simply be skeleton-semantic metadata generated for the animation toolchain.  `MOVSX` during animation-bone construction proves that file values 250..255 become runtime values -6..-1. Observed examples: 0 on ordinary/sub-deform bones, 1 on `aim_center`, 4 on its child `aim_target`, -1 (file 255) on palm/weapon/IK-like helpers, and -5/-4 (file 251/252) on the right/left floor-contact feet. Editing hand and foot values produced no visible effect on the tested enemy.
+
+`0x1A` Observed true on ordinary deform bones and the `A_under_geo` hierarchy; false on root, aim, and palm/helper nodes. The normalized flag is copied into animation-bone; its consumer and meaning have not yet been identified. Bounding float4s are copied independently.
 
 **Texture table:** 16 (0x10) bytes
 | Offset | Size | Type | Description |
