@@ -70,7 +70,7 @@ The loader retains `0x18` in the resource-bone record, but normal animation/rend
 | 0x02 | 1 | uint8 | Render priority (usually 0, often higher on transparent objects); exact ordering semantics unverified |
 | 0x03 | 1 | uint8 | Render layer (normally 0; observed as 1 on loading-screen/tank_catapi assets and 2 on transparent/UI materials); exact semantics unverified |
 | 0x04 | 4 | int32 | Material name (name-table index) |
-| 0x08 | 4 | uint32 | Shader name (ASCII string offset) |
+| 0x08 | 4 | uint32 | Shader name (UTF-16 string offset) |
 | 0x0C | 4 | uint32 | Material-parameter table offset |
 | 0x10 | 4 | uint32 | Material-parameter count |
 | 0x14 | 4 | uint32 | Material-texture/sampler table offset |
